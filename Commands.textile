@@ -1,0 +1,5 @@
+{background:#ddd}. |_. Command |_. Permissions |_. Help |
+|<. /dxl help |<. dxl.help |<. Shows the help page |
+|<. /dxl create <dungeon> |=. dxl.create |<. Create a new dungeon |
+|<. /dxl edit <dungeon>  |=. dxl.edit |<. Edit an existing dungeon. Without the permissions you can only edit dungeons you are invited to |
+|<. /dxl invite <player> <dungeon>  |=. dxl.invite |<. Invite someone to edit the dungeon |
