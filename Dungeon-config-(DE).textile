@@ -1,0 +1,101 @@
+<pre><code>#Dungeonkonfiguration von DungeonsXL (config.yml im DungeonsXL/dungeon/%DungeonName% Ordner)
+
+#Ob die Lobby deaktiviert ist. Dies ist nur für Instanzen welche man alleine absolviert und bei der man keine Klasse auswählen kann.
+isLobbyDisabled: false
+
+#Zeit bis Spieler aus dem Dungeon gekickt werden, wenn sie offline sind (in Sekunden)
+#-1 = nie / 0 = sofort
+timeUntilKickOfflinePlayer: 10000
+
+#Zeit bis man den Dungeon nochmals betreten darf (in Stunden) 
+timeToNextPlay: 72
+
+#Work in Progress
+timeToNextLoot: 12
+
+#Ob nur Spieler mit SpoutCraft den Dungeon betreten können (Achtung: enableSpout muss aktiv sein!)
+spoutCraftOnly: false
+
+#Url zu einem Texturepack (.zip) welches dem Spieler angezeigt wird falls er den Dungeon betretet (Achtung: enableSpout muss aktiv sein!)
+spoutTexturepackURL: 
+
+#Klassen welche man am Anfang auswählen kann
+classes:
+  #Name der Klassen
+  Krieger:
+    #Welche Items die Klasse von Anfang an kriegt
+    items:
+    #Item-Id/Data, Anzahl, Verzauberungs Name/Lvl
+    - 268,1,FIRE_ASPECT/1
+    - 276,1
+    - 302,1
+    - 303,1
+    - 304,1
+    - 305,1
+    - 364,1
+    #Ob die Klasse einen zahmen Hund erhält, welcher beim Tod respawnt
+    dog: false
+    #Url zu einem Link für einen Charakter-Skin (Achtung: enableSpout muss aktiv sein!)
+    spoutSkinURL:
+  Tank:
+    items:
+    - 279,1
+    - 310,1
+    - 307,1
+    - 308,1
+    - 309,1
+    - 364,3
+  Jaeger:
+    items:
+    - 261,1
+    - 262,128
+    - 268,1
+    - 298,1
+    - 299,1
+    - 300,1
+    - 301,1
+    - 364,3
+    - 363,10
+    dog: true
+  Bogenschuetze:
+    items:
+    - 261,1
+    - 262,128
+    - 272,1
+    - 302,1
+    - 299,1
+    - 300,1
+    - 301,1
+    - 364,3
+  Magier:
+    items:
+    - 298,1
+    - 315,1
+    - 373/16385,3
+    - 373/16389,3
+    - 373/8229,2
+    - 373/16449,2
+    - 373/16394,2
+    - 364,8
+    - 268,1,FIRE_ASPECT/1
+
+#Nachrichten welche man auch mit /dxl msg erstellen kann
+message:
+  '1': In diesem ganzen Hof hat es solche seltsame rote Steine.. was haben die zu bedeuten?
+  '2': Als ihr die Kirche betretet, laeuft euch ein schauer den Ruecken hinab...
+  '3': ssssssssssss
+  '4': Lohnt es sich wirklich in diesen Duesteren Wald zu gehen?
+  '5': Der Boden zittert leicht. Was erwartet euch?
+  '6': Das zittern wird immer staerker.
+  '7': Ihr hoert einen markerschuetternden Schrei!
+  '8': Glueckwunsch ihr habt die erste Instanz erfolgreich gemeistert!
+  '9': Hier unten riecht es nicht wirklich angenehm...
+
+#Objekte welche man nicht droppen kann (nicht zerstören darf)
+secureObjects:
+- 69
+
+#Spieler die die Instanz bearbeiten dürfen (/dxl invite)
+invitedPlayers:
+- arktoz
+</code></pre>
