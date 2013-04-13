@@ -118,9 +118,9 @@ mobTypes:
     #Hand-Item
     ItemHand: 310
     #Ob der Mob ein Wither Skelett ist (geht nur bei Type:Skeleton)
-    isWitherSkeleton: 310
+    isWitherSkeleton: true
     #Welcher Ocelottyp ein Ocelot hat (geht nur bei Type:Ocelot) // BLACK_CAT, RED_CAT, SIAMESE_CAT, WILD_OCELOT
-    ocelotType: 310
+    ocelotType: BLACK_CAT
     #Items die der Mob beim sterben dropt
     drops:
       1:
