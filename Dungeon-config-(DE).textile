@@ -13,6 +13,18 @@ timeToNextPlay: 72
 #Work in Progress
 timeToNextLoot: 12
 
+#Eines dieser Dungeons muss geschafft sein ("any" wenn egal welches)
+mustFinishOne:
+  - any
+
+#Alle dieser Dungeons müssen geschafft sein
+mustFinishAll:
+  - sku
+  - Lordstone
+
+#Zeit in Stunden seit dem letzten Abschluss eines der oben genannten Dungeons
+timeLastPlayed: 336
+
 #Ob nur Spieler mit SpoutCraft den Dungeon betreten können (Achtung: enableSpout muss aktiv sein!)
 spoutCraftOnly: false
 
