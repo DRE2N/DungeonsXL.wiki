@@ -1,0 +1,25 @@
+<pre><code>#Main Configuration of DungeonsXL (config.yml in DungeonsXL folder)
+
+#Languagefile that can be found in DungeonsXL/languages folder
+language: de
+
+#If the features of Spout should be used
+enableSpout: false
+
+#Work in Progress
+enableEconomy: false
+
+#Options for the tutorial
+tutorial:
+    #If this function should be used
+    activated: true
+    #Name of the Dungeon that serves as tutorial
+    dungeon: tutorial
+    #Permissions-group, that should automatically enter the tutorial upon login
+    startgroup: default
+    #Permissions-group the player receives after finishing the tutorial
+    endgroup: player
+    
+#Default Configuration for Dungeons
+#If a value in the config.yml of an individual Dungeon is missing, the value of this Configuration is used.
+default:</code></pre>
