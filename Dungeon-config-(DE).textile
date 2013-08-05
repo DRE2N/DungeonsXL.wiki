@@ -91,6 +91,13 @@ classes:
     - 364,8
     - 268,1,FIRE_ASPECT/1
 
+#Mögliche Namen für Verzauberungen:
+#ARROW_DAMAGE, ARROW_FIRE, ARROW_INFINITE, ARROW_KNOCKBACK,
+#DAMAGE_ALL, DAMAGE_ARTHROPODS, DAMAGE_UNDEAD, DIG_SPEED, DURABILITY, FIRE_ASPECT, KNOCKBACK,
+#LOOT_BONUS_BLOCKS, LOOT_BONUS_MOBS, OXYGEN, PROTECTION_ENVIRONMENTAL, PROTECTION_EXPLOSIONS,
+#PROTECTION_FALL, PROTECTION_FIRE, PROTECTION_PROJECTILE, SILK_TOUCH, THORNS, WATER_WORKER
+#Beschreibung: http://jd.bukkit.org/rb/apidocs/org/bukkit/enchantments/Enchantment.html
+
 #Nachrichten welche man auch mit /dxl msg erstellen kann
 message:
   '1': In diesem ganzen Hof hat es solche seltsame rote Steine.. was haben die zu bedeuten?
