@@ -1,6 +1,6 @@
 ### Willkommen beim DungeonsXL Wiki.
 
-DungeonsXL ist ein Plugin für Bukkit, welches es ermöglicht komplexe eigene Dungeons, Instanzen oder Adventuremaps auf ihren Server zu erstellen. Diese können dann in Gruppen über ein Portal erreicht und gespielt werden.
+DungeonsXL ist ein Plugin für Bukkit, welches es ermöglicht komplexe eigene Dungeons, Instanzen oder Adventuremaps auf ihrem Server zu erstellen. Diese können dann in Gruppen über ein Portal erreicht und gespielt werden.
 
 **Kurzbeschreibung**
 
@@ -8,7 +8,7 @@ _Unvollständig!_
 
 Das erstellen eines Dungeons erfolgt in einer neuen Welt im Creative Mode, wobei durch verschiedene Schilder Spawnpunkte für Mobs, sowie Nachrichten, Checkpoints und auch komplexe Redstone- und Blockänderungen festgelegt werden können. Der Spieler, der das Dungeon bei Fertigstellung spielen kann, wird sich diesen Herausforderungen stellen müssen. Als Belohnung können Kisten verteilt werden, die, vom Spieler erreicht, Items enthalten, die der Spieler nach Beendigung des Dungeons erhält.
 
-Nachdem man einen Lobbyraum zum Wählen spielbaren Klasse erstellt hat, können Spieler das erstellte Dunkeln spielen, indem sie es durch ein Portal betreten. Sie können nun aber keine Blöcke mehr ändern, außer in Kisten gefundene Schalter, oder andere Definierte Items, setzen. Sie kämpfen sich durch Monster, Jump´n´Runs und andere Herausforderungen, bis sie das Ende erreichen. Nun kommen sie mitsamt ihrer Belohnungen zurück durchs Portal. Sterben sie auf dem Weg dahin behalten sie ihr Inventar und spawnen am letzten Checkpoint.
+Nachdem man einen Lobbyraum zum Wählen spielbaren Klasse erstellt hat, können Spieler das erstellte Dungeon spielen, indem sie es durch ein Portal betreten. Sie können nun aber keine Blöcke mehr ändern, außer in Kisten gefundene Schalter, oder andere Definierte Items, setzen. Sie kämpfen sich durch Monster, Jump´n´Runs und andere Herausforderungen, bis sie das Ende erreichen. Nun kommen sie mitsamt ihrer Belohnungen zurück durchs Portal. Sterben sie auf dem Weg dahin behalten sie ihr Inventar und spawnen am letzten Checkpoint.
 
 Weitere Informationen und Details zum erstellen von Dungeons finden sich auf den folgenden Seiten:
 
