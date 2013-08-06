@@ -255,7 +255,7 @@ Sign will be triggered when a player uses the Item "Scroll" with a rightclick. T
 Sign will be triggered when the mob "Boss" was killed. The name of the mob may be the type (as sample "zombie"), or the name of a custom mob from the config.yml
 
 ***
-### Mehrere Auslöser
+### Multiple Triggers
 
 ![Multiple Triggers](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/ManyTriggers.png)
 
