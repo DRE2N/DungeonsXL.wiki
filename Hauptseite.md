@@ -10,6 +10,8 @@ Das erstellen eines Dungeons erfolgt in einer neuen Welt im Creative Mode, wobei
 
 Nachdem man einen Lobbyraum zum Wählen spielbaren Klasse erstellt hat, können Spieler das erstellte Dungeon spielen, indem sie es durch ein Portal betreten. Sie können nun aber keine Blöcke mehr ändern, außer in Kisten gefundene Schalter, oder andere Definierte Items, setzen. Sie kämpfen sich durch Monster, Jump´n´Runs und andere Herausforderungen, bis sie das Ende erreichen. Nun kommen sie mitsamt ihrer Belohnungen zurück durchs Portal. Sterben sie auf dem Weg dahin behalten sie ihr Inventar und spawnen am letzten Checkpoint.
 
+***Deutsche Sprachdaten herunterladen:*** [de.yml](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/de.yml)
+
 Weitere Informationen und Details zum erstellen von Dungeons finden sich auf den folgenden Seiten:
 
 * [**Hauptkonfiguration**](https://github.com/DieReicheErethons/DungeonsXL/wiki/Main-config-(DE\))  
