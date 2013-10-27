@@ -1,7 +1,7 @@
 <pre><code>#Main Configuration of DungeonsXL (config.yml in DungeonsXL folder)
 
 #Languagefile that can be found in DungeonsXL/languages folder
-language: de
+language: en
 
 #If the features of Spout should be used
 enableSpout: false
