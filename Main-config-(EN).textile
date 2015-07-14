@@ -3,9 +3,6 @@
 #Languagefile that can be found in DungeonsXL/languages folder
 language: en
 
-#If the features of Spout should be used
-enableSpout: false
-
 #Work in Progress
 enableEconomy: false
 
@@ -22,4 +19,5 @@ tutorial:
     
 #Default Configuration for Dungeons
 #If a value in the config.yml of an individual Dungeon is missing, the value of this Configuration is used.
-default:</code></pre>
+default:
+</code></pre>
