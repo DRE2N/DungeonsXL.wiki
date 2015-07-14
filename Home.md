@@ -6,6 +6,10 @@ It adds the possibility to create custom dungeons or adventure maps with ease.
 
 **Fine, so how does it work?**
 
+Let's explain it step by step.
+
+First of all, create a dungeon (e.g. /dxl create mycooldungeon). You'll be teleported into a flat world where you can build.
+
 #### Commands
 
 * /dungeonsxl,dxl - main command. If you do not enter any arguments, help page 1 will show up.
@@ -69,8 +73,5 @@ The Main Configfile of DungeonsXL. It contains different preferences and configu
 * [**Dungeon Configuration**](https://github.com/DieReicheErethons/DungeonsXL/wiki/Dungeon-config-(EN\)  
 The Dungeon configfile every Dungeon has. It contains individual preferences, but also messages, invited players, custom mobs, etc.
 
-* [**Signs**](https://github.com/DieReicheErethons/DungeonsXL/wiki/Signs)  
+* [**Signs**](https://github.com/DieReicheErethons/DRE2N/wiki/Signs)  
 The different Signs, that can be placed to spawn mobs, etc.
-
-* [**Commands**](https://github.com/DieReicheErethons/DungeonsXL/wiki/Commands-%5BEN%5D)  
-Commands to create, edit, leave, etc. and their permissions and descriptions.
