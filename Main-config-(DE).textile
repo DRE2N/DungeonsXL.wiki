@@ -3,9 +3,6 @@
 #Sprachdatei welche man unter DungeonsXL/languages findet
 language: de
 
-#Ob die Features von Spout verwendet werden sollen
-enableSpout: false
-
 #Work in Progress
 enableEconomy: false
 
