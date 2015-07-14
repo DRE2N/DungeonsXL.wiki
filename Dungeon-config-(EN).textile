@@ -19,17 +19,18 @@ mustFinishOne:
 
 #All of these Dungeons must be finished
 mustFinishAll:
-  - sku
-  - Lordstone
+  - jumpinjackflash
+  - highwaytohell
+  - wontgetfooledagain
 
 #Max time in hours after the last finish of one of the Dungeons above
 timeLastPlayed: 336
 
-#If only players with SpoutCraft can play the Dungeon (Warning: enableSpout has to be true!)
-spoutCraftOnly: false
+#Shall players play the dungeon with their own items or do you want to use classes?
+keepInventory: false
 
-#Url to a texturepack (.zip) which is shown to the player when he enters the Dungeon (Warning: enableSpout has to be true!)
-spoutTexturepackURL: 
+#Amount of lives a player initially has when he enters a dungeon
+initialLives: 3
 
 #Classes to choose from
 classes:
@@ -47,8 +48,6 @@ classes:
     - 364,1
     #If the class has a tamed dog, that respawns on death
     dog: false
-    #Url to a character-skin (Warning: enableSpout has to be true!)
-    spoutSkinURL:
   Tank:
     items:
     - 279,1
@@ -100,15 +99,8 @@ classes:
 
 #Messages also to be created with /dxl msg
 message:
-  '1': In diesem ganzen Hof hat es solche seltsame rote Steine.. was haben die zu bedeuten?
-  '2': Als ihr die Kirche betretet, laeuft euch ein schauer den Ruecken hinab...
-  '3': ssssssssssss
-  '4': Lohnt es sich wirklich in diesen Duesteren Wald zu gehen?
-  '5': Der Boden zittert leicht. Was erwartet euch?
-  '6': Das zittern wird immer staerker.
-  '7': Ihr hoert einen markerschuetternden Schrei!
-  '8': Glueckwunsch ihr habt die erste Instanz erfolgreich gemeistert!
-  '9': Hier unten riecht es nicht wirklich angenehm...
+  '1': Welcome to this dungeon!
+  '2': Another message
 
 #Items you cannot drop or destroy
 secureObjects:
@@ -116,7 +108,7 @@ secureObjects:
 
 #Players who can to edit the Dungeon (/dxl invite)
 invitedPlayers:
-- arktoz
+- Sataniel
 
 #MobTypes that can be used in the Dungeon
 mobTypes:
@@ -145,7 +137,7 @@ mobTypes:
       1:
         #Item-Id
         id: 35
-        #Item-Data (As Sample for colored wool)
+        #Item-Data (As sample for colored wool)
         data: 9 
         #Count (default 1)
         amount: 2
@@ -155,9 +147,9 @@ mobTypes:
           - DAMAGE_ALL 2
           - DURABILITY 10
         #Item-Name
-        name: 'The Wool'
+        name: 'The wool'
         #Item-Description (Split multiple lines with '//')
-        lore: 'Finest Wolle!//Very fine!'
+        lore: 'Finest wool!//Very fine!'
         #Drop Chance (0-100) (default 100)
         chance: 50
       2:
@@ -166,8 +158,7 @@ mobTypes:
           - DAMAGE_ALL 5
           - DURABILITY 10
         name: 'Destroyer'
-        lore: '10 Dmg'
-    #Skin for Mob (only with Spout + Spoutcraft)
-    spoutSkinURL: url
+        lore: '10 Dmg'    
+
     
 </code></pre>
