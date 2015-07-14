@@ -28,6 +28,17 @@ It adds the possibility to create custom dungeons or adventure maps with ease.
 * /dungeonsxl,dxl lives <playrt> - show the lives a player has left
 * /dungeonsxl,dxl reload - reloads configuration and save files
 
+#### Permissions
+Permissions are faithful to command argument one: Simply use dxl.<argument>. This commands do not have a node, though:
+
+* /dxl escape
+* /dxl leave
+* /dxl chat
+* /dxl list
+* /dxl lives
+
+Note that you can edit dungeons even if you do not have permission to do so if you are invited.
+
 #### Compatibilty
 
 _Server_
