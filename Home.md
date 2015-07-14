@@ -12,6 +12,10 @@ First of all, create a dungeon (e.g. /dxl create mycooldungeon). You'll be telep
 
 *A DXL sign contains this lines: 1. [DXL] / 2. dungeonname / 3. amountofgroups,amountofplayerspergroup
 
+If you became familiar with the basics, you can unleash the whole potential of DXL if you learn a littlebit about its configuration.
+
+It's important to know that there are two types of configuration files: A global one and one per dungeon. The global one contains not only global configuration but also a basic per dungeon configuration that is called by every dungeon that doesn't have its own one. If you want to go into detail and to create different classes per dungeon, then you should copy the per dungeon config.yml from the wiki to plugins/DungeonsXL/dungeons/*dungeonname*/config.yml and modify it to match your needs.
+
 #### Commands
 
 * /dungeonsxl,dxl - main command. If you do not enter any arguments, help page 1 will show up.
@@ -63,17 +67,3 @@ _UUIDs_
 _Known incompatibilities_
 
 * Towny
-
-
-
-First of all,
-Further informations and details to the creation of Dungeons can be found on the following pages:
-
-* [**Main Configuration**](https://github.com/DieReicheErethons/DungeonsXL/wiki/Main-config-(EN\)  
-The Main Configfile of DungeonsXL. It contains different preferences and configurations, that can be used as fallback to missing preferences of the individual Dungeons.
-
-* [**Dungeon Configuration**](https://github.com/DieReicheErethons/DungeonsXL/wiki/Dungeon-config-(EN\)  
-The Dungeon configfile every Dungeon has. It contains individual preferences, but also messages, invited players, custom mobs, etc.
-
-* [**Signs**](https://github.com/DieReicheErethons/DRE2N/wiki/Signs)  
-The different Signs, that can be placed to spawn mobs, etc.
