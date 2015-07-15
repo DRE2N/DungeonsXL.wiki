@@ -10,7 +10,17 @@ Let's explain it step by step.
 
 First of all, create a dungeon (e.g. /dxl create mycooldungeon). You'll be teleported into a flat world where you can build. There, you can place [signs](https://github.com/DieReicheErethons/DRE2N/wiki/Signs) that will do actions when a player or a group of players plays the dungeon. For example, a sign can spawn mobs, define a breakable block or change a normal chest into a reward chest that gives items to your players when they finished the dungeon. Create a lobby with the [lobby] sign as described at the sign instructions page. Players team up and get into the lobby using [DXL] signs and a portal you define in the main world (/dxl portal). In the lobby, your players will be able to select a configurable class. When everyone has one and clicked at the [ready] sign, the group is teleported to the [start] sign inside your creation and has to find the [end] sign. They succeed if everyone touches the sign before he loses his last life.
 
-*A DXL sign contains this lines: 1. [DXL] / 2. dungeonname / 3. amountofgroups,amountofplayerspergroup
+*Some basic information concerning signs:
+
+A group sign contains this lines: 1. [DXL] / 2. Group / 3. dungeon name / 4. amount of groups,amount of players per group.
+
+![[DXL] / Group / TEST / 1,3](https://proxy.spigotmc.org/b1b510ba834350baad225bb8cc67e94719741a95?url=http%3A%2F%2Ffs2.directupload.net%2Fimages%2F150715%2Fav897yeq.png)
+
+You should create a leave sign as well. It allows a player to leave his group.
+
+![[DXL] / Leave](https://proxy.spigotmc.org/5bc61dc606530c3379ea9a753ce4a73283e1da43?url=http%3A%2F%2Ffs2.directupload.net%2Fimages%2F150715%2Futbtnw9l.png)
+
+Inside dungeons, you can use [this](https://github.com/DRE2N/DungeonsXL/wiki/Signs) signs. A German documentation is available [here](https://github.com/DRE2N/DungeonsXL/wiki/Schilder).
 
 If you became familiar with the basics, you can unleash the whole potential of DXL if you learn a littlebit about its configuration.
 
