@@ -65,8 +65,12 @@ In addition, each sign has its own permission node. This nodes are dxl.sign.<sig
 
 _Server_
 
-* CraftBukkit for Minecraft 1.8.4 - 1.8.7
+* CraftBukkit for Minecraft 1.7.9 - 1.8.7*
 * CraftBukkit mods like Spigot or SportBukkit for the same version
+
+*DungeonsXL works with 1.7.9 and higher. However, support for 1.8.x has a higher priority than support for 1.7.x. Some API stuff changed and DXL is coded to be used with the latest version of CraftBukkit, so it's possible that some things do not work as good as with 1.8.x. Known caveats if you use 1.7.x:
+
+* /dxl deleteportal does not work
 
 _Java_
 
@@ -74,7 +78,7 @@ _Java_
 
 _UUIDs_
 
-* Not supported, but it's not that important.
+* Supported.
 
 _Known incompatibilities_
 
