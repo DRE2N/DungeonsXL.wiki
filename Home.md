@@ -59,6 +59,8 @@ Permissions are faithful to command argument one: Simply use dxl.<argument>. Thi
 
 Note that you can edit dungeons even if you do not have permission to do so if you are invited.
 
+In addition, each sign has its own permission node. This nodes are dxl.sign.<sign name> (e.g. dxl.sign.chest).
+
 #### Compatibilty
 
 _Server_
