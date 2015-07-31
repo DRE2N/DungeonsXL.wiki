@@ -48,8 +48,8 @@ Dies erstellt die Klassenauswahl Schilder. Man braucht nur ein Schild. Die Klass
 ***
 
 ![Mob Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Mob.png)
-
-Dies erstellt einen Mob-Spawnpoint. 
+![MM Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/MM.png)
+Dies erstellt einen Mob-Spawnpoint. Seit v0.9.5 unterstützt DungeonsXL MythicMobs. Diese werden bezüglich Trigger und Permission genau wie DXLs Custom Mobs und Vanilla Mobs behandelt.
 
 <table>
   <tr>
