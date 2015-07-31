@@ -1,3 +1,5 @@
+Bitte beachte, dass dies ein <b>BEISPIEL-FILE</b> ist. Es lässt sich nicht ohne editiert zu werden kopieren und benutzen.
+
 <pre><code>#Dungeonkonfiguration von DungeonsXL (config.yml im DungeonsXL/dungeon/%DungeonName% Ordner)
 
 #Ob die Lobby deaktiviert ist. Dies ist nur für Instanzen welche man alleine absolviert und bei der man keine Klasse auswählen kann.
@@ -13,6 +15,7 @@ timeToNextPlay: 72
 #Work in Progress
 timeToNextLoot: 12
 
+#STELLE SICHER, DASS DU DIESEN ABSCHNITT BEARBEITET HAST!
 #Eines dieser Dungeons muss geschafft sein ("any" wenn egal welches)
 mustFinishOne:
   - any
