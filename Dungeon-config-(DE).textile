@@ -100,7 +100,8 @@ classes:
 #DAMAGE_ALL, DAMAGE_ARTHROPODS, DAMAGE_UNDEAD, DIG_SPEED, DURABILITY, FIRE_ASPECT, KNOCKBACK,
 #LOOT_BONUS_BLOCKS, LOOT_BONUS_MOBS, OXYGEN, PROTECTION_ENVIRONMENTAL, PROTECTION_EXPLOSIONS,
 #PROTECTION_FALL, PROTECTION_FIRE, PROTECTION_PROJECTILE, SILK_TOUCH, THORNS, WATER_WORKER
-#Beschreibung: http://jd.bukkit.org/rb/apidocs/org/bukkit/enchantments/Enchantment.html
+#Beschreibung: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
+
 
 #Nachrichten, welche man auch mit /dxl msg erstellen kann
 message:
