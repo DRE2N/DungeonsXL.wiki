@@ -15,6 +15,7 @@ timeToNextPlay: 72
 #Work in Progress
 timeToNextLoot: 12
 
+#MAKE SURE YOU EDIT THIS PART!
 #One of these Dungeons must be finished ("any" for any dungeon)
 mustFinishOne:
   - any
