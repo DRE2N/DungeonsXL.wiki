@@ -102,7 +102,6 @@ classes:
 #PROTECTION_FALL, PROTECTION_FIRE, PROTECTION_PROJECTILE, SILK_TOUCH, THORNS, WATER_WORKER
 #Beschreibung: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
 
-
 #Nachrichten, welche man auch mit /dxl msg erstellen kann
 message:
   '1': Willkommen in diesem Dungeon!
