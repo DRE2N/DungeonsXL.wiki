@@ -1,3 +1,5 @@
+Note that this is an <b>EXAMPLE FILE</b>. You can't just grab it and assume that it works as is.
+
 <pre><code>#Dungeon Configuration of DungeonsXL (config.yml in DungeonsXL/dungeon/%DungeonName% folder)
 
 #If the Lobby is disabled. This applies only to Dungeons that have to be solved alone and where there are no classes to choose from.
@@ -95,7 +97,7 @@ classes:
 #DAMAGE_ALL, DAMAGE_ARTHROPODS, DAMAGE_UNDEAD, DIG_SPEED, DURABILITY, FIRE_ASPECT, KNOCKBACK,
 #LOOT_BONUS_BLOCKS, LOOT_BONUS_MOBS, OXYGEN, PROTECTION_ENVIRONMENTAL, PROTECTION_EXPLOSIONS,
 #PROTECTION_FALL, PROTECTION_FIRE, PROTECTION_PROJECTILE, SILK_TOUCH, THORNS, WATER_WORKER
-#Description: http://jd.bukkit.org/rb/apidocs/org/bukkit/enchantments/Enchantment.html
+#Description: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
 
 #Messages also to be created with /dxl msg
 message:
@@ -107,8 +109,9 @@ secureObjects:
 - 69
 
 #Players who can to edit the Dungeon (/dxl invite)
+#You can add both UUIDs and names.
 invitedPlayers:
-- Sataniel
+- sataniel
 
 #MobTypes that can be used in the Dungeon
 mobTypes:
