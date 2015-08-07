@@ -48,8 +48,9 @@ Creates the class signs. Only one sign is needed. The classes will be expanded i
 ***
 
 ![Mob Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Mob.png)
+![MM Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/MythicMobs.png)
 
-Creates a Mob-Spawnpoint.
+Creates a Mob-Spawnpoint. As of v0.9.5, DungeonsXL supports MythicMobs. Triggers and permissions are faithful to  the built in (custom / vanilla) mobs feature.
 
 <table>
   <tr>
