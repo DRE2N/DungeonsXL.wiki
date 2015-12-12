@@ -30,7 +30,13 @@ mustFinishAll:
 timeLastPlayed: 336
 
 #Shall players play the dungeon with their own items or do you want to use classes?
-keepInventory: false
+keepInventoryOnEnter: false
+#Shall players lose their items when they die (do not mix up this with "onEscape"!)?
+keepInventoryOnDeath: false
+#Shall players keep their inventory when they finish the dungeon?
+keepInventoryOnFinish: false
+#Shall players keep their inventory when they leave the dungeon without succeeding?
+keepInventoryOnEscape: false
 
 #Amount of lives a player initially has when he enters a dungeon
 initialLives: 3
