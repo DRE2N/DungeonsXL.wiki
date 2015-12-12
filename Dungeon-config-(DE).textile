@@ -30,7 +30,13 @@ mustFinishAll:
 timeLastPlayed: 336
 
 #Sollen Spieler ihre eigenen Items benutzen, oder benutzt Du lieber Klassen?
-keepInventory: false
+keepInventoryOnEnter: false
+#Sollen Spieler ihre Items verlieren, wenn sie sterben (nicht mit "onEscape" verwechseln!)?
+keepInventoryOnDeath: false
+#Sollen Spieler ihr Inventar behalten, wenn sie den Dungeon abschließen?
+keepInventoryOnFinish: false
+#Sollen Spieler ihr Inventar behalten, wenn sie den Dungeon erfolglos beenden?
+keepInventoryOnEscape: false
 
 #Anzahl der Leben, die ein Spieler zuerst hat, wenn er einen Dungeon betritt
 initialLives: 3
