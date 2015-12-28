@@ -1,3 +1,17 @@
+== Globale Schilder
+Bei DungeonsXL gibt es Schilder, die in der Hauptwelt Deines Servers platziert werden und Spielern das Bilden von Partys erlauben, damit sie den Dungeon looten können.
+
+Ein Gruppenschild besteht aus diesen Zeilen:
+
+![[DXL] / Group / TEST / 1,3](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Group.png)
+
+Die dritte Zeile beinhaltet den Namen des Dungeons oder, wenn nur ein Floor gespielt werden soll, der einzigen Map. Die letzte Zeile definiert die Anzahl der Gruppen, die maximal zeitgleich spielen können, die Anzahl der Spieler in einer Gruppe und, wenn man noch eine weitere Variable hinzufügt, ob es sich um einen ganzen Dungeon (Multi-Floor-Dungeon; MFD) oder nur eine Map (Single-Floor-Dungeon; SFD) handelt. Will man also ein Gruppenschild für einen MFD erstellen, so ist die letzte Zeile z.B. "3,4,+", im Falle eines SFDs schlicht "3,4".
+
+Anstatt den Befehl nutzen zu lassen, kann man auch ein Leave-Schild neben das Portal setzen.
+
+![[DXL] / Leave](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Leave.png)
+
+== Edit-Schilder
 Im Editiermodus kann man verschiedene Schilder hinsetzen welche verschiedene Funktionen bewirken, wenn sie ausgelöst werden. Sie sind später im Spielmodus nicht mehr sichtbar.  
 Die erste Zeile des Schildes beschreibt die Art. In den mittleren beiden Zeilen werden zusätzliche Informationen angegeben. Die untere Zeile beinhaltet die Auslöser, die das Schild auslösen.
 
@@ -37,6 +51,12 @@ Dieses Schild definiert den Punkt an welchem der Dungeon startet. Nach dem alle 
 ![End Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/End.png)
 
 Wird dieses Schild ausgelöst, z.B. durch Berührung durch jeden Spieler, so ist der Dungeon geschafft.
+
+***
+
+![Floor Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Floor.png)
+
+Wird dieses Schild ausgelöst, z.B. durch Berührung durch jeden Spieler, so ist der Floor geschafft und der Spieler wird in den nächsten Floor teleportiert. Wird in der zweiten Zeile kein Floor spezifiziert, so wird der Spieler in einen zufälligen Floor aus der Liste in der Konfigurationsdatei des Dungeons teleportiert, solange die floorCount-Zahl noch über 0 ist.
 
 ***
 
