@@ -6,6 +6,7 @@
 ### Administrator's guide
 * [General information](general-information)
 * [Changelog](changelog)
+* [Signs](signs)
 * [Administrator commands](administrator-commands)
 * [Main configuration](main-configuration)
 * [Dungeon configuration](dungeon-configuration)
@@ -24,6 +25,7 @@
 ### Administratorenanleitung
 * [Grundlegende Informationen](grundlegende-informationen)
 * [Versionsgeschichte](versionsgeschichte)
+* [Schilder](schilder)
 * [Administratorenbefehle](administratorenbefehle)
 * [Hauptkonfiguration](hauptkonfiguration)
 * [Dungeonkonfiguration](dungeonkonfiguration)
