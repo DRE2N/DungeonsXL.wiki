@@ -1,4 +1,4 @@
-### General information
+# General information
 
 ## What is DungeonsXL?
 DungeonsXL is a plugin for CraftBukkit which adds the possibility to create complex custom adventure maps and dungeons with ease.
