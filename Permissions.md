@@ -1,4 +1,4 @@
-= Permissions
+# Permissions
 
 | Permission node    | Explanation                    | Default |
 |--------------------|--------------------------------|---------|
