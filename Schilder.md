@@ -298,3 +298,5 @@ Spielerspezifische Auslöser sind die, in die möglicherweise nur ein einzelner 
 Beispiel: Eine Nachricht, die in einem bestimmten Umkreis ausgelöst wird. Die Nachricht erscheint nur den Spielern, der sich innerhalb dieses Umkreises befindet.
 
 Natürlich können die anderen Spieler das Schild daraufhin auch auslösen.
+
+_© 2012-2013 Frank Baumann & Milan Albrecht, alle Rechte vorbehalten_
