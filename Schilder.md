@@ -1,4 +1,6 @@
-== Globale Schilder
+# Schilder
+
+## Globale Schilder
 Bei DungeonsXL gibt es Schilder, die in der Hauptwelt Deines Servers platziert werden und Spielern das Bilden von Partys erlauben, damit sie den Dungeon looten können.
 
 Ein Gruppenschild besteht aus diesen Zeilen:
@@ -11,7 +13,7 @@ Anstatt den Befehl nutzen zu lassen, kann man auch ein Leave-Schild neben das Po
 
 ![[DXL] / Leave](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Leave.png)
 
-== Edit-Schilder
+## Edit-Schilder
 Im Editiermodus kann man verschiedene Schilder hinsetzen welche verschiedene Funktionen bewirken, wenn sie ausgelöst werden. Sie sind später im Spielmodus nicht mehr sichtbar.  
 Die erste Zeile des Schildes beschreibt die Art. In den mittleren beiden Zeilen werden zusätzliche Informationen angegeben. Die untere Zeile beinhaltet die Auslöser, die das Schild auslösen.
 
