@@ -29,6 +29,7 @@ Supported.
 ## Known incompatibilities
 * Towny
 * Corpses
+
 Try PerWorldPlugins to fix it!
 
 # [Development builds](https://dre2n.github.io/DungeonsXL.html)
