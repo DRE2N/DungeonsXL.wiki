@@ -276,3 +276,5 @@ Playerspecific triggers are those, in that only a single player may be involved.
 Sample: A message, that will be triggered through distance. The message appears only for the players, that ar within the given radius.
 
 Of course the other players can still trigger that sign afterwards.
+
+_© 2012-2013 Frank Baumann & Milan Albrecht, all rights reserved_
