@@ -15,3 +15,9 @@
 | lives | Shows the lives a player has left |
 |  | General status information |
 | msg | Show or edit a message |
+| play | Allows the player to join a game without a portal |
+| portal | Creates a portal that leads into a dungeon |
+| reload | Reloads the plugin |
+| save | Saves the current dungeon |
+| test | Tests a dungeon |
+| uninvite | Uninvite a player to edit a dungeon |
