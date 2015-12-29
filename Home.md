@@ -1,0 +1,33 @@
+## [Home](home)
+
+## English documentation
+### [User's guide](users-guide)
+
+### Administrator's guide
+* [General information](general-information)
+* [Changelog](changelog)
+* [Signs](signs)
+* [Administrator commands](administrator-commands)
+* [Main configuration](main-configuration)
+* [Dungeon configuration](dungeon-configuration)
+* [Floor configuration](floor-configuration)
+* [Permissions](permissions)
+
+### Developer's guide
+* [License](https://github.com/DRE2N/DungeonsXL/blob/master/LICENSE)
+* [API tutorial](api-tutorial)
+* [JavaDoc](http://feuerstern.bplaced.net/javadocs/dxl/)
+* [Contributions](contributions)
+
+## Deutsche Dokumentation
+### [Benutzeranleitung](benutzeranleitung)
+
+### Administratorenanleitung
+* [Grundlegende Informationen](grundlegende-informationen)
+* [Versionsgeschichte](versionsgeschichte)
+* [Schilder](schilder)
+* [Administratorenbefehle](administratorenbefehle)
+* [Hauptkonfiguration](hauptkonfiguration)
+* [Dungeonkonfiguration](dungeonkonfiguration)
+* [Ebenenkonfiguration](ebenenkonfiguration)
+* [Rechte](rechte)
