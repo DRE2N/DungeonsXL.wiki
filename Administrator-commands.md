@@ -11,6 +11,7 @@
 | help | Shows the help page |
 | invite | Invite a player to edit a dungeon |
 | leave | Leaves the current dungeon | /dxl leave |
-| list | Lists all dungeons | /dxl list (<dungeon|map|loaded>) (<dungeon>)
+| list | Lists all dungeons | /dxl list (<dungeons|maps|loaded>) (<dungeon>)
 | lives | Shows the lives a player has left | /dxl lives (<player>) |
-| main | General status information | /dxl | msg | Show or edit a message | /dxl msg <id> '<msg>' |
+| main | General status information | /dxl |
+| msg | Show or edit a message | /dxl msg <id> '<msg>' |
