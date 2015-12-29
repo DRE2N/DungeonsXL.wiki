@@ -1,7 +1,7 @@
 # Administrator commands
 
-| Command | Description | Usage |
-|---------|-------------|-------|
+| Command | Description | Usage           |
+|---------|-------------|-----------------|
 | break | Break a block protected by DungeonsXL |
 | chat | Change the chat mode |
 | chatspy | Dis/enables the spymode |
