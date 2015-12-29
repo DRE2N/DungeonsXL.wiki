@@ -1,7 +1,7 @@
 # Administrator commands
 
-| Command | Description | Usage           |
-|---------|-------------|--------------------------|
+| Command | Description |
+|---------|-------------|
 | break | Break a block protected by DungeonsXL |
 | chat | Change the chat mode |
 | chatspy | Dis/enables the spymode |
@@ -10,8 +10,8 @@
 | escape | Leaves the current dungeon, without saving! |
 | help | Shows the help page |
 | invite | Invite a player to edit a dungeon |
-| leave | Leaves the current dungeon | /dxl leave |
-| list | Lists all dungeons | /dxl list <dungeons|maps|loaded> <dungeon>
-| lives | Shows the lives a player has left | /dxl lives <player> |
-| main | General status information | /dxl |
-| msg | Show or edit a message | /dxl msg <id> '<msg>' |
+| leave | Leaves the current dungeon |
+| list | Lists all dungeons |
+| lives | Shows the lives a player has left |
+|  | General status information |
+| msg | Show or edit a message |
