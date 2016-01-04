@@ -1,4 +1,4 @@
-## [Home](home)
+# Home
 
 ## English documentation
 ### [User's guide](users-guide)
