@@ -18,7 +18,7 @@ DungeonsXL is a plugin for CraftBukkit which adds the possibility to create comp
 ## Server
 
 ### Recommended: CraftBukkit or any CB mod for Minecraft 1.8 - 1.8.8
-### Supported: CraftBukkit or any CB mod for Minecraft 1.7.9 . 1.8.8
+### Supported: CraftBukkit or any CB mod for Minecraft 1.7.9 - 1.8.8
 
 ## Java
 7 and higher.
