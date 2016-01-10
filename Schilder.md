@@ -56,7 +56,7 @@ Wird dieses Schild ausgelöst, z.B. durch Berührung durch jeden Spieler, so ist
 
 ***
 
-![Floor Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Floor.png)
+![Floor Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Floor.png)
 
 Wird dieses Schild ausgelöst, z.B. durch Berührung durch jeden Spieler, so ist der Floor geschafft und der Spieler wird in den nächsten Floor teleportiert. Wird in der zweiten Zeile kein Floor spezifiziert, so wird der Spieler in einen zufälligen Floor aus der Liste in der Konfigurationsdatei des Dungeons teleportiert, solange die floorCount-Zahl noch über 0 ist.
 
@@ -66,7 +66,13 @@ Wird dieses Schild ausgelöst, z.B. durch Berührung durch jeden Spieler, so ist
 
 Dies erstellt die Klassenauswahl Schilder. Man braucht nur ein Schild. Die Klassen werden dann beliebig weit nach rechts expandiert. Falls es nicht genügend Platz für alle Klassen hat, so kann man ein 2. Schild erstellen.
 
-***  
+***
+***
+
+![Cmd Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Cmd.png)
+
+Dieses Schild benötigt [CommandsXL](https://github.com/DRE2N/CommandsXL). Dieses Schild führt einen CXL-Command aus, wobei die zweite Zeile den Befehlsnamen spezifiziert und die dritte die Verzögerung bis zur Ausführung und den Modus ausführt: Die Befehle können von der Konsole ("console"), als Operator ("op") oder einfach mit den Rechten des Spielers ("defaukt") ausgeführt werden.
+
 ***
 
 ![Mob Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Mob.png)
