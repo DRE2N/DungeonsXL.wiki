@@ -66,7 +66,7 @@ Wird dieses Schild ausgelöst, z.B. durch Berührung durch jeden Spieler, so ist
 
 Dies erstellt die Klassenauswahl Schilder. Man braucht nur ein Schild. Die Klassen werden dann beliebig weit nach rechts expandiert. Falls es nicht genügend Platz für alle Klassen hat, so kann man ein 2. Schild erstellen.
 
-***
+***  
 ***
 
 ![Cmd Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Cmd.png)
