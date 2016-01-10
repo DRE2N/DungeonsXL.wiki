@@ -1,7 +1,23 @@
-In the Editmode you can place different signs, that have different functions, when they are triggered. In Gamemode they aren't visible anymore.  
-The first line determines the type. The two lines in the middle contain additional values. The bottommost line contains the Triggers, that trigger the sign.
+# Signs
 
-Every Dungeon needs at least these signs:
+## Global signs
+Bei DungeonsXL gibt es Schilder, die in der Hauptwelt Deines Servers platziert werden und Spielern das Bilden von Partys erlauben, damit sie den Dungeon looten können.
+
+Ein Gruppenschild besteht aus diesen Zeilen:
+
+![[DXL] / Group / TEST / 1,3](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Group.png)
+
+Die dritte Zeile beinhaltet den Namen des Dungeons oder, wenn nur ein Floor gespielt werden soll, der einzigen Map. Die letzte Zeile definiert die Anzahl der Gruppen, die maximal zeitgleich spielen können, die Anzahl der Spieler in einer Gruppe und, wenn man noch eine weitere Variable hinzufügt, ob es sich um einen ganzen Dungeon (Multi-Floor-Dungeon; MFD) oder nur eine Map (Single-Floor-Dungeon; SFD) handelt. Will man also ein Gruppenschild für einen MFD erstellen, so ist die letzte Zeile z.B. "3,4,+", im Falle eines SFDs schlicht "3,4".
+
+Anstatt den Befehl nutzen zu lassen, kann man auch ein Leave-Schild neben das Portal setzen.
+
+![[DXL] / Leave](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Leave.png)
+
+## Edit signs
+In the edit mode you can place different signs with different functions executed when they are triggered. They won't appear in game mode.
+The first line determines the type. The two lines in the middle contain additional values. The bottommost line contains the triggers executing the sign functions.
+
+Each dungeon needs at least these signs:
 
 * lobby
 * ready
@@ -12,13 +28,13 @@ Every Dungeon needs at least these signs:
 
 ![Lobby Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Lobby.png)
 
-Creates a Lobby Spawnpoint
+Creates a lobby spawn point
 
 ***
 
 ![Ready Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Ready.png)
 
-Creates a "Ready" Sign, which, after choosing the class in the Lobby, has to be triggered/klicked to start the Dungeon.
+Creates a "Ready" Sign, which, after choosing the class in the lobby, has to be triggered / klicked to start the dungeon.
 
 ***
 
@@ -36,7 +52,13 @@ This sign sets the Startpoint of the Dungeon. When every Player is ready, they w
 
 ![End Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/End.png)
 
-When triggering this Sign, as Sample through klicking of every Player, the Dungeon is finished.
+When each player of the group triggered this sign, the players finish the dungeon.
+
+***
+
+![Floor Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Floor.png)
+
+Wird dieses Schild ausgelöst, z.B. durch Berührung durch jeden Spieler, so ist der Floor geschafft und der Spieler wird in den nächsten Floor teleportiert. Wird in der zweiten Zeile kein Floor spezifiziert, so wird der Spieler in einen zufälligen Floor aus der Liste in der Konfigurationsdatei des Dungeons teleportiert, solange die floorCount-Zahl noch über 0 ist.
 
 ***
 
@@ -45,6 +67,12 @@ When triggering this Sign, as Sample through klicking of every Player, the Dunge
 Creates the class signs. Only one sign is needed. The classes will be expanded infinitely to the right. If there is not enough space for all signs, you can create a second sign.
 
 ***  
+***
+
+![Cmd Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Cmd.png)
+
+Dieses Schild benötigt [CommandsXL](https://github.com/DRE2N/CommandsXL). Dieses Schild führt einen CXL-Command aus, wobei die zweite Zeile den Befehlsnamen spezifiziert und die dritte die Verzögerung bis zur Ausführung und den Modus ausführt: Die Befehle können von der Konsole ("console"), als Operator ("op") oder einfach mit den Rechten des Spielers ("defaukt") ausgeführt werden.
+
 ***
 
 ![Mob Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Mob.png)
