@@ -1,3 +1,5 @@
+Bitte beachte, dass dies ein <b>BEISPIEL-FILE</b> ist. Es lässt sich nicht ohne editiert zu werden kopieren und benutzen.
+
 <pre><code>#Hauptkonfiguration von DungeonsXL (config.yml im DungeonsXL Ordner)
 
 #Sprachdatei welche man unter DungeonsXL/languages findet
