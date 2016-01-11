@@ -71,7 +71,7 @@ Creates the class signs. Only one sign is needed. The classes will be expanded i
 
 ![Cmd Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Cmd.png)
 
-Dieses Schild benötigt [CommandsXL](https://github.com/DRE2N/CommandsXL). Dieses Schild führt einen CXL-Command aus, wobei die zweite Zeile den Befehlsnamen spezifiziert und die dritte die Verzögerung bis zur Ausführung und den Modus ausführt: Die Befehle können von der Konsole ("console"), als Operator ("op") oder einfach mit den Rechten des Spielers ("defaukt") ausgeführt werden.
+This sign requires [CommandsXL](https://github.com/DRE2N/CommandsXL). It executes a CXL command defined by the name specified in the second line, while line three contains the delay and mode: Commands can be executed by the console ("console"), as an operator ("op") or just with the players own permissions ("default").
 
 ***
 
