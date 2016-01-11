@@ -1,15 +1,15 @@
 # Signs
 
 ## Global signs
-Bei DungeonsXL gibt es Schilder, die in der Hauptwelt Deines Servers platziert werden und Spielern das Bilden von Partys erlauben, damit sie den Dungeon looten können.
+DungeonsXL offers signs which can be placed in the main world of your server to allow players to team up in parties, sothat they can loot the dungeon.
 
-Ein Gruppenschild besteht aus diesen Zeilen:
+A group sign can get created using this lines:
 
 ![[DXL] / Group / TEST / 1,3](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Group.png)
 
-Die dritte Zeile beinhaltet den Namen des Dungeons oder, wenn nur ein Floor gespielt werden soll, der einzigen Map. Die letzte Zeile definiert die Anzahl der Gruppen, die maximal zeitgleich spielen können, die Anzahl der Spieler in einer Gruppe und, wenn man noch eine weitere Variable hinzufügt, ob es sich um einen ganzen Dungeon (Multi-Floor-Dungeon; MFD) oder nur eine Map (Single-Floor-Dungeon; SFD) handelt. Will man also ein Gruppenschild für einen MFD erstellen, so ist die letzte Zeile z.B. "3,4,+", im Falle eines SFDs schlicht "3,4".
+The third line equals the name of the dungeon or, if only one floor shall be played, of the map. The last sign defines the amount of groups who can play parallelly, the amount of players in one group and, if another variable is added, whether a whole dungeon with multiple maps (multi floor dungeon; MFD) or a single map (single floor dungeon; SFD) is specified. The last line for an MFD would therefore be e.g. "3,4,+", for an SFD, it would be "3,4".
 
-Anstatt den Befehl nutzen zu lassen, kann man auch ein Leave-Schild neben das Portal setzen.
+You should also add a leave sign as an alternative for the command.
 
 ![[DXL] / Leave](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Leave.png)
 
