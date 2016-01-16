@@ -58,7 +58,7 @@ When each player of the group triggered this sign, the players finish the dungeo
 
 ![Floor Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Floor.png)
 
-Wird dieses Schild ausgelöst, z.B. durch Berührung durch jeden Spieler, so ist der Floor geschafft und der Spieler wird in den nächsten Floor teleportiert. Wird in der zweiten Zeile kein Floor spezifiziert, so wird der Spieler in einen zufälligen Floor aus der Liste in der Konfigurationsdatei des Dungeons teleportiert, solange die floorCount-Zahl noch über 0 ist.
+When triggered, e.g. because a player punchs it, the floor is finished and the player will be teleported to the next one. If there is no floor specified in the second line, the player will be teleported to a random floor from the list inside the [dungeon configuration](dungeon-configuration) as long as the floorCount is higher than 0.
 
 ***
 
