@@ -1,6 +1,6 @@
 Note that this is an <b>EXAMPLE FILE</b>. You can't just grab it and assume that it works as is.
 
-<pre><code>#Dungeon Configuration of DungeonsXL (config.yml in DungeonsXL/dungeon/%DungeonName% folder)
+<pre><code>#Floor configuration of DungeonsXL (config.yml in DungeonsXL/map/%mapName% folder)
 
 #If the Lobby is disabled. This applies only to Dungeons that have to be solved alone and where there are no classes to choose from.
 isLobbyDisabled: false
@@ -16,11 +16,11 @@ timeToNextPlay: 72
 timeToNextLoot: 12
 
 #MAKE SURE YOU EDIT THIS PART!
-#One of these Dungeons must be finished ("any" for any dungeon)
+#One of these Dungeons must be finished ("any" for any dungeon). If you do not want any, leave this empty.
 mustFinishOne:
   - any
 
-#All of these Dungeons must be finished
+#All of these Dungeons must be finished. If you do not want any, leave this empty.
 mustFinishAll:
   - jumpinjackflash
   - highwaytohell
