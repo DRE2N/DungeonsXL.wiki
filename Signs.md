@@ -64,7 +64,7 @@ When triggered, e.g. because a player punchs it, the floor is finished and the p
 
 ![Classes Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Classes.png)
 
-Creates the class signs. Only one sign is needed. The classes will be expanded infinitely to the right. If there is not enough space for all signs, you can create a second sign.
+Creates a class sign. You will need one sign per class.
 
 ***  
 ***
