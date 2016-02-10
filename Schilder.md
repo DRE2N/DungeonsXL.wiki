@@ -64,7 +64,7 @@ Wird dieses Schild ausgelöst, z.B. durch Berührung durch jeden Spieler, so ist
 
 ![Classes Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Classes.png)
 
-Dies erstellt die Klassenauswahl Schilder. Man braucht nur ein Schild. Die Klassen werden dann beliebig weit nach rechts expandiert. Falls es nicht genügend Platz für alle Klassen hat, so kann man ein 2. Schild erstellen.
+Dies erstellt die Klassenauswahl Schilder. Man benötigt je Klasse ein Schild.
 
 ***  
 ***
