@@ -1,5 +1,3 @@
-# Administrator commands
-
 | Command | Description |
 |---------|-------------|
 | break | Break a block protected by DungeonsXL |
