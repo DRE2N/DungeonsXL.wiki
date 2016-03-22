@@ -6,6 +6,7 @@
 ### Administrator's guide
 * [General information](general-information)
 * [Changelog](changelog)
+* [Getting started](getting-started)
 * [Signs](signs)
 * [Administrator commands](administrator-commands)
 * [Main configuration](main-configuration)
@@ -25,6 +26,7 @@
 ### Administratorenanleitung
 * [Grundlegende Informationen](grundlegende-informationen)
 * [Versionsgeschichte](versionsgeschichte)
+* [Einweisung](einweisung)
 * [Schilder](schilder)
 * [Administratorenbefehle](administratorenbefehle)
 * [Hauptkonfiguration](hauptkonfiguration)
