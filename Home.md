@@ -2,7 +2,7 @@
 ### [User's guide](users-guide)
 
 ### Administrator's guide
-* [General information](../../blob/master/README.md)
+* [General information](../blob/master/README.md)
 * [Changelog](changelog)
 * [Getting started](getting-started)
 * [Signs](signs)
@@ -13,7 +13,7 @@
 * [Permissions](permissions)
 
 ### Developer's guide
-* [License](../../blob/master/LICENSE)
+* [License](../blob/master/LICENSE)
 * [API tutorial](api-tutorial)
 * [JavaDoc](http://feuerstern.bplaced.net/javadocs/dxl/)
 * [Contributions](contributions)
