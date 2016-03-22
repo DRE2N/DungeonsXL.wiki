@@ -1,5 +1,3 @@
-# Signs
-
 ## Global signs
 DungeonsXL offers signs which can be placed in the main world of your server to allow players to team up in parties, sothat they can loot the dungeon.
 
