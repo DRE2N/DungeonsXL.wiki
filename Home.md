@@ -1,10 +1,8 @@
-# Home
-
 ## English documentation
 ### [User's guide](users-guide)
 
 ### Administrator's guide
-* [General information](general-information)
+* [General information](../../blob/master/README.md)
 * [Changelog](changelog)
 * [Getting started](getting-started)
 * [Signs](signs)
@@ -15,7 +13,7 @@
 * [Permissions](permissions)
 
 ### Developer's guide
-* [License](https://github.com/DRE2N/DungeonsXL/blob/master/LICENSE)
+* [License](../../blob/master/LICENSE)
 * [API tutorial](api-tutorial)
 * [JavaDoc](http://feuerstern.bplaced.net/javadocs/dxl/)
 * [Contributions](contributions)
