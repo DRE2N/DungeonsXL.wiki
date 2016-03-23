@@ -2,9 +2,51 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # Upcoming
 _Work in process! The upcoming features list can currently be found [here](https://www.spigotmc.org/resources/dungeonsxl.9488/)._
+## Unconfirmed
+* New features:
+  * Integrations:
+    * Support for CustomMobs
+    * Support for EpicBoss
+
 ## Release
 ### 1.0 or earlier
-* ...
+* Code changes:
+  * Groups API
+  * Split larger methods
+  * Performance tuning:
+    * Copy files asynchronously
+    * Load worlds asynchronously
+  * Rewrite portals: Use PlayerMoveEvent instead to support different portal types
+* New features:
+  * Integrations:
+    * Support for ItemsXL
+    * Support for RPGme
+    * Support for FactionsOne
+    * Support for BetonQuest
+    * Support for Citizens
+  * Built-in support for German and French
+  * GUIs (possibly in an addon!)
+  * More dungeon requirements and rewards:
+    * Permission requirement
+    * Improve treasure inventory
+  * Signs:
+    * Start / lobby sign enhancements
+    * Timer for ready signs
+    * Drop
+    * Lives modifier
+    * Warp
+    * Wait
+  * (Nearly) all features of ZArena:
+    * Mob waves
+    * Globally announce dungeons, group management with commands
+  * Improve triggers
+  * Commands:
+    * Some more administration commands
+  * Support different portal types (-> code changes)
+* Bugfixes:
+  * Fix [portal direction bug](../../issues/9)
+  * Fix [DSavePlayer bug with unknown items](../../issues/20)
+  * Fix [loot inventory bug](../../issues/19)
 
 ## Beta
 ### 0.12
