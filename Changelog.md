@@ -1,7 +1,7 @@
 This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](https://github.com/DieReicheErethons/DungeonsXL) were maintained by the developers of _Die Reiche Erethons_.
 
 # Upcoming
-_Work in process! The upcoming features list can currently be found [here](https://www.spigotmc.org/resources/dungeonsxl.9488/)._
+(https://www.spigotmc.org/resources/dungeonsxl.9488/)._
 ## Unconfirmed
 * New features:
   * Integrations:
@@ -53,10 +53,9 @@ _Work in process! The upcoming features list can currently be found [here](https
   * Fix [portal direction bug](../issues/9)
 
 ### 0.11
-* ...
+[Available at SpigotMC](https://www.spigotmc.org/resources/dungeonsxl.9488/)
 
 # History
-
 ## Beta
 ### 0.10
 * Major part of a major code cleanup
