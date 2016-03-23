@@ -13,10 +13,6 @@ _Work in process! The upcoming features list can currently be found [here](https
 * Code changes:
   * Groups API
   * Split larger methods
-  * Performance tuning:
-    * Copy files asynchronously
-    * Load worlds asynchronously
-  * Rewrite portals: Use PlayerMoveEvent instead to support different portal types
 * New features:
   * Integrations:
     * Support for ItemsXL
@@ -42,15 +38,19 @@ _Work in process! The upcoming features list can currently be found [here](https
   * Improve triggers
   * Commands:
     * Some more administration commands
-  * Support different portal types (-> code changes)
 * Bugfixes:
-  * Fix [portal direction bug](../../issues/9)
-  * Fix [DSavePlayer bug with unknown items](../../issues/20)
-  * Fix [loot inventory bug](../../issues/19)
+  * Fix [DSavePlayer bug with unknown items](../.issues/20)
+  * Fix [loot inventory bug](../issues/19)
 
 ## Beta
 ### 0.12
-* ...
+* Code changes:
+  * Performance tuning:
+    * Copy files asynchronously
+    * Load worlds asynchronously
+  * Rewrite portals: Use PlayerMoveEvent instead to support different portal types
+* Bugfixes:
+  * Fix [portal direction bug](../issues/9)
 
 ### 0.11
 * ...
