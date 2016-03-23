@@ -31,9 +31,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Lives modifier
     * Warp
     * Wait
-  * (Nearly) all features of ZArena:
-    * Mob waves
-    * Globally announce dungeons
   * Improve triggers
   * Commands:
     * Some more administration commands
@@ -48,6 +45,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Copy files asynchronously
     * Load worlds asynchronously
   * Rewrite portals: Use PlayerMoveEvent instead to support different portal types
+* New features:
+  * Globally announce dungeons
 * Bugfixes:
   * Fix [portal direction bug](../issues/9)
 
