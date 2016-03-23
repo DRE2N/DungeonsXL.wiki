@@ -1,6 +1,7 @@
 This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](https://github.com/DieReicheErethons/DungeonsXL) were maintained by the developers of _Die Reiche Erethons_.
 
 # Upcoming
+_Work in process! The upcoming features list can currently be found [here](https://www.spigotmc.org/resources/dungeonsxl.9488/)._
 ## Release
 ### 1.0 or earlier
 * ...
