@@ -33,7 +33,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Wait
   * (Nearly) all features of ZArena:
     * Mob waves
-    * Globally announce dungeons, group management with commands
+    * Globally announce dungeons
   * Improve triggers
   * Commands:
     * Some more administration commands
