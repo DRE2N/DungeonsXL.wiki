@@ -15,12 +15,12 @@ DungeonsXL also provides custom game mechanics to make these worlds interesting.
 ## Features
 * Create as many dungeons as you wish!
 * The instantiation system allows dungeons to be played by multiple groups of players at the same time without clashes.
-* Dungeons are accessable through portals in one of your main worlds. [Weiterlesen...](einweisung#entering-the-dungeon)
-* Invite players to edit single dungeons without the need to give them any further permissions. [Weiterlesen...](einweisung#editing-the-map)
+* Dungeons are accessable through portals in one of your main worlds. [Weiterlesen...](einweisung#den-dungeon-betreten)
+* Invite players to edit single dungeons without the need to give them any further permissions. [Weiterlesen...](einweisung#bearbeiten-der-map)
 * Allow players to build in creative mode safely without any influence to their game progress in the main worlds!
 * Set checkpoints, breakable blocks, triggers, messages and much more through signs in the edit mode. [Weiterlesen...](schilder)
 * Per dungeon configuration (you should try that after you became familiar with the basics of this plugin). [Weiterlesen...](dungeonkonfiguration)
-* Link multiple floors together to create large dungeons with multiple levels. [Weiterlesen...](einweisung#advanced-multi-floor-dungeons-mfds)
+* Link multiple floors together to create large dungeons with multiple levels. [Weiterlesen...](einweisung#fortgeschritten-multi-floor-dungeons-mfds)
 * Use a dungeon as a tutorial and give them a PEX group when they finish it. [Weiterlesen...](hauptkonfiguration)
 
 ## The concept
