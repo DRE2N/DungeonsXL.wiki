@@ -1,3 +1,5 @@
+_This wiki aims to cover the upcoming version **DungeonsXL Beta 0.11**. If you don't use the latest development build, some of the information provided here might not match to 100%._
+
 ## English documentation
 ### [User's guide](users-guide)
 
