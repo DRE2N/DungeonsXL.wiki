@@ -1,5 +1,3 @@
-# Schilder
-
 ## Globale Schilder
 Bei DungeonsXL gibt es Schilder, die in der Hauptwelt Deines Servers platziert werden und Spielern das Bilden von Partys erlauben, damit sie den Dungeon looten können.
 
