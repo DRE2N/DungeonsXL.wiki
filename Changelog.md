@@ -35,7 +35,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Commands:
     * Some more administration commands
 * Bugfixes:
-  * Fix [DSavePlayer bug with unknown items](../.issues/20)
+  * Fix [DSavePlayer bug with unknown items](../issues/20)
   * Fix [loot inventory bug](../issues/19)
 
 ## Beta
