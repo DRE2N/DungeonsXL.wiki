@@ -4,7 +4,7 @@
 ### [User's guide](users-guide)
 
 ### Administrator's guide
-* [General information](general-information)
+* [General information](../../blob/master/README.md)
 * [Changelog](changelog)
 * [Getting started](getting-started)
 * [Signs](signs)
