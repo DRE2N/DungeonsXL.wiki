@@ -10,7 +10,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Release
 ### 1.0 or earlier
 * Code changes:
-  * Groups API
+  * Complete player handling rewrite
   * Split larger methods
 * New features:
   * Integrations:
