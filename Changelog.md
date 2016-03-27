@@ -39,7 +39,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fix [loot inventory bug](../issues/19)
 
 ## Beta
-### 0.12
+### 0.12 or earlier
 * Code changes:
   * Performance tuning:
     * Copy files asynchronously
