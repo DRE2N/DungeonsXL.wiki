@@ -32,8 +32,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Warp
     * Wait
   * Improve triggers
-  * Commands:
-    * Some more administration commands
 * Bugfixes:
   * Fix [DSavePlayer bug with unknown items](../issues/20)
   * Fix [loot inventory bug](../issues/19)
@@ -41,13 +39,15 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### 0.12 or earlier
 * Code changes:
-  * Performance tuning:
+  * [Performance tuning](../issues/39)
     * Copy files asynchronously
     * Load worlds asynchronously
-  * Rewrite portals: Use PlayerMoveEvent instead to support different portal types
+  * [Rewrite portals: Use PlayerMoveEvent instead to support different portal types](../issues/9)
 * New features:
-  * Globally announce dungeons
-  * Permission bridge: You may use "dxlgame_[world name]" or "dxledit_[world name]" as placeholders in permission systems like PermissionsEx to apply per world permissions for dungeon maps as of DXL 0.10. If you leave out "_[world name]", the nodes will be applied for every edit / game world
+  * [Globally announce games](../issues/40)
+  * [Permission bridge](../issues/42)
+  * [Commands](../issues/41):
+    * Kick command
 * Bugfixes:
   * Fix [portal direction bug](../issues/9)
 
