@@ -18,25 +18,30 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Support for RPGme
     * Support for FactionsOne
     * Support for BetonQuest
-    * Support for Citizens
   * Built-in support for German and French
   * GUIs (possibly in an addon!)
   * More dungeon requirements and rewards:
     * Permission requirement
     * Improve treasure inventory
-  * Signs:
-    * Start / lobby sign enhancements
-    * Timer for ready signs
-    * Drop
-    * Lives modifier
-    * Warp
-    * Wait
   * Improve triggers
 * Bugfixes:
   * Fix [DSavePlayer bug with unknown items](../issues/20)
   * Fix [loot inventory bug](../issues/19)
 
 ## Beta
+### 0.13 or earlier
+* New features
+  * Integrations:
+    * Citizens
+  * Signs:
+    * Start / lobby sign enhancements
+    * Timer for ready signs
+    * Drop
+    * Lives modifier
+    * [Skript](../issues/48)
+    * Warp
+    * Wait
+
 ### 0.12 or earlier
 * Code changes:
   * [Performance tuning](../issues/39)
