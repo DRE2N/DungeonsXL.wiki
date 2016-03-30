@@ -39,7 +39,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [Drop](../issues/14)
     * Lives modifier
     * [Skript](../issues/48)
-    * Warp
+    * Warp and destination
     * Wait
 
 ### 0.12 or earlier
