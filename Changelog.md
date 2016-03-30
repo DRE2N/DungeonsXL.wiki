@@ -34,9 +34,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Integrations:
     * Citizens
   * Signs:
-    * Start / lobby sign enhancements
+    * [Start sign enhancements](../issues/16)
     * Timer for ready signs
-    * Drop
+    * [Drop](../issues/14)
     * Lives modifier
     * [Skript](../issues/48)
     * Warp
