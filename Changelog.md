@@ -53,7 +53,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Permission bridge](../issues/42)
   * [Commands](../issues/41):
     * Kick command
-  * Mob attribute system
+  * [Mob attribute system](../issues/45)
 * Bugfixes:
   * Fix [portal direction bug](../issues/9)
 
