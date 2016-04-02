@@ -53,14 +53,77 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Permission bridge](../issues/42)
   * [Commands](../issues/41):
     * Kick command
+  * Mob attribute system
 * Bugfixes:
   * Fix [portal direction bug](../issues/9)
 
 ### 0.11
-[Available at SpigotMC](https://www.spigotmc.org/resources/dungeonsxl.9488/)
+* New features:
+  * Advanced groups:
+    * Different groups in one dungeon
+    * Advanced group support for signs
+  * PvP rules
+  * Wave trigger and sign
+  * Advanced game types:
+    * Adventure
+    * Adventure - Time is Running
+    * Apocalypse - Last Man Standing
+    * Apocalypse - Limited Mobs
+    * Apocalypse - Time is Running
+    * Player versus Environment - Last Man Standing
+    * Player versus Environment- Limited Mobs
+    * Player versus Environment- Time is Running
+    * Player versus Player - Last Man Standing
+    * Player versus Player - Factions Battlefield
+    * Quest
+    * Quest - Time is Running
+* Bugfixes:
+  * Fixed M trigger for MythicMobs
+  * [Fixed error handling when dungeons are set up incorrectly](/issues/35)
+  * Fixed command sign trigger erasing
+  * [Fixed inventory bugs](../issues/19)
 
 # History
 ## Beta
+### 0.11
+* Code changes:
+  * Events: Created and implemented a whole bunch of events
+  * Trigger API
+  * Reward API
+  * Custom sign API improvements
+  * Requirement API
+  * Game type API
+  * Global protected blocks API
+  * Restructure packages
+  * Rewrite task handling
+  * Use Maven
+  * Use BR-Commons
+* New features:
+  * Command white / blacklist in dungeon
+  * Advanced groups:
+    * Group command
+    * Group names
+    * Group captains
+    * Advanced group support for /dxl play|test commands
+  * Advanced game types:
+    * Test
+    * Tutorial
+    * Default
+  * Block modification and gamemode rules
+  * Reworked test command
+  * Title messages can now be disabled through the main config
+* Bugfixes:
+  * Fixed chest signs
+  * Fixed /dxl play|test bug when the map isn't saved yet
+  * Fixed /dxl list bug if no floor config exists
+  * Fixed DXL data save bug
+  * Fixed exception if no DXL data file exists
+  * Fixed /dxl edit not working without permission even if the player is invited
+  * Fixed keepInventoryOnDeath
+  * Fixed /dxl test requirement check
+  * Fixed that only wall signs worked as DXL signs
+  * Fixed lives in tutorial and test mode
+
 ### 0.10
 * Major part of a major code cleanup
   * Variable, class and package names
