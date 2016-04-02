@@ -8,7 +8,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Support for EpicBoss
 
 ## Release
-### 1.0 or earlier
+### [1.0](../milestones/Release%201.0) or earlier
 * Code changes:
   * Complete player handling rewrite
   * Split larger methods
@@ -29,7 +29,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fix [loot inventory bug](../issues/19)
 
 ## Beta
-### 0.13 or earlier
+### [0.13](../milestones/Beta%200.13) or earlier
 * New features
   * Integrations:
     * Citizens
@@ -42,7 +42,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Warp and destination
     * Wait
 
-### 0.12 or earlier
+### [0.12](../milestones/Beta%200.12) or earlier
 * Code changes:
   * [Performance tuning](../issues/39)
     * Copy files asynchronously
@@ -85,7 +85,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
-### 0.11
+### [0.11](../milestones/Beta%200.11)
 * Code changes:
   * Events: Created and implemented a whole bunch of events
   * Trigger API
@@ -124,7 +124,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed that only wall signs worked as DXL signs
   * Fixed lives in tutorial and test mode
 
-### 0.10
+### [0.10](../milestones/Beta%200.10)
 * Major part of a major code cleanup
   * Variable, class and package names
   * Package structure
