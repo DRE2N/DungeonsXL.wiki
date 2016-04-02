@@ -85,7 +85,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
-### [0.11](../milestones/Beta%200.11)
+### [0.11](../milestones/Beta%200.11) (unfinished)
 * Code changes:
   * Events: Created and implemented a whole bunch of events
   * Trigger API
