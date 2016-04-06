@@ -80,8 +80,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Bugfixes:
   * Fixed M trigger for MythicMobs
   * [Fixed error handling when dungeons are set up incorrectly](/issues/35)
-  * Fixed command sign trigger erasing
-  * [Fixed inventory bugs](../issues/19)
 
 # History
 ## Beta
@@ -123,6 +121,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed /dxl test requirement check
   * Fixed that only wall signs worked as DXL signs
   * Fixed lives in tutorial and test mode
+  * [Fixed inventory bugs](../issues/19)
 
 ### [0.10](../milestones/Beta%200.10)
 * Major part of a major code cleanup
