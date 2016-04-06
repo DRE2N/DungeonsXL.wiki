@@ -92,7 +92,16 @@ _TO DO_
 This topic shows you examples how to create common custom contents with the DXL API.
 
 ## Commands
-_TO DO_
+DungeonsXL uses the command API provided by BRCommons. Therefore, creating custom subcommands to /dxl is simple. Just create a new class which extends [BRCommand](http://feuerstern.bplaced.net/javadocs/brc/io/github/dre2n/commons/command/BRCommand.html), like, for example, [this one](../..//blob/master/src/main/java/io/github/dre2n/dungeonsxl/command/EditCommand.java). Then, add this to your onEnable() method in the main class:
+
+```
+@Override
+public void onEnable() {
+    BRCommands dCommands = DungeonsXL.getInstance().getCommands();
+    dCommands.addCommand(new MyCommandExtendsBRCommand());
+    dCommands.addCommand(new YetAnotherCustomCommand());
+}
+```
 
 ## GameTypes
 _TO DO_
