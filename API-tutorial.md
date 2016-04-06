@@ -104,7 +104,19 @@ public void onEnable() {
 ```
 
 ## GameTypes
-_TO DO_
+_GameType_ is an interface sothat you can implement it in a new enum in your addon to add new values. Have a look at the [default implementation](../../blob/master/src/main/java/io/github/dre2n/dungeonsxl/game/GameTypeDefault.java) to see how to do that.
+
+After you created your own implementation of _GameType_, you should add it to the instance of the game type handler class: [GameTypes]().
+
+```
+@Override
+public void onEnable() {
+    GameTypes gameTypes = DungeonsXL.getInstance().getGameTypes();
+    for (GameType gameType : MyGameTypeImplementation.values()) {
+        gameTypes.addGameType(gameType);
+    }
+}
+```
 
 ## GlobalProtections
 _TO DO_
