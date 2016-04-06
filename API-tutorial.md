@@ -4,37 +4,62 @@ Welcome to the DungeonsXL API tutorial. The API aims to be as powerful and user-
 _In DungeonsXL 0.11, you'll find many methods without explanation why they are marked as deprecated and without links to supported methods. This is because even though the code has been made a lot more dynamic in 0.10 and 0.11, there is still some work to do. Deprecated methods in DungeonsXL will not stay part of the plugin for legacy reasons. They are still working and in use - the problem is that they are very unlikely to exist or to work the same way in the release version 1.0. This does not mean that methods which are not deprecated are guaranteed to be part of the release, though. Unfortunately, promises are not possible at all, yet._
 
 # Important Objects
-_TO DO_
+This list contains some the most important objects you'll probably have to deal with if you create addons for DungeonsXL.
 
 ## DungeonsXL (main class)
-_TO DO_
+DungeonsXL is the main class of the DungeonsXL plugin. It extends [BRPlugin](http://feuerstern.bplaced.net/javadocs/brc/io/github/dre2n/commons/javaplugin/BRPlugin.html) which extends JavaPlugin. Its purpose is to handle things which have to happen when the plugin loads and to initialize and store objects.
 
 ## Players
-_TO DO_
+There are some different representations of a player. The _[DPlayers]()_ class handles it.
 
-### DGlobalPlayer
-_TO DO_
+### [DGlobalPlayer]()
+The main representation for all players that are online.
 
-### DEditPlayer
-_TO DO_
+### [DEditPlayer]()
+Extends _DGlobalPlayer_.
 
-### DPlayer
-_TO DO_
+Represents players who edit a map.
 
-### DSavePlayer
-_TO DO_
+_Currently not in use._
 
-## DGroup
-_TO DO_
+### [DPlayer]()
+Extends _DGlobalPlayer_.
 
-## Game
-_TO DO_
+Represents players who play a dungeon.
+
+_Deprecated: Also represents players who edit a map._
+
+### [DSavePlayer]()
+A _DPlayer_ contains a _DSavePlayer_ object.
+
+Represents players saved in the savePlayers.yml file, usually because they are in a dungeon. Therefore, DSavePlayer is a bridge to make a DPlayer persistent.
+
+## [DGroup]()
+A collection of _DPlayer_s who are a team in a dungeon.
+
+## [Game]()
+Primarily, a _Game_ is a collection of _DGroup_s.
+
+### [GameType]()
+A _Game_ also has a _GameType_. GameType is an interface and its implementation is an enum called [GameTypeDefault](). A game type defines some game rules additionally to those configured in the configs. _GameType_s allow admins to easily use a map for different purposes.
+
+### [GameWorld]()
+A _GameWorld_ is the representation of a played map. A _GameWorld_ may or may not have a running _Game_.
 
 ## Configs
 _TO DO_
 
-# Events
+### [MainConfig]()
 _TO DO_
+
+### [DungeonConfig]()
+_TO DO_
+
+### [WorldConfig]()
+_TO DO_
+
+# Events
+DungeonsXL provides a feature-rich event system to allow you to hook into its actions as good as possible.
 
 ## DGroup events
 _TO DO_
@@ -64,7 +89,7 @@ _TO DO_
 _TO DO_
 
 # Creating custom contents
-_TO DO_
+This topic shows you examples how to create common custom contents with the DXL API.
 
 ## Commands
 _TO DO_
