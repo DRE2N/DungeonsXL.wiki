@@ -29,6 +29,11 @@ mustFinishAll:
 #Max time in hours after the last finish of one of the Dungeons above
 timeLastPlayed: 336
 
+#A list of requirements
+requirements:
+  feeMoney: 7.5
+  feeLevel: 2
+
 #Shall players play the dungeon with their own items or do you want to use classes?
 keepInventoryOnEnter: false
 #Shall players lose their items when they die (do not mix up this with "onEscape"!)?
