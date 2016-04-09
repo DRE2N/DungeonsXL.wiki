@@ -109,6 +109,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Block modification and gamemode rules
   * Reworked test command
   * Title messages can now be disabled through the main config
+  * Level requirements and rewards
 * Bugfixes:
   * Fixed chest signs
   * Fixed /dxl play|test bug when the map isn't saved yet
