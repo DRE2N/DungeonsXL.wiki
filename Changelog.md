@@ -59,19 +59,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### 0.11
 * New features:
   * Wave trigger and sign
-  * Advanced game types:
-    * Adventure
-    * Adventure - Time is Running
-    * Apocalypse - Last Man Standing
-    * Apocalypse - Limited Mobs
-    * Apocalypse - Time is Running
-    * Player versus Environment - Last Man Standing
-    * Player versus Environment- Limited Mobs
-    * Player versus Environment- Time is Running
-    * Player versus Player - Last Man Standing
-    * Player versus Player - Factions Battlefield
-    * Quest
-    * Quest - Time is Running
 * Bugfixes:
   * Fixed M trigger for MythicMobs
 
@@ -101,12 +88,25 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Group captains
     * Advanced group support for /dxl play|test commands
   * Advanced game types:
+    * Adventure
+    * Adventure - Time is Running
+    * Apocalypse - Last Man Standing
+    * Apocalypse - Limited Mobs
+    * Apocalypse - Time is Running
+    * Player versus Environment - Last Man Standing
+    * Player versus Environment- Limited Mobs
+    * Player versus Environment- Time is Running
+    * Player versus Player - Last Man Standing
+    * Player versus Player - Factions Battlefield
+    * Quest
+    * Quest - Time is Running
     * Test
     * Tutorial
     * Default
   * Block modification and gamemode rules
   * PvP rules
   * Reworked test command
+  * Time is running mode
   * Title messages can now be disabled through the main config
   * Level requirements and rewards
 * Bugfixes:
