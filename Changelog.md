@@ -59,10 +59,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.11
 * New features:
-  * Advanced groups:
-    * Different groups in one dungeon
-    * Advanced group support for signs
-  * PvP rules
   * Wave trigger and sign
   * Advanced game types:
     * Adventure
@@ -98,6 +94,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   * Command white / blacklist in dungeon
   * Advanced groups:
+    * Different groups in one dungeon
+    * Advanced group support for signs
     * Group command
     * Group names
     * Group captains
@@ -107,6 +105,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Tutorial
     * Default
   * Block modification and gamemode rules
+  * PvP rules
   * Reworked test command
   * Title messages can now be disabled through the main config
   * Level requirements and rewards
