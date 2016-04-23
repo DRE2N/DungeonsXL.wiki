@@ -47,7 +47,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Performance tuning](../issues/39)
     * Copy files asynchronously
     * Load worlds asynchronously
-  * [Rewrite portals: Use PlayerMoveEvent instead to support different portal types](../issues/9)
 * New features:
   * [Globally announce games](../issues/40)
   * [Permission bridge](../issues/42)
@@ -91,6 +90,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Rewrite task handling
   * Use Maven
   * Use BR-Commons
+  * [Rewrite portals: Use PlayerMoveEvent instead to support different portal types](../issues/9)
 * New features:
   * Command white / blacklist in dungeon
   * Advanced groups:
