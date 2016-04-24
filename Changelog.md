@@ -79,6 +79,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Use BR-Commons
   * [Rewrite portals: Use PlayerMoveEvent instead to support different portal types](../issues/9)
 * New features:
+  * Metrics integration
   * Command white / blacklist in dungeon
   * Advanced groups:
     * Different groups in one dungeon
