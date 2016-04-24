@@ -77,7 +77,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Rewrite task handling
   * Use Maven
   * Use BR-Commons
-  * [Rewrite portals: Use PlayerMoveEvent instead to support different portal types](../issues/9)
+  * [Rewrite portals: Use PlayerMoveEvent instead to support different portal types in the future](../issues/9)
+  * Miscellaneous improvements
 * New features:
   * Metrics integration
   * Command white / blacklist in dungeon
