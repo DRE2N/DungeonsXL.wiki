@@ -57,8 +57,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fix [portal direction bug](../issues/9)
 
 ### 0.11
-* New features:
-  * Wave trigger and sign
 * Bugfixes:
   * Fixed M trigger for MythicMobs
 
@@ -111,6 +109,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Time is running mode
   * Title messages can now be disabled through the main config
   * Level requirements and rewards
+  * Wave trigger and sign
+  * Progress trigger
 * Bugfixes:
   * Fixed chest signs
   * Fixed /dxl play|test bug when the map isn't saved yet
