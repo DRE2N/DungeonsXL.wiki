@@ -14,6 +14,7 @@ _This wiki aims to cover the upcoming version **DungeonsXL Beta 0.11**. If you d
 * [Dungeon configuration](dungeon-configuration)
 * [Floor configuration](floor-configuration)
 * [Permissions](permissions)
+* [FAQ](faq)
 
 ### Developer's guide
 * [License](../blob/master/LICENSE)
