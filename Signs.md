@@ -340,6 +340,16 @@ The sign will be triggered when the mob "Boss" is killed. The name of the mob ma
 
 ***
 
+### [W]ave
+_TO DO_
+
+***
+
+### [P]rogress
+_TO DO_
+
+***
+
 ### Multiple Triggers
 
 ![Multiple Triggers](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/ManyTriggers.png)
