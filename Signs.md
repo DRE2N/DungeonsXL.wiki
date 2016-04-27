@@ -281,6 +281,11 @@ Transforms into a clickable sign:
 
 ***
 
+### Wave
+_TO DO_
+
+***
+
 # Triggers
 
 To trigger most of these signs, they need a Trigger. It is determined in the Bottom line of a sign. This explains all available Triggers:
