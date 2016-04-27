@@ -9,3 +9,6 @@ Use group signs.
 
 ### Y U no video?
 It would take long to create a video with all features. Besides that, the ongoing changes would make a video out of date very fast.
+
+### How do loot chests work?
+Any item stack can be put into a chest in edit mode. If you want the items to get added to the loot inventory, just place a [chest] sign next to it (1 block distance).
