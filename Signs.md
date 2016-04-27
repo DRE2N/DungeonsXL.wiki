@@ -9,6 +9,8 @@ The third line equals the name of the dungeon or, if only one floor shall be pla
 
 You should also add a leave sign as an alternative for the command.
 
+_TO DO: Game sign_
+
 ![[DXL] / Leave](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Leave.png)
 
 ## Edit signs
@@ -20,7 +22,7 @@ Each dungeon needs at least these signs:
 * lobby
 * ready
 * start
-* end
+* end / floor
 
 ***
 
@@ -32,7 +34,7 @@ Creates a lobby spawn point
 
 ![Ready Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Ready.png)
 
-Creates a "Ready" Sign, which, after choosing the class in the lobby, has to be triggered / klicked to start the dungeon.
+Creates a "Ready" Sign, which, after choosing the class in the lobby, has to be triggered / klicked to start the dungeon. In the second line, you may specify a [game type](game-types).
 
 ***
 
