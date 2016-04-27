@@ -14,6 +14,7 @@
 * [Dungeon configuration](dungeon-configuration)
 * [Floor configuration](floor-configuration)
 * [Permissions](permissions)
+* [FAQ](faq)
 
 ### Developer's guide
 * [License](https://github.com/DRE2N/DungeonsXL/blob/master/LICENSE)
