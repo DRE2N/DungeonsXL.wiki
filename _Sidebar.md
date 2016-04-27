@@ -1,6 +1,5 @@
 ## [Home](home)
 
-## English documentation
 ### [User's guide](user's-guide)
 
 ### Administrator's guide
