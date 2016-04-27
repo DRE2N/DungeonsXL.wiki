@@ -1,2 +1,11 @@
 ### How can I link portals and dungeons together?
 Portals do not depend on dungeons. Use a group and / or a game sign to specify the dungeon.
+
+### How can I make it so that a player gets teleported to the next floor if x mobs are killed?
+Add a mob or a progress trigger to your flior sign. The last line of an edit mode sign contains the trigger, in this case P [wave count] or M [name of the mob to kill].
+
+### How do I setup group sizes and counts per dungeon?
+Use group signs.
+
+### Y U no video?
+It would take long to create a video with all features. Besides that, the ongoing changes would make a video out of date very fast.
