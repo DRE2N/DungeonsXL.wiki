@@ -1,7 +1,7 @@
 ## [Home](home)
 
 ## English documentation
-### [User's guide](users-guide)
+### [User's guide](user-s-guide)
 
 ### Administrator's guide
 * [General information](../blob/master/README.md)
