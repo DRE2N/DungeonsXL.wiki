@@ -26,10 +26,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Improve triggers
 * Bugfixes:
   * Fix [DSavePlayer bug with unknown items](../issues/20)
-  * Fix [loot inventory bug](../issues/19)
 
 ## Beta
-### [0.13](../milestones/Beta%200.13) or earlier
+### [0.13](../milestones/Beta%200.1) or earlier
 * New features
   * Integrations:
     * Citizens
@@ -124,6 +123,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed lives in tutorial and test mode
   * [Fixed inventory bugs](../issues/19)
   * [Fixed error handling when dungeons are set up incorrectly](/issues/35)
+  * Fixed [loot inventory bug](../issues/19)
 
 ### [0.10](../milestones/Beta%200.10)
 * Major part of a major code cleanup
