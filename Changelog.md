@@ -55,10 +55,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Bugfixes:
   * Fix [portal direction bug](../issues/9)
 
-### 0.11
-* Bugfixes:
-  * Fixed M trigger for MythicMobs
-
 # History
 ## Beta
 ### [0.11](../milestones/Beta%200.11) (unfinished)
@@ -124,6 +120,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed inventory bugs](../issues/19)
   * [Fixed error handling when dungeons are set up incorrectly](/issues/35)
   * Fixed [loot inventory bug](../issues/19)
+  * Fixed M trigger for MythicMobs
 
 ### [0.10](../milestones/Beta%200.10)
 * Major part of a major code cleanup
