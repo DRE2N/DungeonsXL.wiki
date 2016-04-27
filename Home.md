@@ -21,18 +21,3 @@ _This wiki aims to cover the upcoming version **DungeonsXL Beta 0.11**. If you d
 * [API tutorial](api-tutorial)
 * [JavaDoc](http://feuerstern.bplaced.net/javadocs/dxl/)
 * [Contributions](contributions)
-
-## Deutsche Dokumentation
-### [Benutzeranleitung](benutzeranleitung)
-
-### Administratorenanleitung
-* [Grundlegende Informationen](grundlegende-informationen)
-* [Versionsgeschichte](versionsgeschichte)
-* [Einweisung](einweisung)
-* [Schilder](schilder)
-* [Spieltypen](spieltypen)
-* [Administratorenbefehle](administratorenbefehle)
-* [Hauptkonfiguration](hauptkonfiguration)
-* [Dungeonkonfiguration](dungeonkonfiguration)
-* [Ebenenkonfiguration](ebenenkonfiguration)
-* [Rechte](rechte)
