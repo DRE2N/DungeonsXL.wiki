@@ -81,7 +81,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Group command
     * Group names
     * Group captains
-    * Advanced group support for /dxl play|test commands
+    * Join command
   * Advanced game types:
     * Adventure
     * Adventure - Time is Running
