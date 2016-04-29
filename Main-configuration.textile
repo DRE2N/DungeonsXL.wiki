@@ -13,10 +13,13 @@ enableEconomy: true
 tutorial:
     # If this function should be used
     activated: true
+
     # Name of the Dungeon that serves as tutorial
     dungeon: tutorial
+
     # The permission group the player gets when he enters the tutorial
     startgroup: default
+
     # The permission group the player receives after the tutorial
     endgroup: player
     
