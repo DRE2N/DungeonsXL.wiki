@@ -107,6 +107,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Title messages can now be disabled through the main config
   * Level requirements and rewards
   * Wave trigger and sign
+  * External mob sign
   * Progress trigger
 * Bugfixes:
   * Fixed chest signs
@@ -123,6 +124,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed error handling when dungeons are set up incorrectly](/issues/35)
   * Fixed [loot inventory bug](../issues/19)
   * Fixed M trigger for MythicMobs
+* Removed or deprecated features:
+  * Deprecated the MythicMobs sign
+  * Deprecated the /dxl deleteportal sign
 
 ### [0.10](../milestones/Beta%200.10)
 * Major part of a major code cleanup
