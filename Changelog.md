@@ -108,6 +108,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Level requirements and rewards
   * Wave trigger and sign
   * External mob sign
+  * Integration with any custom mob plugin that provides a spawn command with world and coordinates (built-in: MythicMobs, InsaneMobs & CustomMobs)
   * Progress trigger
 * Bugfixes:
   * Fixed chest signs
