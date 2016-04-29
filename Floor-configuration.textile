@@ -43,6 +43,9 @@ keepInventoryOnFinish: false
 #Shall players keep their inventory when they leave the dungeon without succeeding?
 keepInventoryOnEscape: false
 
+# If players can build and destroy blocks in this world.
+build: true
+
 #Amount of lives a player initially has when he enters a dungeon
 initialLives: 3
 
