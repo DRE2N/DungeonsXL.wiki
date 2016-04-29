@@ -101,6 +101,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Block modification and gamemode rules
   * PvP rules
   * Reworked test command
+  * Secure mode
   * Time is running mode
   * Title messages can now be disabled through the main config
   * Level requirements and rewards
