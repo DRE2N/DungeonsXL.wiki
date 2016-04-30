@@ -65,7 +65,7 @@ With this Sign you can leave the Dungeon and the Group.
 
 ![Start Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Stasrt.png)
 
-This sign sets the Startpoint of the Dungeon. When every Player is ready, they will be teleported there.
+This sign sets the start location of the map. When all players are ready, they will get teleported to this point. In MFDs, start signs mark the beginning of each floor. The start floor is the only floor which needs a lobby (unless it is bypassed in the config).
 
 ***
 
@@ -104,9 +104,8 @@ This sign requires [CommandsXL](https://github.com/DRE2N/CommandsXL). It execute
 ### Mob
 
 ![Mob Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Mob.png)
-![MM Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/MythicMobs.png)
 
-Creates a Mob-Spawnpoint. As of v0.9.5, DungeonsXL supports MythicMobs. Triggers and permissions are faithful to  the built in (custom / vanilla) mobs feature.
+Creates a mob spawn point.
 
 <table>
   <tr>
