@@ -2,16 +2,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # Upcoming
 ## Unconfirmed
-* New features:
-  * Integrations:
-    * Support for CustomMobs
-    * Support for EpicBoss
+_None, currently..._
 
 ## Release
 ### [1.0](../milestones/Release%201.0) or earlier
 * Code changes:
   * Complete player handling rewrite
-  * Split larger methods
 * New features:
   * Integrations:
     * Support for ItemsXL
@@ -30,8 +26,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### [0.13](../milestones/Beta%200.1) or earlier
 * New features
-  * Integrations:
-    * Citizens
   * Signs:
     * [Start sign enhancements](../issues/16)
     * Timer for ready signs
@@ -54,6 +48,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Mob attribute system](../issues/45)
 * Bugfixes:
   * Fix [portal direction bug](../issues/9)
+  * Fix portal chat spam bug
+  * Fix global sign multiple column bugs
 
 # History
 ## Beta
@@ -108,7 +104,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Level requirements and rewards
   * Wave trigger and sign
   * External mob sign
-  * Integration with any custom mob plugin that provides a spawn command with world and coordinates (built-in: MythicMobs, InsaneMobs & CustomMobs)
+  * Integrations:
+    * Citizens
+    * Integration with any custom mob plugin that provides a spawn command with world and coordinates (built-in: MythicMobs, InsaneMobs & CustomMobs)
   * Progress trigger
 * Bugfixes:
   * Fixed chest signs
@@ -127,7 +125,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed M trigger for MythicMobs
 * Removed or deprecated features:
   * Deprecated the MythicMobs sign
-  * Deprecated the /dxl deleteportal sign
+  * Deprecated the /dxl deleteportal command
 
 ### [0.10](../milestones/Beta%200.10)
 * Major part of a major code cleanup
