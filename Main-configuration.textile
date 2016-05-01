@@ -1,7 +1,7 @@
 <pre><code>#Main Configuration of DungeonsXL (config.yml in DungeonsXL folder)
 
 # Don't edit this one.
-configVersion: 3
+configVersion: 5
 
 # Languagefile that can be found in DungeonsXL/languages folder
 language: en
