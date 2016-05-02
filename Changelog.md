@@ -4,6 +4,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Unconfirmed
 _None, currently..._
 
+## Planned for the [DungeonsXXL](../milestones/XXL) addon
+* New features:
+  * GUIs
+  * Scoreboards
+  * Statistics
+
 ## Release
 ### [1.0](../milestones/Release%201.0) or earlier
 * Code changes:
@@ -15,7 +21,6 @@ _None, currently..._
     * Support for FactionsOne
     * Support for BetonQuest
   * Built-in support for German and French
-  * GUIs (possibly in an addon!)
   * More dungeon requirements and rewards:
     * Permission requirement
     * Improve treasure inventory
