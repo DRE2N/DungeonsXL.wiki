@@ -408,7 +408,7 @@ The sign will be triggered when all mobs in the game world are killed. The amoun
 ***
 
 ### [P]rogress
-The progress trigger triggers signs when a specific game progress is reached. The first value is the amount of floors and the second value is the amount of waves to finish, for example "P 0/5".
+The progress trigger triggers signs when a specific game progress is reached. The first value is the amount of floors and the second value is the amount of waves to finish, for example "P 0/5". You can also use the name of a floor instead of the numbers.
 
 ***
 
