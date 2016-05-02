@@ -79,8 +79,6 @@ When each player of the group triggered this sign, the players finish the dungeo
 
 ### Floor
 
-![Floor Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Floor.png)
-
 When triggered, e.g. because a player punchs it, the floor is finished and the player will be teleported to the next one. If there is no floor specified in the second line, the player will be teleported to a random floor from the list inside the [dungeon configuration](dungeon-configuration) as long as the floorCount is higher than 0.
 
 ***
@@ -94,8 +92,6 @@ Creates a class sign. You will need one sign per class.
 ***
 
 ### Command
-
-![Cmd Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Cmd.png)
 
 This sign requires [CommandsXL](https://github.com/DRE2N/CommandsXL). It executes a CXL command defined by the name specified in the second line, while line three contains the delay and mode: Commands can be executed by the console ("console"), as an operator ("op") or just with the players own permissions ("default").
 
