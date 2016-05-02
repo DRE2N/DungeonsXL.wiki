@@ -4,7 +4,7 @@ DungeonsXL offers signs which can be placed in the main world of your server to 
 ***
 
 ### Group
-A group sign can get created using this lines:
+You can create a group sign with this lines:
 
 ![[DXL] / Group / TEST / 1,3](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Group.png)
 
@@ -20,7 +20,7 @@ You should also add a leave sign as an alternative for the command.
 ***
 
 ### Game
-_TO DO_
+A game sign works just like the group sign with the difference that it stores a collection of groups instead of a collection of players. Use a game sign if you want to create an instance for multiple groups. Players have to be the captain of their group to be allowed to punch the sign in order to add their group to the game.
 
 ***
 
