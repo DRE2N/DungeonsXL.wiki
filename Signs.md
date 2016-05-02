@@ -320,7 +320,31 @@ Transforms into a clickable sign:
 ***
 
 ### Wave
-_TO DO_
+
+Marks the beginning of a new mob wave. When a new wave starts, all triggered mob spawn points will spawn their mobs once again.
+
+<table>
+  <tr>
+    <td>1</td>
+    <td>[Wave]</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>mob increase rate</td>
+    <td>A multiplier for the mob count of all signs
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>teleport</td>
+    <td>Whether the players will get teleported to the start location; "+" or "true" to enable</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Trigger</td>
+    <td>In most cases, the wave trigger should be used.</td>
+  </tr>
+</table>
 
 ***
 
