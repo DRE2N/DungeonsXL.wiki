@@ -46,6 +46,7 @@ _None, currently..._
   * [Commands](../issues/41):
     * Kick command
   * [Mob attribute system](../issues/45)
+  * [Config value priority system](../issues/61)
 * Bugfixes:
   * Fix [portal direction bug](../issues/9)
   * Fix portal chat spam bug
