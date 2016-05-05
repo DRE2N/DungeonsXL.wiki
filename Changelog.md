@@ -129,6 +129,7 @@ _None, currently..._
   * [Fixed error handling when dungeons are set up incorrectly](/issues/35)
   * Fixed [loot inventory bug](../issues/19)
   * Fixed M trigger for MythicMobs
+  * Fixed natural mob spawning in edit / game worlds
 * Removed or deprecated features:
   * Deprecated the MythicMobs sign
   * Deprecated the /dxl deleteportal command
