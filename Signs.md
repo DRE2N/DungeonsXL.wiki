@@ -332,6 +332,8 @@ Transforms into a clickable sign:
 
 ### Wave
 
+![Wave Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Wave.png)
+
 Marks the beginning of a new mob wave. When a new wave starts, all triggered mob spawn points will spawn their mobs once again.
 
 <table>
