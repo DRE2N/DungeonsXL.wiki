@@ -22,7 +22,7 @@ Represents players who edit a map.
 
 _Currently not in use._
 
-### [DPlayer]()
+### [DGamePlayer]()
 Extends _DGlobalPlayer_.
 
 Represents players who play a dungeon.
