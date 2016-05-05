@@ -20,6 +20,9 @@ You should also add a leave sign as an alternative for the command.
 ***
 
 ### Game
+
+![[DXL] / Game / TEST / 1,3,+](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Game.png)
+
 A game sign works just like the group sign with the difference that it stores a collection of groups instead of a collection of players. Use a game sign if you want to create an instance for multiple groups. Players have to be the captain of their group to be allowed to punch the sign in order to add their group to the game.
 
 ***
@@ -47,7 +50,7 @@ Creates a lobby spawn point
 
 ### Ready
 
-![Ready Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Ready.png)
+![Ready Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Ready.png)
 
 Creates a "Ready" Sign, which, after choosing the class in the lobby, has to be triggered / klicked to start the dungeon. In the second line, you may specify a [game type](game-types).
 
@@ -71,13 +74,15 @@ This sign sets the start location of the map. When all players are ready, they w
 
 ### End
 
-![End Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/End.png)
+![End Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/End.png)
 
 When each player of the group triggered this sign, the players finish the dungeon.
 
 ***
 
 ### Floor
+
+![Floor Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Floor.png)
 
 When triggered, e.g. because a player punchs it, the floor is finished and the player will be teleported to the next one. If there is no floor specified in the second line, the player will be teleported to a random floor from the list inside the [dungeon configuration](dungeon-configuration) as long as the floorCount is higher than 0.
 
@@ -92,6 +97,8 @@ Creates a class sign. You will need one sign per class.
 ***
 
 ### Command
+
+![Command Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Command.png)
 
 This sign requires [CommandsXL](https://github.com/DRE2N/CommandsXL). It executes a CXL command defined by the name specified in the second line, while line three contains the delay and mode: Commands can be executed by the console ("console"), as an operator ("op") or just with the players own permissions ("default").
 
@@ -119,6 +126,8 @@ Creates a mob spawn point.
 ***
 
 ### ExternalMob
+
+![Ready Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/ExternalMob.png)
 
 Creates a mob spawn point like the mob sign, but you can use mobs provided by external plugins. DungeonsXL provides built-in support for InsaneMobs, MythicMobs, CustomMobs and Citizens.
 
@@ -217,9 +226,11 @@ If you die, you will automatically get to the latest Checkpoint, otherwise to th
 
 ### Chest
 
-![Chest Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Chest.png)
+![Ready Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Chest.png)
 
 All Chest around this Sign become "Reward-Chests". When you open those Chests in a Dungeon, the content will be added to the "Reward-Inventory", which you receive upon finishing the Dungeon.
+
+The second line may contain a money reward (required Vault) and a level reward.
 
 ***
 
