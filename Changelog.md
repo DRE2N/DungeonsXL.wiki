@@ -59,7 +59,7 @@ _None, currently..._
 
 # History
 ## Beta
-### 0.11
+### [0.11](../milestones/Beta%200.11)
 * Code changes:
   * Events: Created and implemented a whole bunch of events
   * Trigger API
