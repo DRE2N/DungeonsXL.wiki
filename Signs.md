@@ -416,11 +416,17 @@ The sign will be triggered when the mob "Boss" is killed. The name of the mob ma
 ***
 
 ### [W]ave
+
+![Wave Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/WaveTrigger.png)
+
 The sign will be triggered when all mobs in the game world are killed. The amount of mobs to to kill can be lowered through the multiplier: While 100/100 mobs have to be killed if the trigger is "W 1", just 95/100 mobs have to be killed if it is "W 0.95".
 
 ***
 
 ### [P]rogress
+
+![Progress Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/ProgressTrigger.png)
+
 The progress trigger triggers signs when a specific game progress is reached. The first value is the amount of floors and the second value is the amount of waves to finish, for example "P 0/5". You can also use the name of a floor instead of the numbers.
 
 ***
