@@ -61,6 +61,8 @@ _None, currently..._
   * [Complete player handling rewrite](../issues/63)
 * New features:
   * [Permission bridge](../issues/42)
+* Bugfixes:
+  * DPlayerUpdateEvent is now fired correctly
 
 ### [0.11](../milestones/Beta%200.11)
 * Code changes:
