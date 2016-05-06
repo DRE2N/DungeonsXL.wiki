@@ -12,8 +12,6 @@ _None, currently..._
 
 ## Release
 ### [1.0](../milestones/Release%201.0) or earlier
-* Code changes:
-  * Complete player handling rewrite](../issues/63)
 * New features:
   * Integrations:
     * [Support for ItemsXL](../issues/15)
@@ -42,6 +40,7 @@ _None, currently..._
 
 ### [0.12](../milestones/Beta%200.12) or earlier
 * Code changes:
+  * Complete player handling rewrite](../issues/63)
   * [Performance tuning](../issues/39)
     * Copy files asynchronously
     * Load worlds asynchronously
