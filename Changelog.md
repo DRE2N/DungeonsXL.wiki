@@ -38,15 +38,13 @@ _None, currently..._
     * Warp and destination
     * Wait
 
-### [0.12](../milestones/Beta%200.12) or earlier
+### [0.12](../milestones/Beta%200.12)
 * Code changes:
-  * [Complete player handling rewrite](../issues/63)
   * [Performance tuning](../issues/39)
     * Copy files asynchronously
     * Load worlds asynchronously
 * New features:
   * [Globally announce games](../issues/40)
-  * [Permission bridge](../issues/42)
   * [Commands](../issues/41):
     * Kick command
   * [Mob attribute system](../issues/45)
@@ -58,6 +56,12 @@ _None, currently..._
 
 # History
 ## Beta
+### [0.12](../milestones/Beta%200.12)
+* Code changes:
+  * [Complete player handling rewrite](../issues/63)
+* New features:
+  * [Permission bridge](../issues/42)
+
 ### [0.11](../milestones/Beta%200.11)
 * Code changes:
   * Events: Created and implemented a whole bunch of events
