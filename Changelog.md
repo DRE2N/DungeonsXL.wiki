@@ -53,7 +53,6 @@ _None, currently..._
   * [Config value priority system](../issues/61)
   * [Skript system](../issues/48)
     * [Mobs with attributes](../issues/45)
-    * Items
     * Classes
 
 # History
