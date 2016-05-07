@@ -63,7 +63,7 @@ default:
 New in 0.12:
 ```
 # A list of permissions players get while they edit a map.
-# The permissions get removed as soon as the player leaves the game.
+# The permissions get removed as soon as the player leaves the edit mode.
 # Requires Vault and a permissions plugin like PermissionsEx.
 editPermissions:
   - worldedit.clipboard.*
