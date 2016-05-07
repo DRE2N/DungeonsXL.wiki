@@ -12,6 +12,11 @@ _None, currently..._
 
 ## Release
 ### [1.0](../milestones/Release%201.0) or earlier
+* Code changes:
+  * Style improvements
+  * [Performance tuning](../issues/39)
+    * Copy files asynchronously
+    * Load worlds asynchronously
 * New features:
   * Integrations:
     * [Support for ItemsXL](../issues/15)
@@ -27,6 +32,9 @@ _None, currently..._
   * Improve triggers
 * Bugfixes:
   * Fix [DSavePlayer bug with unknown items](../issues/20)
+  * Fix [portal direction bug](../issues/9)
+  * Fix portal chat spam bug
+  * Fix global sign multiple column bugs
 
 ## Beta
 ### [0.13](../milestones/Beta%200.1) or earlier
@@ -40,10 +48,6 @@ _None, currently..._
     * Wait
 
 ### [0.12](../milestones/Beta%200.12)
-* Code changes:
-  * [Performance tuning](../issues/39)
-    * Copy files asynchronously
-    * Load worlds asynchronously
 * New features:
   * [Globally announce games](../issues/40)
   * [Config value priority system](../issues/61)
@@ -51,10 +55,6 @@ _None, currently..._
     * [Mobs with attributes](../issues/45)
     * Items
     * Classes
-* Bugfixes:
-  * Fix [portal direction bug](../issues/9)
-  * Fix portal chat spam bug
-  * Fix global sign multiple column bugs
 
 # History
 ## Beta
