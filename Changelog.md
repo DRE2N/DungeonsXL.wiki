@@ -22,6 +22,8 @@ _None, currently..._
   * More dungeon requirements and rewards:
     * Permission requirement
     * Improve treasure inventory
+  * [Commands](../issues/41):
+    * Kick command
   * Improve triggers
 * Bugfixes:
   * Fix [DSavePlayer bug with unknown items](../issues/20)
@@ -34,7 +36,6 @@ _None, currently..._
     * Timer for ready signs
     * [Drop](../issues/14)
     * Lives modifier
-    * [Skript](../issues/48)
     * Warp and destination
     * Wait
 
@@ -45,10 +46,11 @@ _None, currently..._
     * Load worlds asynchronously
 * New features:
   * [Globally announce games](../issues/40)
-  * [Commands](../issues/41):
-    * Kick command
-  * [Mob attribute system](../issues/45)
   * [Config value priority system](../issues/61)
+  * [Skript system](../issues/48)
+    * [Mobs with attributes](../issues/45)
+    * Items
+    * Classes
 * Bugfixes:
   * Fix [portal direction bug](../issues/9)
   * Fix portal chat spam bug
