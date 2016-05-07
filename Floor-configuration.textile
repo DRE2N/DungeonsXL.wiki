@@ -203,11 +203,11 @@ mobTypes:
 </code></pre>
 
 New in 0.12:
-'''
+```
 # A list of permissions players get while they play the game.
 # The permissions get removed as soon as the player leaves the game.
 # Requires Vault and a permissions plugin like PermissionsEx.
 gamePermissions:
   - dxl.reload
   - another.node
-'''
+```
