@@ -59,3 +59,13 @@ secureMode:
 #If a value in the config.yml of an individual Dungeon is missing, the value of this Configuration is used.
 default:
 </code></pre>
+
+New in 0.12:
+```
+# A list of permissions players get while they edit a map.
+# The permissions get removed as soon as the player leaves the game.
+# Requires Vault and a permissions plugin like PermissionsEx.
+editPermissions:
+  - worldedit.clipboard.*
+  - worldedit.history.*
+```
