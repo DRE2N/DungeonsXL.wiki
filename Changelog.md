@@ -65,6 +65,12 @@ _None, currently..._
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
 
+### 0.11.1
+* Code changes:
+  * Compiled against BRCommons 0.5.2 for Minecraft 1.9.4
+* Bugfixes:
+  * Fixed /dxl lives command
+
 ### [0.11](../milestones/Beta%200.11)
 * Code changes:
   * Events: Created and implemented a whole bunch of events
