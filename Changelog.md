@@ -69,7 +69,7 @@ _None, currently..._
 * Code changes:
   * Compiled against BRCommons 0.5.2 for Minecraft 1.9.4
 * Bugfixes:
-  * Fixed /dxl lives command
+  * Fixed /dxl lives command message
 
 ### [0.11](../milestones/Beta%200.11)
 * Code changes:
