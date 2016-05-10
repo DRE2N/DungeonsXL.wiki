@@ -50,7 +50,6 @@ _None, currently..._
 ### [0.12](../milestones/Beta%200.12)
 * New features:
   * [Globally announce games](../issues/40)
-  * [Config value priority system](../issues/61)
   * [Skript system](../issues/48)
     * [Mobs with attributes](../issues/45)
     * Classes
@@ -62,6 +61,7 @@ _None, currently..._
   * [Complete player handling rewrite](../issues/63)
 * New features:
   * [Permission bridge](../issues/42)
+  * [Config value priority system](../issues/61)
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
 
