@@ -10,6 +10,7 @@
 * [Main configuration](main-configuration)
 * [Dungeon configuration](dungeon-configuration)
 * [Floor configuration](floor-configuration)
+* [Scripts](scripts)
 * [Permissions](permissions)
 * [FAQ](faq)
 
