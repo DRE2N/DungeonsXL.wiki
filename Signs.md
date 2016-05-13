@@ -3,8 +3,8 @@
 
 1. [Global signs](#global-signs)
    1. [Group](#group)
-   1. [Leave](#leave)
-   1. [Game](#game)
+   2. [Leave](#leave)
+   3. [Game](#game)
 2. [Edit signs](#edit-signs)
 3. [Triggers](#triggers)
 
