@@ -68,4 +68,17 @@ New in 0.12:
 editPermissions:
   - worldedit.clipboard.*
   - worldedit.history.*
+
+# A list of wool color values like here: http://minecraft.gamepedia.com/Wool#Block_data
+# The colors will be used to identify groups for example in the announcement GUI.
+# Make sure to add enough values for your maximum group count!
+groupColorPriority:
+  - 11
+  - 14
+  - 4
+  - 5
+  - 10
+  - 1
+  - 0
+  - 15
 ```
