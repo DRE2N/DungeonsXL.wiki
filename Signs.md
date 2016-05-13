@@ -2,9 +2,9 @@
 ***
 
 1. [Global signs](#global-signs)
-   1. [Group](#group)
-   2. [Leave](#leave)
-   3. [Game](#game)
+   1.1. [Group](#group)
+   1.2. [Leave](#leave)
+   1.3. [Game](#game)
 2. [Edit signs](#edit-signs)
 3. [Triggers](#triggers)
 
