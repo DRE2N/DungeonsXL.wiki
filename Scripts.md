@@ -5,10 +5,10 @@ _Scripts_ are an upcoming feature in DungeonsXL 0.12.
 3. [Items](items)
 4. [Mobs](mobs)
 
-# Announcements
+## Announcements
 
-# Classes
+## Classes
 
-# Items
+## Items
 
-# Mobs
+## Mobs
