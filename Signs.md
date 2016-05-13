@@ -1,3 +1,16 @@
+
+***
+
+1. [Global signs](#global-signs)
+   1. [Group](#group)
+   1. [Leave](#leave)
+   1. [Game](#game)
+2. [Edit signs](#edit-signs)
+3. [Triggers](#triggers)
+
+***
+
+
 ## Global signs
 DungeonsXL offers signs which can be placed in the main world of your server to allow players to team up in parties, sothat they can loot the dungeon.
 
@@ -361,7 +374,7 @@ Marks the beginning of a new mob wave. When a new wave starts, all triggered mob
 
 ***
 
-# Triggers
+## Triggers
 
 To trigger most of these signs, they need a Trigger. It is determined in the Bottom line of a sign. This explains all available Triggers:
 
