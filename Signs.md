@@ -19,7 +19,7 @@
   * 4. [Interact](#interact)
   * 5. [Use item](#use-item)
   * 6. [Mob death](#mob-death)
-  * 7. [Wave](#wave)
+  * 7. [Wave](#wave-1)
   * 8. [Progress](#progress)
 
 ***
