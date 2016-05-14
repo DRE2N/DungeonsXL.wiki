@@ -9,7 +9,7 @@
 2. [Edit signs](#edit-signs)
   * 1. [Lobby](#lobby)
   * 2. [Ready](#ready)
-  * 3. [Leave](#leave1)
+  * 3. [Leave](#leave-1)
   * 4. [Start](#start)
 
 3. [Triggers](#triggers)
@@ -20,7 +20,7 @@
   * 5. [Use item](#use-item)
   * 6. [Mob death](#mob-death)
   * 7. [Wave](#wave)
-  * 8. [Progress(#progress)]
+  * 8. [Progress](#progress)
 
 ***
 
