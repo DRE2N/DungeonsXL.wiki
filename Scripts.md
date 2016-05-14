@@ -6,6 +6,7 @@ _Scripts_ are an upcoming feature in DungeonsXL 0.12.
 2. [Classes](#classes)
 3. [Items](#items)
 4. [Mobs](#mobs)
+5. [Signs](#signs)
 
 ***
 
@@ -19,4 +20,7 @@ _TO DO_
 _TO DO_
 
 ## Mobs
+_TO DO_
+
+## Signs
 _TO DO_
