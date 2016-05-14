@@ -2,11 +2,25 @@
 ***
 
 1. [Global signs](#global-signs)
-⋅⋅1. [Group](#group)
-⋅⋅2. [Leave](#leave)
-⋅⋅3. [Game](#game)
+  * 1. [Group](#group)
+  * 2. [Leave](#leave)
+  * 3. [Game](#game)
+
 2. [Edit signs](#edit-signs)
+  * 1. [Lobby](#lobby)
+  * 2. [Ready](#ready)
+  * 3. [Leave](#leave1)
+  * 4. [Start](#start)
+
 3. [Triggers](#triggers)
+  * 1. [Distance](#distance)
+  * 2. [Redstone](#redstone)
+  * 3. [Trigger](#trigger-sign)
+  * 4. [Interact](#interact)
+  * 5. [Use item](#use-item)
+  * 6. [Mob death](#mob-death)
+  * 7. [Wave](#wave)
+  * 8. [Progress(#progress)]
 
 ***
 
