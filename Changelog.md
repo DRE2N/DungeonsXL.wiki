@@ -65,6 +65,11 @@ _None, currently..._
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
 
+### 0.11.2
+* Bugfixes:
+  * Forbid some abusable group commands while in dungeon
+  * Fixed death console error
+
 ### 0.11.1
 * Code changes:
   * Compiled against BRCommons 0.5.2 for Minecraft 1.9.4
