@@ -68,6 +68,7 @@ _None, currently..._
 ### 0.11.3
 * Bugfixes:
   * Fixed dungeon entering issues.
+
 ### 0.11.2
 * Bugfixes:
   * Forbid some abusable group commands while in dungeon
