@@ -68,9 +68,11 @@ _TO DO_
 _TO DO_
 
 ### Testing without reward
+Use /dxl test in a lobby.
 _TO DO_
 
 ## ADVANCED: Multi floor dungeons (MFDs)
+Creating one is as simple as creating a dungeon configuration. You can then join an MFD with /dxl play d [dungeon] or with a group sign with the + attribute.
 _TO DO_
 
 ### Setting up the dungeon config
