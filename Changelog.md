@@ -49,10 +49,7 @@ _None, currently..._
 
 ### [0.12](../milestones/Beta%200.12)
 * New features:
-  * [Globally announce games](../issues/40)
-  * [Skript system](../issues/48)
-    * [Mobs with attributes](../issues/45)
-    * Classes
+  * [Mobs with attributes](../issues/45)
 
 # History
 ## Beta
@@ -62,6 +59,12 @@ _None, currently..._
 * New features:
   * [Permission bridge](../issues/42)
   * [Config value priority system](../issues/61)
+  * [Globally announce games](../issues/40)
+  * [Script system](../issues/48)
+    * Announcements
+    * Classes
+    * Mobs
+    * Signs
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
 
