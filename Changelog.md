@@ -30,6 +30,7 @@ _None, currently..._
   * [Commands](../issues/41):
     * Kick command
   * Improve triggers
+  * [Mobs with attributes](../issues/45)
 * Bugfixes:
   * Fix [DSavePlayer bug with unknown items](../issues/20)
   * Fix [portal direction bug](../issues/9)
@@ -46,10 +47,6 @@ _None, currently..._
     * Lives modifier
     * Warp and destination
     * Wait
-
-### [0.12](../milestones/Beta%200.12)
-* New features:
-  * [Mobs with attributes](../issues/45)
 
 # History
 ## Beta
