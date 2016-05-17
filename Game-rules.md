@@ -2,8 +2,8 @@ The _game rule priority system_ is an upcoming feature in DungeonsXL 0.12. In ea
 
 ***
 
-1. [Inheritance system](inheritance-system)
-2. [Rules](rules)
+1. [Inheritance system](#inheritance-system)
+2. [Rules](#rules)
 
 ***
 
