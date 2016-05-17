@@ -1,5 +1,4 @@
-_This is an upcoming feature in DungeonsXL 0.12!_
-
+The _game rule priority system_ is an upcoming feature in DungeonsXL 0.12. In earlier versions, there is no well-ordered, central rule system and values are fetched directly from the main and floor configs.
 
 
 ***
