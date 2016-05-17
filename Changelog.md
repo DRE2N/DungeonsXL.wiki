@@ -62,6 +62,7 @@ _None, currently..._
     * Classes
     * Mobs
     * Signs
+  * Group size requirement
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
 
