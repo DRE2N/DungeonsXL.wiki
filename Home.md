@@ -5,7 +5,7 @@
 * [Changelog](changelog)
 * [Getting started](getting-started)
 * [Signs](signs)
-* [Game rules)(game-rules)
+* [Game rules](game-rules)
 * [Game types](game-types)
 * [Main configuration](main-configuration)
 * [Dungeon configuration](dungeon-configuration)
