@@ -47,6 +47,8 @@ _None, currently..._
     * Lives modifier
     * Warp and destination
     * Wait
+    * Shop
+  * Villager shop scripts
 
 # History
 ## Beta
