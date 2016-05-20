@@ -63,6 +63,7 @@ _None, currently..._
     * Mobs
     * Signs
   * Group size requirement
+  * Disabled weather in edit worlds
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
 
