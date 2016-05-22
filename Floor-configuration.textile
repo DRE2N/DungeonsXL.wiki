@@ -210,4 +210,10 @@ New in 0.12:
 gamePermissions:
   - dxl.reload
   - another.node
+
+requirements:
+  # If the group has too many or not enough members, the players will not be allowed to use the ready sign.
+  groupSize:
+    minimum: 1
+    maximum: 2
 ```
