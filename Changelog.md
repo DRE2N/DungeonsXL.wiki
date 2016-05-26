@@ -19,7 +19,6 @@ _None, currently..._
     * Load worlds asynchronously
 * New features:
   * Integrations:
-    * [Support for ItemsXL](../issues/15)
     * Support for RPGme
     * Support for FactionsOne
     * Support for BetonQuest
@@ -49,8 +48,7 @@ _None, currently..._
     * Wait
 
 ### 0.12
-* Shop sign
-* Villager shop scripts
+  * [Support for ItemsXL](../issues/15) / [CaliburnAPI](..issues/74)
 
 # History
 ## Beta
