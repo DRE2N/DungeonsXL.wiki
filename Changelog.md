@@ -48,7 +48,7 @@ _None, currently..._
     * Wait
 
 ### 0.12
-  * [Support for ItemsXL](../issues/15) / [CaliburnAPI](..issues/74)
+  * [Support for ItemsXL](../issues/15) / [CaliburnAPI](../issues/74)
 
 # History
 ## Beta
