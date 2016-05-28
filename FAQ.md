@@ -15,3 +15,6 @@ Any item stack can be put into a chest in edit mode. If you want the items to ge
 
 ### How do I create a multi floor dungeon?
 Creating one is as simple as creating a [dungeon configuration](dungeon-configuration). You can then join an MFD with /dxl play d [dungeon] or with a [group sign](signs#group) with the + attribute.
+
+### How can I make it so that players play dungeons with their own items?
+This and many other settings can be found in the [floor configuration](floor-configuration). Have a look at the keepInventoryOnEnter rule.
