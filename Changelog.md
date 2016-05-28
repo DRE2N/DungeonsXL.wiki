@@ -69,6 +69,10 @@ _None, currently..._
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
 
+### 0.11.4
+* Bugfixes:
+  * [Fixed a serialization bug with higher custom health values](../issues/78).
+
 ### 0.11.3
 * Bugfixes:
   * Fixed dungeon entering issues.
