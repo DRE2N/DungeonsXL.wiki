@@ -48,7 +48,8 @@ _None, currently..._
     * Wait
 
 ### 0.12
-  * [Support for ItemsXL](../issues/15) / [CaliburnAPI](../issues/74)
+* Bugfixes:
+  * [Fix finishing dungeon when a player leaves the group](../issues/80)
 
 # History
 ## Beta
@@ -66,6 +67,7 @@ _None, currently..._
     * Signs
   * Group size requirement
   * Disabled weather in edit worlds
+  * [Support for ItemsXL](../issues/15) / [CaliburnAPI](../issues/74)
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
 
