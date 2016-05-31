@@ -75,7 +75,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * [Bugfixes](../pull/82):
   * Fixed all dungeons being ended when an end sign is triggered
   * Fixed NullPointerException with redstone signs
-  * Fixed ConcurrentModificationException with triggers
+  * Fixed ConcurrentModificationException with trigger signs
 
 ### 0.11.4
 * Bugfixes:
