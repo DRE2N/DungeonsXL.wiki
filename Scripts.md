@@ -4,9 +4,8 @@ _Scripts_ are an upcoming feature in DungeonsXL 0.12.
 
 1. [Announcements](#announcements)
 2. [Classes](#classes)
-3. [Items](#items)
-4. [Mobs](#mobs)
-5. [Signs](#signs)
+3. [Mobs](#mobs)
+4. [Signs](#signs)
 
 ***
 
@@ -36,9 +35,6 @@ items:
   - 363,10
 dog: true
 ```
-
-## Items
-_Upcoming_
 
 ## Mobs
 ```
