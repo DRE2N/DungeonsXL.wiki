@@ -13,12 +13,15 @@ _Scripts_ are an upcoming feature in DungeonsXL 0.12.
 ```
 identifier: TEST
 description:
-  - "&6======================================================="
+  - "&6====================================================="
   - "&2Insert witty text to explain the announced game here..."
-  - "&6======================================================="
+  - "&6====================================================="
 multiFloor: false
+minGroupsPerGame: 2
+minPlayersPerGroup: 1
 maxGroupsPerGame: 4
 maxPlayersPerGroup: 4
+
 ```
 
 ## Classes
