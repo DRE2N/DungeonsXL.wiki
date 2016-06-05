@@ -70,12 +70,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Support for ItemsXL](../issues/15) / [CaliburnAPI](../issues/74)
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
-
-### 0.11.5
-* [Bugfixes](../pull/82):
-  * Fixed all dungeons being ended when an end sign is triggered
-  * Fixed NullPointerException with redstone signs
-  * Fixed ConcurrentModificationException with trigger signs
+  * [Fixed all dungeons being ended when an end sign is triggered](../pull/82)
+  * [Fixed NullPointerException with redstone signs](../pull/82)
+  * [Fixed ConcurrentModificationException with trigger signs](../pull/82)
 
 ### 0.11.4
 * Bugfixes:
