@@ -68,6 +68,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Group size requirement
   * Disabled weather in edit worlds
   * [Support for ItemsXL](../issues/15) / [CaliburnAPI](../issues/74)
+  * [Settings GUI](../issues/83)
 * Bugfixes:
   * DPlayerUpdateEvent is now fired correctly
   * [Fixed all dungeons being ended when an end sign is triggered](../pull/82)
