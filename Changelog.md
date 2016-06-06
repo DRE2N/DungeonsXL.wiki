@@ -30,6 +30,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Kick command
   * Improve triggers
   * [Mobs with attributes](../issues/45)
+  * Finish settings GUI
 * Bugfixes:
   * Fix [DSavePlayer bug with unknown items](../issues/20)
   * Fix [portal direction bug](../issues/9)
