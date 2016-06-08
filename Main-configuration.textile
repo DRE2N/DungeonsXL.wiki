@@ -81,4 +81,8 @@ groupColorPriority:
   - 1
   - 0
   - 15
+
+# The maximum amount of games that may run at once.
+# Useful to prevent overloading.
+maxInstances: 10
 ```
