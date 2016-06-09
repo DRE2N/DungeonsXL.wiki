@@ -56,6 +56,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### [0.12](../milestones/Beta%200.12)
 * Code changes:
+  * Compiled against BRCommons 1.0 for Minecraft 1.10
   * [Complete player handling rewrite](../issues/63)
 * New features:
   * [Permission bridge](../issues/42)
