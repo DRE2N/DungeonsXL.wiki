@@ -12,7 +12,7 @@ _Scripts_ are an upcoming feature in DungeonsXL 0.12.
 ## Announcements
 Announcements are chat messages that pop up from time to time (you can adjust the interval in the main config). If a player clicks at the message, a menu pops up.
 
-!(Announcer GUI)[http://feuerstern.bplaced.net/ressourcen/DXLSigns/AnnouncerGUI.png]
+![Announcer GUI](http://feuerstern.bplaced.net/ressourcen/DXLSigns/AnnouncerGUI.png)
 
 ```
 description:
