@@ -10,13 +10,20 @@ _Scripts_ are an upcoming feature in DungeonsXL 0.12.
 ***
 
 ## Announcements
+Announcements are chat messages that pop up from time to time (you can adjust the interval in the main config). If a player clicks at the message, a menu pops up.
+
+!(Announcer GUI)[http://feuerstern.bplaced.net/ressourcen/DXLSigns/AnnouncerGUI.png]
+
 ```
-identifier: TEST
 description:
   - "&6====================================================="
   - "&2Insert witty text to explain the announced game here..."
   - "&6====================================================="
+# The name of a map if multiFloor is false, the name of a dungeon if multiFloor is true.
+identifier: TEST
+# If the dungeon to play has multiple floors.
 multiFloor: false
+# The game starts automatically thirty seconds after the minimum requirements are fulfilled.
 minGroupsPerGame: 2
 minPlayersPerGroup: 1
 maxGroupsPerGame: 4
