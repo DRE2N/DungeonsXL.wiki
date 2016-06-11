@@ -33,10 +33,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Mobs with attributes](../issues/45)
   * Finish settings GUI
 * Bugfixes:
-  * Fix [DSavePlayer bug with unknown items](../issues/20)
-  * Fix [portal direction bug](../issues/9)
-  * Fix portal chat spam bug
-  * Fix global sign multiple column bugs
+  * [Fix DSavePlayer bug with unknown items](../issues/20)
+  * [Fix portal direction bug](../issues/9)
+  * Fix portal chat spam
+  * [Fix global sign multiple column bugs](..issues/77)
 
 ## Beta
 ### [0.13](../milestones/Beta%200.1) or earlier
