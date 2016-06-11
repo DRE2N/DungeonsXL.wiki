@@ -51,6 +51,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### 0.12
 * Bugfixes:
   * [Fix finishing dungeon when a player leaves the group](../issues/80)
+  * [Better wave mob count calculation](../issues/89)
 
 # History
 ## Beta
@@ -78,6 +79,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed NullPointerException with redstone signs](../pull/82)
   * [Fixed ConcurrentModificationException with trigger signs](../pull/82)
   * Fixed language file serialization
+  * [Fixed arrows treated as MythicMobs](../issues/88)
+  * ..and more
 * Removed or deprecated features:
   * Extended support only for Minecraft 1.7.x and 1.8.x
 
