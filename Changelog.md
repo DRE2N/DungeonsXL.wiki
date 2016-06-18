@@ -49,10 +49,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Warp and destination
     * Wait
 
-### 0.12
-* Bugfixes:
-  * [Better wave mob count calculation](../issues/89)
-
 # History
 ## Beta
 ### [0.12](../milestones/Beta%200.12)
@@ -81,6 +77,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed language file serialization
   * [Fixed arrows treated as MythicMobs](../issues/88)
   * [Fixed finishing dungeon when a player leaves the group](../issues/80)
+  * [Better wave mob count calculation](../issues/89)
   * [Overhauled messages](../issues/90)
   * ..and more
 * Removed or deprecated features:
