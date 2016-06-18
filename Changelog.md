@@ -81,6 +81,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed language file serialization
   * [Fixed arrows treated as MythicMobs](../issues/88)
   * [Fixed finishing dungeon when a player leaves the group](../issues/80)
+  * [Overhauled messages](../issues/90)
   * ..and more
 * Removed or deprecated features:
   * Extended support only for Minecraft 1.7.x and 1.8.x
