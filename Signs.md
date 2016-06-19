@@ -117,9 +117,10 @@ When triggered, e.g. because a player punchs it, the floor is finished and the p
 
 ### Classes
 
-![Classes Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Classes.png)
+[Classes]
+DogeMaster
 
-Creates a class sign. You will need one sign per class.
+Creates a class sign. The name entered in the second line must be the name of a [class script](scripts#classes).
 
 ***
 
