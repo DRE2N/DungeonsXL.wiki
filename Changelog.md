@@ -39,18 +39,22 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fix global sign multiple column bugs](..issues/77)
 
 ## Beta
-### [0.13](../milestones/Beta%200.1) or earlier
+### [0.13](../milestones/Beta%200.1)
 * New features
   * Signs:
     * [Start sign enhancements](../issues/16)
     * Timer for ready signs
-    * [Drop](../issues/14)
-    * Lives modifier
-    * Warp and destination
     * Wait
 
 # History
 ## Beta
+### [0.13](../milestones/Beta%200.1)
+* New features
+  * Signs:
+    * [Drop](../issues/14)
+    * Lives modifier
+    * Warp and destination
+
 ### [0.12](../milestones/Beta%200.12)
 * Code changes:
   * Compiled against BRCommons 1.0 for Minecraft 1.10
