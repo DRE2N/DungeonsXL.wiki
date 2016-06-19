@@ -42,7 +42,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### [0.13](../milestones/Beta%200.1)
 * New features
   * Signs:
-    * [Start sign enhancements](../issues/16)
     * Timer for ready signs
     * Wait
 
@@ -51,6 +50,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### [0.13](../milestones/Beta%200.1)
 * New features
   * Signs:
+    * [Start sign enhancements](../issues/16)
     * [Drop](../issues/14)
     * Lives modifier
     * Warp and destination
