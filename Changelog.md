@@ -3,6 +3,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 # Upcoming
 ## Unconfirmed
 * XServer integration
+* [Heroes integration](../issues/91)
 
 ## Planned for the [DungeonsXXL](../milestones/XXL) addon
 * New features:
