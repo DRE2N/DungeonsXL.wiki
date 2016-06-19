@@ -25,13 +25,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Support for BetonQuest
   * Built-in support for German and French
   * More dungeon requirements and rewards:
-    * Permission requirement
     * Improve treasure inventory
   * [Commands](../issues/41):
     * Kick command
   * Improve triggers
   * [Mobs with attributes](../issues/45)
-  * Finish settings GUI
 * Bugfixes:
   * [Fix DSavePlayer bug with unknown items](../issues/20)
   * [Fix portal direction bug](../issues/9)
@@ -43,6 +41,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features
   * Signs:
     * Timer for ready signs
+  * Permission requirement
 
 # History
 ## Beta
