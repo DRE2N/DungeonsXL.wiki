@@ -43,7 +43,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features
   * Signs:
     * Timer for ready signs
-    * Wait
 
 # History
 ## Beta
