@@ -1,6 +1,7 @@
 Note that this is an <b>EXAMPLE FILE</b>. You can't just grab it and assume that it works as is.
 
-<pre><code># Floor configuration of DungeonsXL (config.yml in DungeonsXL/map/%mapName% folder)
+```
+# Floor configuration of DungeonsXL (config.yml in DungeonsXL/map/%mapName% folder)
 
 # You can force a game type sothat the game type defined by a ready sign gets overriden.
 forcedGameType: DEFAULT
@@ -75,66 +76,6 @@ build: true
 # Amount of lives a player initially has when he enters a dungeon
 initialLives: 3
 
-# Classes to choose from
-classes:
-  #Name of the Classes
-  Warrior:
-    #Items the Class has on the beginning
-    items:
-    #Item-Id/data, count, enchantment name/lvl
-    - 268,1,FIRE_ASPECT/1
-    - 276,1
-    - 302,1
-    - 303,1
-    - 304,1
-    - 305,1
-    - 364,1
-    # If the class has a tamed dog, that respawns on death
-    dog: false
-  Tank:
-    items:
-    - 279,1
-    - 310,1
-    - 307,1
-    - 308,1
-    - 309,1
-    - 364,3
-  Hunter:
-    items:
-    - 261,1
-    - 262,128
-    - 268,1
-    - 298,1
-    - 299,1
-    - 300,1
-    - 301,1
-    - 364,3
-    - 363,10
-    dog: true
-  Archer:
-    items:
-    - 261,1
-    - 262,128
-    - 272,1
-    - 302,1
-    - 299,1
-    - 300,1
-    - 301,1
-    - 364,3
-  Mage:
-    items:
-    - 298,1
-    - 315,1
-    - 373/16385,3
-    - 373/16389,3
-    - 373/8229,2
-    - 373/16449,2
-    - 373/16394,2
-    - 364,8
-    - 268,1,FIRE_ASPECT/1
-
-# Possible enchantment names: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
-
 # Messages also to be created with /dxl msg
 message:
   '1': Welcome to this dungeon!
@@ -149,61 +90,6 @@ secureObjects:
 invitedPlayers:
 - sataniel
 
-# MobTypes that can be used in the Dungeon
-mobTypes:
-  #Name of the type, that has to be written on the Sign
-  custom_zombie:
-    # Type of the Mob
-    Type: Zombie
-    # Health
-    MaxHealth: 100
-    # Head-item
-    ItemHelmet: 310
-    # Chest-item
-    ItemChestplate: 310
-    # Legging-item
-    ItemLeggings: 310
-    #Feet-item
-    ItemBoots: 310
-    # Hand-item
-    ItemHand: 310
-    # If the Mob is a Wither skeleton (only available if Type: Skeleton)
-    isWitherSkeleton: true
-    # Which type of Ocelot an Ocelot is (only available if Type: Ocelot) // BLACK_CAT, RED_CAT, SIAMESE_CAT, WILD_OCELOT
-    ocelotType: BLACK_CAT
-    # Items that are dropped by the Mob upon death
-    drops:
-      1:
-        # Item-Id
-        id: 35
-        # Item-Data (As sample for colored wool)
-        data: 9 
-        # Count (default 1)
-        amount: 2
-        # Enchantments
-        enchantments:
-          # Enchantment + Level
-          - DAMAGE_ALL 2
-          - DURABILITY 10
-        # Item name
-        name: 'The wool'
-        # Item description (Split multiple lines with '//')
-        lore: 'Finest wool!//Very fine!'
-        # Drop Chance (0-100) (default 100)
-        chance: 50
-      2:
-        id: 276
-        enchantments:
-          - DAMAGE_ALL 5
-          - DURABILITY 10
-        name: 'Destroyer'
-        lore: '10 Dmg'    
-
-    
-</code></pre>
-
-New in 0.12:
-```
 # A list of permissions players get while they play the game.
 # The permissions get removed as soon as the player leaves the game.
 # Requires Vault and a permissions plugin like PermissionsEx.
