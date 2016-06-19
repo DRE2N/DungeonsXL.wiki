@@ -41,7 +41,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features
   * Signs:
     * Timer for ready signs
-  * Permission requirement
 
 # History
 ## Beta
@@ -52,6 +51,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [Drop](../issues/14)
     * Lives modifier
     * Warp and destination
+  * Permission requirement
 
 ### [0.12](../milestones/Beta%200.12)
 * Code changes:
