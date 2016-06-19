@@ -23,13 +23,13 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Support for RPGme
     * Support for FactionsOne
     * Support for BetonQuest
-  * Built-in support for German and French
   * More dungeon requirements and rewards:
     * Improve treasure inventory
   * [Commands](../issues/41):
     * Kick command
   * Improve triggers
   * [Mobs with attributes](../issues/45)
+  * Caliburn 1.0
 * Bugfixes:
   * [Fix DSavePlayer bug with unknown items](../issues/20)
   * [Fix portal direction bug](../issues/9)
