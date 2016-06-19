@@ -1,4 +1,5 @@
-<pre><code>#Main Configuration of DungeonsXL (config.yml in DungeonsXL folder)
+```
+#Main Configuration of DungeonsXL (config.yml in DungeonsXL folder)
 
 # Don't edit this one.
 configVersion: 5
@@ -55,13 +56,6 @@ secureMode:
       - help
       - version
 
-#Default Configuration for Dungeons
-#If a value in the config.yml of an individual Dungeon is missing, the value of this Configuration is used.
-default:
-</code></pre>
-
-New in 0.12:
-```
 # A list of permissions players get while they edit a map.
 # The permissions get removed as soon as the player leaves the edit mode.
 # Requires Vault and a permissions plugin like PermissionsEx.
@@ -85,4 +79,9 @@ groupColorPriority:
 # The maximum amount of games that may run at once.
 # Useful to prevent overloading.
 maxInstances: 10
+
+
+#Default Configuration for Dungeons
+#If a value in the config.yml of an individual Dungeon is missing, the value of this Configuration is used.
+default:
 ```
