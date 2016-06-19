@@ -1,6 +1,4 @@
-_Scripts_ are an upcoming feature in DungeonsXL 0.12.
-
-A script is a [YAML](https://en.wikipedia.org/wiki/YAML) file located at _plugins/DungeonsXL/scripts/<type>/<identifier>.yml_.
+A *script* is a [YAML](https://en.wikipedia.org/wiki/YAML) file located at _plugins/DungeonsXL/scripts/[type]/[identifier].yml_.
 
 ***
 
