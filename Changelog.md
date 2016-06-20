@@ -51,7 +51,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [Start sign enhancements](../issues/16)
     * [Drop](../issues/14)
     * Lives modifier
-    * Warp and destination
   * Permission requirement
 
 ### [0.12](../milestones/Beta%200.12)
