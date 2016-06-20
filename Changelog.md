@@ -48,6 +48,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Lives modifier
     * Timer for ready signs
     * Open door
+    * [Hologram sign](../issues/4)
   * Permission requirement
 
 ### [0.12](../milestones/Beta%200.12)
