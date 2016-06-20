@@ -37,12 +37,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fix portal chat spam
   * [Fix global sign multiple column bugs](..issues/77)
 
-## Beta
-### [0.13](../milestones/Beta%200.1)
-* New features
-  * Signs:
-    * Timer for ready signs
-
 # History
 ## Beta
 ### [0.13](../milestones/Beta%200.1)
@@ -51,6 +45,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [Start sign enhancements](../issues/16)
     * [Drop](../issues/14)
     * Lives modifier
+    * Timer for ready signs
   * Permission requirement
 
 ### [0.12](../milestones/Beta%200.12)
