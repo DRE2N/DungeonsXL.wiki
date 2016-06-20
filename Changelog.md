@@ -51,6 +51,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Open door
     * [Hologram sign](../issues/4)
   * Permission requirement
+* Bugfixes:
+  * Compiled against Caliburn 0.1.6 (resolves classes bug)
 
 ### [0.12](../milestones/Beta%200.12)
 * Code changes:
