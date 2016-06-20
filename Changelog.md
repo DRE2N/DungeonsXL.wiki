@@ -19,6 +19,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Performance tuning](../issues/39)
     * Copy files asynchronously
     * Load worlds asynchronously
+  * Clean up messy listener code
 * New features:
   * Integrations:
     * Support for RPGme
