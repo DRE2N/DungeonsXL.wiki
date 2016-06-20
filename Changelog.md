@@ -29,7 +29,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Improve treasure inventory
   * [Commands](../issues/41):
     * Kick command
-  * Improve triggers
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
 * Bugfixes:
@@ -41,6 +40,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 # History
 ## Beta
 ### [0.13](../milestones/Beta%200.1)
+* Code changes
+  * Improved trigger code
 * New features
   * Signs:
     * [Start sign enhancements](../issues/16)
