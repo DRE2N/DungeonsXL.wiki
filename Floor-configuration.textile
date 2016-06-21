@@ -102,4 +102,8 @@ requirements:
   groupSize:
     minimum: 1
     maximum: 2
+  # Players must have these permission nodes to enter the dungeon:
+  permissions:
+    - my.custom.node
+    - yet.another.node
 ```
