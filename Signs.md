@@ -117,8 +117,7 @@ When triggered, e.g. because a player punchs it, the floor is finished and the p
 
 ### Classes
 
-[Classes]
-DogeMaster
+![Classes Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Classes.png)
 
 Creates a class sign. The name entered in the second line must be the name of a [class script](scripts#classes).
 
