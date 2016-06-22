@@ -4,6 +4,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Unconfirmed
 * XServer integration
 * [Heroes integration](../issues/91)
+* MySQL support
 
 ## Planned for the [DungeonsXXL](../milestones/XXL) addon
 * New features:
@@ -20,6 +21,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Copy files asynchronously
     * Load worlds asynchronously
   * [Clean up messy listener code](../issues/93)
+  * [Rewrite world system](../issues/94)
 * New features:
   * Integrations:
     * Support for RPGme
