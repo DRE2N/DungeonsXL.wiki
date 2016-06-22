@@ -5,7 +5,7 @@ DungeonsXL uses the Caliburn API to fetch items from config. This does not work 
 
 Example for a class script:
 ```
-  #Name of the Classes
+#Name of the Classes
 Warrior:
   #Items the Class has on the beginning
   items:
