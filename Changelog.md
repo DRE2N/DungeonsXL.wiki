@@ -51,8 +51,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Open door
     * [Hologram sign](../issues/4)
   * Permission requirement
+  * Signs now also accept right clicks instead of sending a message that the player has to left-click the sign
 * Bugfixes:
   * Compiled against Caliburn 0.1.6 (resolves classes bug)
+  * Fixed game sign exception
   * Fixed a few exceptions
 
 ### [0.12](../milestones/Beta%200.12)
