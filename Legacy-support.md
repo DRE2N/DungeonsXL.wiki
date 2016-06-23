@@ -20,6 +20,8 @@ Warrior:
   - 373/16385,3
 ```
 
+[List of Bukkit enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
+
 ## Broken features
 * The /dxl deleteportal command does not work with 1.7.x.
 * Drop signs don't work with 1.7.x and 1.8.x.
