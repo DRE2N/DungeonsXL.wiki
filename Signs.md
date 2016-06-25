@@ -410,6 +410,44 @@ Marks the beginning of a new mob wave. When a new wave starts, all triggered mob
 
 ***
 
+### Hologram
+
+`![Hologram sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Hologram.png)`
+
+***
+
+### Drop
+
+![Drop sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Drop.png)
+
+***
+
+### Lives modifier
+
+![Lives modifier sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Lives.png)
+
+***
+
+### Open door
+
+_Currently broken :(_
+
+![Open door sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Door.png)
+
+***
+
+### Script
+
+`![Script sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Script.png)`
+
+***
+
+### Teleport
+
+`![Teleport sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Teleport.png)`
+
+***
+
 ## Triggers
 
 To trigger most of these signs, they need a Trigger. It is determined in the Bottom line of a sign. This explains all available Triggers:
