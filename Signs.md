@@ -93,9 +93,11 @@ With this Sign you can leave the Dungeon and the Group.
 
 ### Start
 
-![Start Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Stasrt.png)
+![Start Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Start.png)
 
 This sign sets the start location of the map. When all players are ready, they will get teleported to this point. In MFDs, start signs mark the beginning of each floor. The start floor is the only floor which needs a lobby (unless it is bypassed in the config).
+
+The number in the second line is optional and defines which group will spawn at this location. If you wish to create a PvP map for two groups, create one sign with "0" and one with "1".
 
 ***
 
