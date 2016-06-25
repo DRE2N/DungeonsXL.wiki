@@ -8,15 +8,15 @@
   * [Main configuration](main-configuration)
   * [Administrator commands](administrator-commands)
   * [Permissions](permissions)
-  * [Legacy support](legacy-support)
   * [Plugin integration](plugin-integration)
+  * [Scripts](scripts)
+  * [Legacy support](legacy-support)
 * Dungeon setup
   * [Signs](signs)
   * [Game rules](game-rules)
     * [Game types](game-types)
     * [Dungeon configuration](dungeon-configuration)
     * [Floor configuration](floor-configuration)
-* [Scripts](scripts)
 * [FAQ](faq)
 
 ### Developer's guide
