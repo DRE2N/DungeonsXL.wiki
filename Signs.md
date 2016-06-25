@@ -425,7 +425,7 @@ DungeonsXL provides support for [Holographic Displays](http://dev.bukkit.org/buk
   <tr>
     <td>2</td>
     <td>First line/Second line/Item:ItemID/&6Color codes are supported!</td>
-    <td>The text. "/" will create a wordwrap, "Item:[ID]" an item line. The ID may be any [Caliburn](https://github.com/DRE2N/Caliburn/wiki/) ID.</td>
+    <td>The text. "/" will create a wordwrap, "Item:[ID]" an item line. The ID may be any custom or vanilla item ID.</td>
   </tr>
   <tr>
     <td>3</td>
