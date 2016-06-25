@@ -1,3 +1,3 @@
 ![DungeonsXL](http://feuerstern.bplaced.net/ressourcen/logos/DungeonsXL.png)
 
-                                      Welcome to the DungeonsXL wiki.
+<h3 style="text-align: center;" markdown="1">Welcome to the DungeonsXL wiki.</h3>
