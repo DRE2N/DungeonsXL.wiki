@@ -10,6 +10,7 @@
 * [Game rules](game-rules)
 * [Game types](game-types)
 * [Main configuration](main-configuration)
+* [How to set up your dungeon](how-to-set-up-your-dungeon)
 * [Dungeon configuration](dungeon-configuration)
 * [Floor configuration](floor-configuration)
 * [Scripts](scripts)
