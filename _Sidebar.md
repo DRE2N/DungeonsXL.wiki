@@ -8,6 +8,8 @@
   * [Main configuration](main-configuration)
   * [Administrator commands](administrator-commands)
   * [Permissions](permissions)
+  * [Legacy support](legacy-support)
+  * [Plugin integration](plugin-integration)
 * Dungeon setup
   * [Signs](signs)
   * [Game rules](game-rules)
