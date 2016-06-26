@@ -3,8 +3,8 @@
 ### Administrator's guide
 * [General information](../blob/master/README.md)
   * [Changelog](changelog)
-* [Getting started](getting-started)
 * General setup and usage
+  * [Getting started](getting-started)
   * [Main configuration](main-configuration)
   * [Administrator commands](administrator-commands)
   * [Permissions](permissions)
