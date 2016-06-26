@@ -2,8 +2,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # Upcoming
 ## Unconfirmed
-* XServer integration
-* [Heroes integration](../issues/91)
+* Integrations:
+  * XServer
+  * [Heroes](../issues/91)
+  * MCMMO integration
 * MySQL support
 
 ## Planned for the [DungeonsXXL](../milestones/XXL) addon
@@ -26,9 +28,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Better / standardized JavaDoc comments 
 * New features:
   * Integrations:
-    * Support for RPGme
-    * Support for FactionsOne
-    * Support for BetonQuest
+    * RPGme
+    * FactionsOne
+    * BetonQuest
+    * WorldEdit (copying signs)
   * More dungeon requirements and rewards:
     * Improve treasure inventory
   * [Commands](../issues/41):
