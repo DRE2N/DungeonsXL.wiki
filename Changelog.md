@@ -40,6 +40,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fix portal direction bug](../issues/9)
   * Fix portal chat spam
   * [Fix global sign multiple column bugs](..issues/77)
+  * Fix open door sign
 
 # History
 ## Beta
