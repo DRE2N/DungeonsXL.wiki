@@ -31,7 +31,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * RPGme
     * FactionsOne
     * BetonQuest
-    * WorldEdit (copying signs)
   * More dungeon requirements and rewards:
     * Improve treasure inventory
   * [Commands](../issues/41):
