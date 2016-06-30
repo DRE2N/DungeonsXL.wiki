@@ -24,7 +24,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Load worlds asynchronously
   * [Clean up messy listener code](../issues/93)
   * Protections OOP improvements
-  * Better / standardized JavaDoc comments 
+  * Better / standardized JavaDoc comments
+  * Clean up event system
 * New features:
   * Integrations:
     * RPGme
