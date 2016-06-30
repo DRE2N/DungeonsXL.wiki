@@ -23,7 +23,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Copy files asynchronously
     * Load worlds asynchronously
   * [Clean up messy listener code](../issues/93)
-  * [Rewrite world system](../issues/94)
   * Protections OOP improvements
   * Better / standardized JavaDoc comments 
 * New features:
@@ -46,6 +45,14 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
+### 0.14 (upcoming)
+* Code changes:
+  * Don't save cloned Citizens to the registry (resolves config spam)
+  * [Recoded world system](../issues/94)
+* New features:
+  * Status command
+  * Import command
+
 ### [0.13](../milestones/Beta%200.1)
 * Code changes
   * Improved trigger code
