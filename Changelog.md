@@ -32,8 +32,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * BetonQuest
   * More dungeon requirements and rewards:
     * Improve treasure inventory
-  * [Commands](../issues/41):
-    * Kick command
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
 * Bugfixes:
@@ -50,8 +48,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Don't save cloned Citizens to the registry (resolves config spam)
   * [Recoded world system](../issues/94)
 * New features:
-  * Status command
-  * Import command
+  * [Commands](../issues/41):
+    - [ ] Kick command
+    - [x] Import command
+    - [x] Status command
 
 ### [0.13](../milestones/Beta%200.1)
 * Code changes
