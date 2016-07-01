@@ -10,4 +10,16 @@ The _game rule priority system_ is an upcoming feature in DungeonsXL 0.12. In ea
 
 ## Inheritance system
 
+### 1. Game type
+
+### 2. Dungeon config override values
+
+### 3. Floor config values
+
+### 4. Dungeon config default values
+
+### 5. Main config default values
+
+### 6. Internal default values
+
 ## Rules
