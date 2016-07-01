@@ -5,7 +5,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Integrations:
   * XServer
   * [Heroes](../issues/91)
-  * MCMMO integration
+  * RPGMe integration
 * MySQL support
 
 ## Planned for the [DungeonsXXL](../milestones/XXL) addon
@@ -28,7 +28,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Clean up event system
 * New features:
   * Integrations:
-    * RPGme
+    * MCMMO
     * FactionsOne
     * BetonQuest
   * More dungeon requirements and rewards:
