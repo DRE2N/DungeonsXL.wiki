@@ -72,7 +72,7 @@ A game can also be started with the _/dxl play_ command. This is the easiest way
 A global announcer repeatingly continually invites all players or all players who are on a specific map to join a game. Read more [here](scripts#announcements) for details.
 
 ### Testing without reward
-You can test a dungeon without rewards by using the test game type. A test game can be started with /dxl test while the command sender is in a dungeon lobby.
+You can test a dungeon without rewards by using the test game type. A test game can be started with _/dxl test_ while the command sender is in a dungeon lobby.
 
 ## ADVANCED: Multi floor dungeons (MFDs)
 Creating one is as simple as creating a dungeon configuration. You can then join an MFD with /dxl play d [dungeon] or with a group sign with the + attribute.
