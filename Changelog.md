@@ -51,9 +51,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Compiled against BRCommons 1.0.1 for Minecraft 1.10.2
 * New features:
   * [Commands](../issues/41):
-    - [ ] Kick command
-    - [x] Import command
-    - [x] Status command
+    * Kick command
+    * Import command
+    * Status command
 
 ### [0.13](../milestones/Beta%200.1)
 * Code changes
