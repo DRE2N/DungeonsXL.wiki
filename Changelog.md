@@ -24,13 +24,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Load worlds asynchronously
   * [Clean up messy listener code](../issues/93)
   * Protections OOP improvements
-  * Better / standardized JavaDoc comments
-  * Clean up event system
+  * [Clean up API](../issues/102)
 * New features:
   * Integrations:
-    * MCMMO
-    * FactionsOne
-    * BetonQuest
+    * [MCMMO](../issues/100)
+    * FactionsOne](../issues/101)
+    * [BetonQuest](..issues/5)
   * More dungeon requirements and rewards:
     * Improve treasure inventory
   * [Mobs with attributes](../issues/45)
