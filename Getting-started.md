@@ -24,6 +24,9 @@ A player is allowed to edit a map if he has the permission node _dxl.edit_ or if
 
 ## Setting up the details of the game
 ### Signs
+
+![Sign concept](http://feuerstern.bplaced.net/ressourcen/DXLSigns/SignConcept.png)
+
 If you have built a map, you will probably want to add some game mechanics like defining spawn points of the players, NPC enemies and maybe the position of the end of the dungeon. Things like that can be done with edit signs.
 
 The concept of edit signs is quite simple if you get used to using them: Their goal is to define:
