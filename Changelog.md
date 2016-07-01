@@ -55,6 +55,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Kick command
     * Import command
     * Status command
+* Bugfixes:
+  * Fixed ClassCastException with WaveTrigger
+  * Teleport signs now work correctly with scripts
+  * ...and more
 
 ### [0.13](../milestones/Beta%200.1)
 * Code changes
@@ -102,7 +106,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed finishing dungeon when a player leaves the group](../issues/80)
   * [Better wave mob count calculation](../issues/89)
   * [Overhauled messages](../issues/90)
-  * ..and more
+  * ...and more
 * Removed or deprecated features:
   * Extended support only for Minecraft 1.7.x and 1.8.x
 
