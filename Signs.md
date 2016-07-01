@@ -434,7 +434,7 @@ DungeonsXL provides support for [Holographic Displays](http://dev.bukkit.org/buk
   </tr>
 </table>
 
-**Important hint:** A sign has obviously not enough space for text in most cases. You can use as much space as you want if you use a [script](#scripts#sign) instead of placing the hologram sign directly.
+**Important hint:** A sign has obviously not enough space for text in most cases. You can use as much space as you want if you use a [script](scripts#sign) instead of placing the hologram sign directly.
 
 ***
 
