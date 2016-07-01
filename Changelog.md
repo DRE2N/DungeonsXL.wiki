@@ -28,7 +28,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   * Integrations:
     * [MCMMO](../issues/100)
-    * FactionsOne](../issues/101)
+    * [FactionsOne](../issues/101)
     * [BetonQuest](..issues/5)
   * More dungeon requirements and rewards:
     * Improve treasure inventory
@@ -46,7 +46,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### 0.14 (upcoming)
 * Code changes:
-  * Don't save cloned Citizens to the registry (resolves config spam)
+  * Created fake registry sothat to resolve Citizens save file spam and ID bumping
   * [Recoded world system](../issues/94)
   * Compiled against BRCommons 1.0.1 for Minecraft 1.10.2
   * Minor changes to the command system
