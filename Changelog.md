@@ -5,7 +5,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Integrations:
   * XServer
   * [Heroes](../issues/91)
-  * RPGMe integration
+  * RPGMe
 * MySQL support
 
 ## Planned for the [DungeonsXXL](../milestones/XXL) addon
