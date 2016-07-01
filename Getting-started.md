@@ -15,6 +15,10 @@ You can always leave a dungeon map (or, precisely: A dungeon player group) with 
 ### Importing maps
 Of course, you do not have to build a new map. Just copy any map you want as a DXL map to _DungeonsXL/maps/_; DungeonsXL will find and recognize it.
 
+_Beta 0.14 and higher:_
+
+You can also easily import a map from the world container of the server (the world container of CraftBukkit is the main directory) with _/dxl import {map name}_.
+
 ### Editing the map
 If you want to work on an existing map, just type in _/dxl edit {map name}_. You can see a list of all existing maps with _/dxl list_. If a player edits a map, he gets creative mode, the inventory is saved and cleared and all commands are denied unless the player has the permission node _dxl.bypass_. Therefore, a player who is editing a dungeon map is **unable to interact with the main worlds of the server**. This is quite useful if you want to provide a possibility to build in creative mode without the need to grant dangerous permissions.
 
