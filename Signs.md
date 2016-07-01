@@ -412,9 +412,9 @@ Marks the beginning of a new mob wave. When a new wave starts, all triggered mob
 
 ### Hologram
 
-`![Hologram sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Hologram.png)`
+![Hologram sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Hologram.png)
 
-DungeonsXL provides support for [Holographic Displays](http://dev.bukkit.org/bukkit-plugins/holographic-displays/) by filoghost. Hologram signs work as a wrapper to 
+DungeonsXL provides support for [Holographic Displays](http://dev.bukkit.org/bukkit-plugins/holographic-displays/) by filoghost. Hologram signs work as a wrapper to create and spawn holograms.
 
 <table>
   <tr>
@@ -433,6 +433,8 @@ DungeonsXL provides support for [Holographic Displays](http://dev.bukkit.org/buk
     <td>The height of the hologram - this option is simply for convenience sothat you don't have to temporarily stack blocks to place the signs somewhere the air.</td>
   </tr>
 </table>
+
+**Important hint:** A sign has obviously not enough space for text in most cases. You can use as much space as you want if you use a [script](#scripts#sign) instead of placing the hologram sign directly.
 
 ***
 
@@ -460,13 +462,13 @@ _Currently broken :(_
 
 ### Script
 
-`![Script sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Script.png)`
+![Script sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Script.png)
 
 ***
 
 ### Teleport
 
-`![Teleport sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Teleport.png)`
+![Teleport sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Teleport.png)
 
 ***
 
