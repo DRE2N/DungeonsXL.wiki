@@ -25,6 +25,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Clean up messy listener code](../issues/93)
   * Protections OOP improvements
   * [Clean up API](../issues/102)
+  * Rewrite player persistence system
 * New features:
   * Integrations:
     * [MCMMO](../issues/100)
