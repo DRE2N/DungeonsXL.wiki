@@ -36,6 +36,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
   * [Backup system](../issues/103)
+  * [Enhanced loot chests](../issues/104)
+  * [Fortune trigger](../issues/105)
 * Bugfixes:
   * [Fix DSavePlayer bug with unknown items](../issues/20)
   * [Fix portal direction bug](../issues/9)
