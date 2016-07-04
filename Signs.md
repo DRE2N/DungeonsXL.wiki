@@ -563,4 +563,4 @@ Sample: A message, that will be triggered through distance. The message appears 
 
 Of course the other players can still trigger that sign afterwards.
 
-_© 2012-2013 Frank Baumann & Milan Albrecht, all rights reserved_
+_© 2012-2013 Milan Albrecht, all rights reserved_
