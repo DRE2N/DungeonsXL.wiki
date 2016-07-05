@@ -21,3 +21,6 @@ This and many other settings can be found in the [floor configuration](floor-con
 
 ### Help! There's no config.yml in my dungeon map folder!
 You have to create the file yourself because the floor configuration is optional. Note that the game rules you define in the floor configuration can also be fetched from other sources: If you create a multi floor dungeon with multiple maps, you probably want to have the same config values for all maps. In such a case, it's easier to use the dungeon configuration and to add the values to the defaultValues or to the overrideValues section. Even without a multi floor setup, the default values or the values from the main config or the game type are sometimes sufficient for small projects. Therefore, there's just a file if it is needed either because you've created it or to store the players that are allowed to edit the map without the permission node.
+
+### OMG, this plugin is totally f***ed with errors!
+DungeonsXL is still in development and it's up to you to decide if you risk to use it in a production environment or not. [Bug reports](../issues) are always appreciated. Please make sure that you're on a supported server version, that you use the latest release and that you didn't use _/reload_ to restart your server.
