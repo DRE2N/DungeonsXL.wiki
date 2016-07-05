@@ -37,7 +37,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Caliburn 1.0
   * [Backup system](../issues/103)
   * [Enhanced loot chests](../issues/104)
-  * [Fortune trigger](../issues/105)
 * Bugfixes:
   * [Fix DSavePlayer bug with unknown items](../issues/20)
   * [Fix portal direction bug](../issues/9)
@@ -58,6 +57,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Kick command
     * Import command
     * Status command
+  * [Fortune trigger](../issues/105)
 * Bugfixes:
   * Fixed ClassCastException with WaveTrigger
   * Teleport signs now work correctly with scripts
