@@ -61,6 +61,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Bugfixes:
   * Fixed ClassCastException with WaveTrigger
   * Teleport signs now work correctly with scripts
+  * Fixed message sign and secure objects
   * ...and more
 
 ### [0.13](../milestones/Beta%200.1)
