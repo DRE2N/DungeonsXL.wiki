@@ -19,9 +19,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### [1.0](../milestones/Release%201.0) or earlier
 * Code changes:
   * Style improvements
-  * [Performance tuning](../issues/39)
-    * Copy files asynchronously
-    * Load worlds asynchronously
   * [Clean up messy listener code](../issues/93)
   * Protections OOP improvements
   * [Clean up API](../issues/102)
@@ -51,6 +48,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Recoded world system](../issues/94)
   * Compiled against BRCommons 1.0.1 for Minecraft 1.10.2
   * Minor changes to the command system
+  * [Experimental performance tweaks](../issues/39)
+    * Files are now copied asynchronously in many cases
+    * Instances are now loaded asynchronously
+    * Tweaks can be enabled / disabled in the main config
 * New features:
   * [Commands](../issues/41):
     * Kick command
