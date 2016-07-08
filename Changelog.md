@@ -6,7 +6,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * XServer
   * [Heroes](../issues/91)
   * RPGMe
+  * 
 * MySQL support
+* [More pets](../issues/108)
+
 
 ## Planned for the [DungeonsXXL](../milestones/XXL) addon
 * New features:
@@ -14,6 +17,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Settings GUIs](..issues/83)
   * [Scoreboards](../issues/64)
   * [Statistics](../issues/65)
+  * [Holographic menus](../issues/6)
 
 ## Release
 ### [1.0](../milestones/Release%201.0) or earlier
