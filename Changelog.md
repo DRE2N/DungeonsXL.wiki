@@ -69,6 +69,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed message sign and secure objects
   * ...and more
 
+
+
 ### [0.13](../milestones/Beta%200.1)
 * Code changes
   * Improved trigger code
