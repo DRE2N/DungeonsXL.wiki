@@ -56,6 +56,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Files are now copied asynchronously in many cases
     * Instances are now loaded asynchronously
     * Tweaks can be enabled / disabled in the main config
+  * Switched to multi module project setup
 * New features:
   * [Commands](../issues/41):
     * Kick command
@@ -67,6 +68,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed ClassCastException with WaveTrigger
   * Teleport signs now work correctly with scripts
   * Fixed message sign and secure objects
+  * Fixed ItemsXL integration
   * ...and more
 
 
