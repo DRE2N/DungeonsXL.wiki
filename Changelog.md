@@ -57,6 +57,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Instances are now loaded asynchronously
     * Tweaks can be enabled / disabled in the main config
   * Switched to multi module project setup
+  * Compiled against Caliburn and IXL 0.1.8
 * New features:
   * [Commands](../issues/41):
     * Kick command
