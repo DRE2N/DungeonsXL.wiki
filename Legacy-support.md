@@ -25,4 +25,5 @@ Warrior:
 ## Broken features
 * The /dxl deleteportal command does not work with 1.7.x.
 * Drop signs don't work with 1.7.x and 1.8.x.
+* Several performance tweaks do not work with 1.7.x and 1.8.x. They cause severe errors and must be disabled.
 * Clickable chat messages work with Spigot, but not with CraftBukkit. DungeonsXL uses this feature for announcers. Announcers will still work with CraftBukkit; the issues are merely cosmetic.
