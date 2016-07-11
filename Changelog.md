@@ -11,7 +11,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [More pets](../issues/108)
 
 
-## Planned for the [DungeonsXXL](../milestones/XXL) addon
+## Planned for the [DungeonsXXL](../milestones/XXL%d201.0) addon
 * New features:
   * [Edit GUIs](../issues/22)
   * [Settings GUIs](../issues/83)
