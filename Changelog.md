@@ -47,7 +47,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
-### 0.14 (upcoming)
+### 0.14
 * Code changes:
   * Created fake registry sothat to resolve Citizens save file spam and ID bumping
   * [Recoded world system](../issues/94)
@@ -72,8 +72,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed message sign and secure objects
   * Fixed ItemsXL integration
   * ...and more
-
-
 
 ### [0.13](../milestones/Beta%200.1)
 * Code changes
