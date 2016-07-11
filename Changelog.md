@@ -14,7 +14,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Planned for the [DungeonsXXL](../milestones/XXL) addon
 * New features:
   * [Edit GUIs](../issues/22)
-  * [Settings GUIs](..issues/83)
+  * [Settings GUIs](../issues/83)
+  * [Script GUIs](../issues/110)
   * [Scoreboards](../issues/64)
   * [Statistics](../issues/65)
   * [Holographic menus](../issues/6)
