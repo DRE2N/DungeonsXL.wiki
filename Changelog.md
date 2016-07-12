@@ -47,6 +47,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
+### 0.14.1
+* Bugfixes:
+  * Made some classes public to allow JavaDoc generation
+  * Fixed NullPointerException with sign data
+  * [Fixed ready signs without floor config](../issues/111)
+
 ### 0.14
 * Code changes:
   * Created fake registry sothat to resolve Citizens save file spam and ID bumping
