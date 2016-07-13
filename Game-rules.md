@@ -21,5 +21,37 @@ The _game rule priority system_ is an upcoming feature in DungeonsXL 0.12. In ea
 ### 5. Main config default values
 
 ### 6. Internal default values
+If no values are set, DXL will use its internal default values.
 
 ## Rules
+| Name | Explanation | Possible values | Default value | Recommended source |
+|---|---|---|---|---|
+| isLobbyDisabled |   |   |   |   |
+| timeUntilKickOfflinePlayer |   |   |   |   |
+| timeToNextPlay |   |   |   |   |
+| timeToNextLoot |   |   |   |   |
+| timeToNextWave |   |   |   |   |
+| timeToFinish |   |   |   |   |
+| gameMode |   |   |   |   |
+| playerVersusPlayer |   |   |   |   |
+| friendlyFire |   |   |   |   |
+| gameCommandWhitelist |   |   |   |   |
+| mustFinishOne |   |   |   |   |
+| mustFinishAll |   |   |   |   |
+| timeLastPlayed |   |   |   |   |
+| requirements |   |   |   |   |
+| keepInventoryOnEnter |   |   |   |   |
+| keepInventoryOnDeath |   |   |   |   |
+| keepInventoryOnFinish |   |   |   |   |
+| keepInventoryOnEscape |   |   |   |   |
+| build |   |   |   |   |
+| initialLives |   |   |   |   |
+| message |   |   |   |   |
+| secureObjects |   |   |   |   |
+| gamePermissions |   |   |   |   |
+
+Integer: Numeric value; no decimals
+Double: Numeric value, decimals allowed
+String: Text
+List: A list of values
+Map: A list of key / value pairs
