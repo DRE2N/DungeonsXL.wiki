@@ -24,7 +24,7 @@ The _game rule priority system_ is an upcoming feature in DungeonsXL 0.12. In ea
 If no values are set, DXL will use its internal default values.
 
 ## Rules
-| Name | Explanation | Possible values | Default value | Recommended source |
+| Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
 | isLobbyDisabled |   |   |   |   |
 | timeUntilKickOfflinePlayer |   |   |   |   |
