@@ -26,7 +26,7 @@ If no values are set, DXL will use its internal default values.
 ## Rules
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
-| isLobbyDisabled |   |   |   |   |
+| isLobbyDisabled | If the Lobby is disabled. | Boolean | false | Works only with singleplayer dungeons without classes. |
 | timeUntilKickOfflinePlayer |   |   |   |   |
 | timeToNextPlay |   |   |   |   |
 | timeToNextLoot |   |   |   |   |
@@ -50,6 +50,7 @@ If no values are set, DXL will use its internal default values.
 | secureObjects |   |   |   |   |
 | gamePermissions |   |   |   |   |
 
+Boolean: "true" or "false"
 Integer: Numeric value; no decimals
 Double: Numeric value, decimals allowed
 String: Text
