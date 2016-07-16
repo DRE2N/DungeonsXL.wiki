@@ -47,6 +47,13 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
+
+### 0.14.2
+* Code changes / bugfixes:
+  * [Recoded reward chest / item reward system](../issues/113)
+* New features:
+  * Erroneous chest signs are now marked in game and cause a log message
+
 ### 0.14.1
 * Bugfixes:
   * Made some classes public to allow JavaDoc generation
