@@ -45,6 +45,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fix global sign multiple column bugs](..issues/77)
   * Fix open door sign
 
+# History
+## Beta
 ### 0.14.3
 * Code changes:
   * Compiled against Caliburn 0.2
@@ -53,8 +55,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Bugfixes:
   * Create .raw only when needed
 
-# History
-## Beta
 ### 0.14.2
 * Code changes / bugfixes:
   * [Recoded reward chest / item reward system](../issues/113)
