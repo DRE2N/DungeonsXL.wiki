@@ -50,6 +50,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Compiled against Caliburn 0.2
 * New features:
   * Disabled block burning in instances (except because of flint and steel)
+* Bugfixes:
+  * Create .raw only when needed
 
 # History
 ## Beta
