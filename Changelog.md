@@ -37,7 +37,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * Improve treasure inventory
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
-  * [Enhanced loot chests](../issues/104)
+
 * Bugfixes:
   * [Fix DSavePlayer bug with unknown items](../issues/20)
   * [Fix portal direction bug](../issues/9)
@@ -47,6 +47,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
+### 0.14.4
+* New features:
+  * [Enhanced loot chests / loot tables](../issues/104)
+* Bugfixes:
+  * /dxl reload now works with all reloadable features
+
 ### 0.14.3
 * Code changes:
   * Compiled against Caliburn 0.2
