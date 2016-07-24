@@ -1,3 +1,5 @@
+_Currently very outdated!_
+
 # Introduction
 Welcome to the DungeonsXL API tutorial. The API aims to be as powerful and user-friendly as possible. Please submit issues or pull requests if you think that important methods are missing!
 
