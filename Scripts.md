@@ -165,6 +165,10 @@ Sometimes, it is hard to put all the triggers at one tiny line of a sign. And so
 ```
 
 ## Loot tables
+Loot tables can be used to add chance values for items in [reward chests](signs#chest).
+
+In future versions, they will also be used for mob drops.
+
 ```
 0:
   # For more information about the Caliburn item serialization format,
