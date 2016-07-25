@@ -26,15 +26,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Style improvements
   * [Clean up messy listener code](../issues/93)
   * Protections OOP improvements
-  * [Clean up API](../issues/102)
-  * Rewrite player persistence system
 * New features:
   * Integrations:
     * [MCMMO](../issues/100)
     * [FactionsOne](../issues/101)
     * [BetonQuest](..issues/5)
-  * More dungeon requirements and rewards:
-    * Improve treasure inventory
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
 
@@ -42,8 +38,18 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fix DSavePlayer bug with unknown items](../issues/20)
   * [Fix portal direction bug](../issues/9)
   * Fix portal chat spam
-  * [Fix global sign multiple column bugs](..issues/77)
+  * [Fix global sign multiple column bugs](../issues/77)
   * Fix open door sign
+
+## Beta
+### [0.15](../milestones/Beta%200.15)
+* Code changes:
+  * Rewrite player persistence system
+  * [Clean up API](../issues/102)
+* New features:
+  * Improve treasure inventory
+  * [More configurable block protection system](../issues/116)
+  * Bedwars / capture the flag group vs. group win blocks
 
 # History
 ## Beta
