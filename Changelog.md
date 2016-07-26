@@ -44,12 +44,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### [0.15](../milestones/Beta%200.15)
 * Code changes:
-  * Rewrite player persistence system
-  * [Clean up API](../issues/102)
+  - [x] [Rewrite player persistence system](../issues/117)
+  - [ ] [Clean up API](../issues/102)
 * New features:
-  * Improve treasure inventory
-  * [More configurable block protection system](../issues/116)
-  * Bedwars / capture the flag group vs. group win blocks
+  - [ ] Improve treasure inventory
+  - [ ] [More configurable block protection system](../issues/116)
+  - [ ] Bedwars / capture the flag group vs. group win blocks
 
 # History
 ## Beta
