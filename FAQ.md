@@ -26,4 +26,4 @@ You have to create the file yourself because the floor configuration is optional
 DungeonsXL is still in development and it's up to you to decide if you risk to use it in a production environment or not. [Bug reports](../issues) are always appreciated. Please make sure that you're on a supported server version, that you use the latest release and that you didn't use _/reload_ to restart your server.
 
 ### I've created a portal / group sign / game sign / ... - how do I remove it?
-Use the /dxl break command and destroy the block.
+Enter the /dxl break command and destroy the block. The save data will be removed automatically.
