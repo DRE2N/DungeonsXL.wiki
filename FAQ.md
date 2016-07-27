@@ -27,3 +27,6 @@ DungeonsXL is still in development and it's up to you to decide if you risk to u
 
 ### I've created a portal / group sign / game sign / ... - how do I remove it?
 Enter the /dxl break command and destroy the block. The save data will be removed automatically.
+
+### My script doesn't work :(
+Please check for syntax errors before you ask for support. A parser like [yamllint.com](http://www.yamllint.com/) might help you.
