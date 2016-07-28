@@ -30,3 +30,6 @@ Enter the /dxl break command and destroy the block. The save data will be remove
 
 ### My script doesn't work :(
 Please check for syntax errors before you ask for support. A parser like [yamllint.com](http://www.yamllint.com/) might help you.
+
+### I get a "Could not pass event ChunkLoadEvent to HolographicDisplays" error when a dungeon is loaded.
+This error occurs if you use the performance tweaks. It is not a bug of DungeonsXL and there is no way to fix this as loading worlds and adding entities asynchronously is usually not intended to be done with the Vanilla Minecraft server. There are no known caveats apart from the stacktrace, though, so you can safely ignore it.
