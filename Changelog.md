@@ -50,6 +50,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] Improve treasure inventory
   - [x] [More configurable block protection system](../issues/116)
   - [ ] Bedwars / capture the flag group vs. group win blocks
+* Bugfixes:
+  - [x] [Fixed /dxl reload](../issues/121)
 
 # History
 ## Beta
