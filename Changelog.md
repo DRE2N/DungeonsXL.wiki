@@ -32,10 +32,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [BetonQuest](..issues/5)
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
+  * [Improve portals](../issues/9)
 * Bugfixes:
   * [Fix DSavePlayer bug with unknown items](../issues/20)
-  * [Fix portal direction bug](../issues/9)
-  * Fix portal chat spam
   * [Fix global sign multiple column bugs](../issues/77)
   * Fix open door sign
 * Removed features:
