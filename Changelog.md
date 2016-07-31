@@ -32,7 +32,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [BetonQuest](..issues/5)
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
-  * [Improve portals](../issues/9)
 * Bugfixes:
   * [Fix DSavePlayer bug with unknown items](../issues/20)
   * [Fix global sign multiple column bugs](../issues/77)
@@ -49,11 +48,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   - [ ] Improve treasure inventory
   - [x] [More configurable block protection system](../issues/116)
-  - [x] New game block system
-    - [ ] Team bed
+  - [x] [New game block system](../issues/)
+    - [x] Team bed
     - [ ] Team flag
     - [x] Protection
     - [x] Locked door
+  - [ ] [Improve portals](../issues/9)
 * Bugfixes:
   - [x] [Fixed /dxl reload](../issues/121)
   - [x] Fixed /dxl lives receiver bug
