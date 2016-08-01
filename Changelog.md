@@ -58,7 +58,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed /dxl reload](../issues/121)
   - [x] Fixed /dxl lives receiver bug
   - [x] [Fixed portal facing bug](../issues/9)
-  - [ ] [Fixed portal chat spam](../issues/9)
+  - [x] [Fixed portal chat spam](../issues/9)
+  - [x] [Fixed portal teleportation bug](../issues/119)
 
 # History
 ## Beta
