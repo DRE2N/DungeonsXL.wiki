@@ -34,7 +34,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Caliburn 1.0
 * Bugfixes:
   * [Fix global sign multiple column bugs](../issues/77)
-  * Fix open door sign
 * Removed features:
   * [Remove legacy support](../issues/123)
 
@@ -59,6 +58,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed portal facing bug](../issues/9)
   - [x] [Fixed portal chat spam](../issues/9)
   - [x] [Fixed portal teleportation bug](../issues/119)
+  - [x] Fixed open door sign
+
 
 # History
 ## Beta
