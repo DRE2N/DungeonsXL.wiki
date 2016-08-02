@@ -51,6 +51,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [ ] Team flag
     - [x] Protection
     - [x] Locked door
+  - [ ] Group colors
+  - [ ] Group lives
   - [x] [Allow other materials for portals](../issues/9)
 * Bugfixes:
   - [x] [Fixed /dxl reload](../issues/121)
