@@ -51,8 +51,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [ ] Team flag
     - [x] Protection
     - [x] Locked door
-  - [ ] [Group colors](../issues/127)
-  - [ ] [Group lives](../issues/128)
+  - [x] [Group colors](../issues/127)
+  - [x] [Group lives](../issues/128)
   - [x] [Allow other materials for portals](../issues/9)
   - [ ] [BossShop integration](../issues/126)
 * Bugfixes:
@@ -62,7 +62,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed portal chat spam](../issues/9)
   - [x] [Fixed portal teleportation bug](../issues/119)
   - [x] Fixed open door sign
-
 
 # History
 ## Beta
