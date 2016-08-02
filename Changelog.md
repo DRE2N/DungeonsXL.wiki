@@ -55,6 +55,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Group lives](../issues/128)
   - [x] [Allow other materials for portals](../issues/9)
   - [x] [BossShop integration](../issues/126)
+  - [ ] Allow player instead of group for /dxl group show and /dxl enter
 * Bugfixes:
   - [x] [Fixed /dxl reload](../issues/121)
   - [x] Fixed /dxl lives receiver bug
