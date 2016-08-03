@@ -46,9 +46,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   - [x] Improve treasure inventory
   - [x] [More configurable block protection system](../issues/116)
-  - [x] [New game block system](../issues/)
+  - [x] [New game block system](../issues/125)
     - [x] Team bed
-    - [ ] Team flag
+    - [x] Team flag
     - [x] Protection
     - [x] Locked door
   - [x] [Group colors](../issues/127)
@@ -65,6 +65,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed portal chat spam](../issues/9)
   - [x] [Fixed portal teleportation bug](../issues/119)
   - [x] Fixed open door sign
+  - [x] Fixed /dxl list NPE
+  - [x] Use double jump bugfix only when placeBlocks is false
 
 # History
 ## Beta
