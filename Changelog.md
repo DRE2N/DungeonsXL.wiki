@@ -44,7 +44,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Clean up API](../issues/102)
   - [ ] [Protections OOP improvements](../issues/122)
 * New features:
-  - [ ] Improve treasure inventory
+  - [x] Improve treasure inventory
   - [x] [More configurable block protection system](../issues/116)
   - [x] [New game block system](../issues/)
     - [x] Team bed
