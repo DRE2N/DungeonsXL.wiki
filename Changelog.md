@@ -32,6 +32,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [BetonQuest](..issues/5)
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
+  * [Custom game types](../issues/130)
 * Bugfixes:
   * [Fix global sign multiple column bugs](../issues/77)
 * Removed features:
