@@ -67,6 +67,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Fixed open door sign
   - [x] Fixed /dxl list NPE
   - [x] Use double jump bugfix only when placeBlocks is false
+  - [x] [Fixed compatibility issue with health scale lower than 20](../issues/137)
 
 # History
 ## Beta
