@@ -40,9 +40,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### [0.15](../milestones/Beta%200.15)
 * Code changes:
-  - [x] [Rewrite player persistence system](../issues/117)
+  - [x] [Recoded player persistence system](../issues/117)
   - [ ] [Clean up API](../issues/102)
   - [ ] [Protections OOP improvements](../issues/122)
+  - [x] Recoded tutorial system
 * New features:
   - [x] Improve treasure inventory
   - [x] [More configurable block protection system](../issues/116)
