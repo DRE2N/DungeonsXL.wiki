@@ -32,6 +32,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [BetonQuest](..issues/5)
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
+  * Implement unimplemented events
 * Bugfixes:
   * [Fix global sign multiple column bugs](../issues/77)
 * Removed features:
@@ -41,7 +42,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### [0.15](../milestones/Beta%200.15)
 * Code changes:
   - [x] [Recoded player persistence system](../issues/117)
-  - [ ] [Clean up API](../issues/102)
+  - [x] [Clean up API](../issues/102)
   - [ ] [Protections OOP improvements](../issues/122)
   - [x] Recoded tutorial system
 * New features:
