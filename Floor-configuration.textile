@@ -103,7 +103,7 @@ requirements:
     minimum: 1
     maximum: 2
   # Players must have these permission nodes to enter the dungeon:
-  permissions:
+  permission:
     - my.custom.node
     - yet.another.node
 ```
