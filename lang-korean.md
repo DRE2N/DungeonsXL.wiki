@@ -157,3 +157,5 @@ Settings_Title_Edit: 던전 설정
 Settings_Title_Global: 글로벌 설정
 Settings_Title_Player: 플레이어
 ```
+
+Credits: wysohn
