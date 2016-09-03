@@ -10,6 +10,7 @@
   * [Permissions](permissions)
   * [Plugin integration](plugin-integration)
   * [Scripts](scripts)
+  * [Translations](translations)
   * [Legacy support](legacy-support)
 * Dungeon setup
   * [Signs](signs)
