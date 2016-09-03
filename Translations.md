@@ -4,10 +4,10 @@ Chat outputs and GUI texts may be changed by changing the existing or creating a
 As of v0.8.1, American English is the main language of DungeonsXL. An English language file will be generated automatically. If you'd like to contribute fixes and improvements, please make a pull request or [create an issue](../issues/new).
 
 ## German
-An official German translation is planned. If you'd like to contribute, please comment on [this issue](../issues/153).
+An official German translation is planned. If you'd like to contribute, please comment on [this issue](../issues/152).
 
 ## French
-An official French translation is planned. If you'd like to contribute, please comment on [this issue](../issues/154).
+An official French translation is planned. If you'd like to contribute, please comment on [this issue](../issues/153).
 
 ## Korean
 An inofficial Korean translation created by wysohn is available [here](lang-korean).
