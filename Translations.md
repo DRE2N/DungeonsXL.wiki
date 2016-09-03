@@ -10,7 +10,7 @@ An official German translation is planned. If you'd like to contribute, please c
 An official French translation is planned. If you'd like to contribute, please comment on [this issue](../issues/153).
 
 ## Korean
-An inofficial Korean translation created by wysohn is available [here](lang-korean).
+An inofficial Korean translation created by wysohn is available [here](korean.yml).
 
 ## Other languages
 > For reasons of maintenance and redacting, I cannot offer any official support for languages that I do not understand. If you'd like to share your language files, I'd gladly add them as inofficial translations. Please feel free to submit an issue!
