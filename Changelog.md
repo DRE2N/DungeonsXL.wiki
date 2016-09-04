@@ -71,7 +71,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Use double jump bugfix only when placeBlocks is false
   - [x] [Fixed compatibility issue with health scale lower than 20](../issues/137)
   - [x] Fixed games not marked as started (resolves friendly fire and pvp rule bugs and maybe more unknown problems)
-  - [x] Fixed /dxl msg command if no floor config exists
+  - [x] [Fixed /dxl msg command if no floor config exists](../issues/144)
+  - [x] [Fixed ghost sign bug](../issues/147)
 
 # History
 ## Beta
