@@ -74,6 +74,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Fixed games not marked as started (resolves friendly fire and pvp rule bugs and maybe more unknown problems)
   - [x] [Fixed /dxl msg command if no floor config exists](../issues/144)
   - [x] [Fixed ghost sign bug](../issues/147)
+  - [x] [Fixed play command in edit mode](../issues/151)
+  - [ ] [Fixed edit invitations](../issues/141)
 
 # History
 ## Beta
