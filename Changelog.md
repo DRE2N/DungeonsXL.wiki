@@ -60,6 +60,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Allow player instead of group for /dxl group show and /dxl enter
   - [x] Game goal system to handle win / finish conditions
   - [x] Improved game type system
+  - [ ] [Per dungeon resource packs](../issues/154)
 * Bugfixes:
   - [x] [Fixed /dxl reload](../issues/121)
   - [x] Fixed /dxl lives receiver bug
