@@ -45,6 +45,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Clean up API](../issues/102)
   - [ ] [Protections OOP improvements](../issues/122)
   - [x] Recoded tutorial system
+  - [ ] [Improved error handling](../issues/159)
 * New features:
   - [x] Improve treasure inventory
   - [x] [More configurable block protection system](../issues/116)
