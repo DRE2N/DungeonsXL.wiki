@@ -33,6 +33,9 @@
   * 24. [Teleport](#teleport)
   * 25. [Resource pack](#resource-pack)
   * 26. [BossShop](#bossshop)
+  * 27. [Bed](#bed)
+  * 28. [Flag](#flag)
+  * 29. [Sound message](#sound-message)
 
 3. [Triggers](#triggers)
   * 1. [Distance](#distance)
