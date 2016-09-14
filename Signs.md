@@ -31,6 +31,8 @@
   * 22. [Open door](#open-door)
   * 23. [Script](#script)
   * 24. [Teleport](#teleport)
+  * 25. [Resource pack](#resource-pack)
+  * 26. [BossShop](#bossshop)
 
 3. [Triggers](#triggers)
   * 1. [Distance](#distance)
@@ -495,6 +497,23 @@ Script signs represent one or multiple signs at one block location. You can spec
 ![Teleport sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Teleport.png)
 
 Teleport signs teleport the player either to the location in the second line or to the location of the sign itself if the second line is empty.
+
+***
+
+### Resource pack
+
+![Resource pack sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/ResourcePack.png)
+
+If a player triggers a resource pack sign, he gets the possibility to download the dungeon resource pack.
+
+Resource pack IDs can be defined in the [main configuration file](main-configuration). Use "reset" instead of an ID to reset the player's resource pack to his default one.
+
+ResourcePack signs get enabled before the game starts and generate an interact trigger by default just like for example lobby, ready or leave signs, but you might want to link one sign to set the pack to your ready sign and one to reset to your end sign.
+
+***
+
+### BossShop
+![BossShop sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/BossShop.png)
 
 ***
 
