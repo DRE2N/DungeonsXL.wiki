@@ -77,6 +77,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed ghost sign bug](../issues/147)
   - [x] [Fixed play command in edit mode](../issues/151)
   - [ ] [Fixed edit invitations](../issues/141)
+  - [x] [Fixed PvE exception in 1.8.x and lower](../issues/162)
 
 # History
 ## Beta
