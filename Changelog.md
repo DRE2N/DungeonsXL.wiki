@@ -41,43 +41,43 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### [0.15](../milestones/Beta%200.15)
 * Code changes:
-  - [x] [Recoded player persistence system](../issues/117)
-  - [x] [Clean up API](../issues/102)
+  * [Recoded player persistence system](../issues/117)
+  * [Clean up API](../issues/102)
   - [ ] [Protections OOP improvements](../issues/122)
-  - [x] Recoded tutorial system
+  * Recoded tutorial system
   - [ ] [Improved error handling](../issues/159)
 * New features:
-  - [x] Improve treasure inventory
-  - [x] [More configurable block protection system](../issues/116)
-  - [x] [New game block system](../issues/125)
-    - [x] Team bed
-    - [x] Team flag
-    - [x] Protection
-    - [x] Locked door
-  - [x] [Group colors](../issues/127)
-  - [x] [Group lives](../issues/128)
-  - [x] [Allow other materials for portals](../issues/9)
-  - [x] [BossShop integration](../issues/126)
-  - [x] Allow player instead of group for /dxl group show and /dxl enter
-  - [x] Game goal system to handle win / finish conditions
-  - [x] Improved game type system
-  - [x] [Per dungeon resource packs](../issues/154)
+  * Improve treasure inventory
+  * [More configurable block protection system](../issues/116)
+  * [New game block system](../issues/125)
+    * Team bed
+    * Team flag
+    * Protection
+    * Locked door
+  * [Group colors](../issues/127)
+  * [Group lives](../issues/128)
+  * [Allow other materials for portals](../issues/9)
+  * [BossShop integration](../issues/126)
+  * Allow player instead of group for /dxl group show and /dxl enter
+  * Game goal system to handle win / finish conditions
+  * Improved game type system
+  * [Per dungeon resource packs](../issues/154)
 * Bugfixes:
-  - [x] [Fixed /dxl reload](../issues/121)
-  - [x] Fixed /dxl lives receiver bug
-  - [x] [Fixed portal facing bug](../issues/9)
-  - [x] [Fixed portal chat spam](../issues/9)
-  - [x] [Fixed portal teleportation bug](../issues/119)
-  - [x] Fixed open door sign
-  - [x] Fixed /dxl list NPE
-  - [x] Use double jump bugfix only when placeBlocks is false
-  - [x] [Fixed compatibility issue with health scale lower than 20](../issues/137)
-  - [x] Fixed games not marked as started (resolves friendly fire and pvp rule bugs and maybe more unknown problems)
-  - [x] [Fixed /dxl msg command if no floor config exists](../issues/144)
-  - [x] [Fixed ghost sign bug](../issues/147)
-  - [x] [Fixed play command in edit mode](../issues/151)
-  - [ ] [Fixed edit invitations](../issues/141)
-  - [x] [Fixed PvE exception in 1.8.x and lower](../issues/162)
+  * [Fixed /dxl reload](../issues/121)
+  * Fixed /dxl lives receiver bug
+  * [Fixed portal facing bug](../issues/9)
+  * [Fixed portal chat spam](../issues/9)
+  * [Fixed portal teleportation bug](../issues/119)
+  * Fixed open door sign
+  * Fixed /dxl list NPE
+  * Use double jump bugfix only when placeBlocks is false
+  * [Fixed compatibility issue with health scale lower than 20](../issues/137)
+  * Fixed games not marked as started (resolves friendly fire and pvp rule bugs and maybe more unknown problems)
+  * [Fixed /dxl msg command if no floor config exists](../issues/144)
+  * [Fixed ghost sign bug](../issues/147)
+  * [Fixed play command in edit mode](../issues/151)
+  * [Fixed edit invitations](../issues/141)
+  * [Fixed PvE exception in 1.8.x and lower](../issues/162)
 
 # History
 ## Beta
