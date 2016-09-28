@@ -109,7 +109,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.14
 * Code changes:
-  * Created fake registry sothat to resolve Citizens save file spam and ID bumping
+  * Created fake registry to resolve Citizens save file spam and ID bumping
   * [Recoded world system](../issues/94)
   * Compiled against BRCommons 1.0.1 for Minecraft 1.10.2
   * Minor changes to the command system
