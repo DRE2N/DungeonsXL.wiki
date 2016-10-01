@@ -25,6 +25,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Code changes:
   * Style improvements
   * [Clean up messy listener code](../issues/93)
+  * [Protections OOP improvements](../issues/122)
 * New features:
   * Integrations:
     * [MCMMO](../issues/100)
@@ -38,14 +39,15 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Removed features:
   * [Remove legacy support](../issues/123)
 
+# History
 ## Beta
 ### [0.15](../milestones/Beta%200.15)
 * Code changes:
   * [Recoded player persistence system](../issues/117)
   * [Clean up API](../issues/102)
-  - [ ] [Protections OOP improvements](../issues/122)
   * Recoded tutorial system
-  - [ ] [Improved error handling](../issues/159)
+  * [Improved error handling](../issues/159)
+  * ...and more.
 * New features:
   * Improve treasure inventory
   * [More configurable block protection system](../issues/116)
@@ -79,8 +81,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed edit invitations](../issues/141)
   * [Fixed PvE exception in 1.8.x and lower](../issues/162)
 
-# History
-## Beta
 ### 0.14.4
 * New features:
   * [Enhanced loot chests / loot tables](../issues/104)
