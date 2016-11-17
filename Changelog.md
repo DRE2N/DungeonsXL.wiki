@@ -51,6 +51,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Recoded player persistence system](../issues/117)
   * [Clean up API](../issues/102)
   * Recoded tutorial system
+  * Compiled against BRCommons 1.0.2 and Caliburn 0.2.2 for Minecraft 1.11
   * ...and more.
 * New features:
   * Improve treasure inventory
