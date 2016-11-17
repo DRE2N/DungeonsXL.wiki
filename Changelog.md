@@ -39,6 +39,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Removed features:
   * [Remove legacy support](../issues/123)
 
+## Beta
+### 0.15 cut branch
+* Code changes:
+  * [Improved error handling](../issues/159)
+
 # History
 ## Beta
 ### [0.15](../milestones/Beta%200.15)
@@ -46,7 +51,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Recoded player persistence system](../issues/117)
   * [Clean up API](../issues/102)
   * Recoded tutorial system
-  * [Improved error handling](../issues/159)
   * ...and more.
 * New features:
   * Improve treasure inventory
