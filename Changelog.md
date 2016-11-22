@@ -44,6 +44,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Code changes:
   * [Improved error handling](../issues/159)
 
+### 0.15.1
+* Code changes:
+  * Compiled against BRCommons 1.0.3 and Caliburn 0.2.3
+* Bugfixes:
+  * [Fixed cloned Citizens](../issues/166)
+
 # History
 ## Beta
 ### [0.15](../milestones/Beta%200.15)
