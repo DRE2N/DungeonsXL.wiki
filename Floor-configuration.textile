@@ -117,7 +117,7 @@ requirements:
 # If titles are deactivated in the main config, this is not going to work.
 title:
   title: "&4Title"
-  subtitle: "&6Sutitle"
+  subtitle: "&6Subtitle"
   actionBar: "&aA C T I O N B A R"
   chat: "&bCentered chat message"
   # How long shall the title be visible (seconds)?
