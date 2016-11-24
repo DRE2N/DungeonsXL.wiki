@@ -49,6 +49,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Compiled against BRCommons 1.0.3 and Caliburn 0.2.3
 * Bugfixes:
   * [Fixed cloned Citizens](../issues/166)
+  * [Fixed bug with overscaled health](../issues/175)
+* New features:
+  * Custom ready titles
 
 # History
 ## Beta
