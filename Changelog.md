@@ -52,6 +52,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Bugfixes:
   * [Fixed cloned Citizens](../issues/166)
   * [Fixed bug with overscaled health](../issues/175)
+  * [Fixed bug when a player tries to loot a chest for the second time](../issues/177)
 
 # History
 ## Beta
