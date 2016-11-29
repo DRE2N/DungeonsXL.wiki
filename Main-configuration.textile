@@ -94,7 +94,7 @@ groupColorPriority:
   - 0
   - 15
 
-#Default Configuration for Dungeons
-#If a value in the config.yml of an individual Dungeon is missing, the value of this Configuration is used.
+# Default configuration values for floors
+# If a value in the config.yml of an individual floor or dungeon is missing, the value of this section is used.
 default:
 ```
