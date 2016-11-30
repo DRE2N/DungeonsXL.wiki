@@ -67,8 +67,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Custom ready titles
 * Bugfixes:
   * [Fixed cloned Citizens](../issues/166)
+  * Fixed that Citizens were regarded as players in some cases
   * [Fixed bug with overscaled health](../issues/175)
   * [Fixed bug when a player tries to loot a chest for the second time](../issues/177)
+  * [Fixed erroneous MFD check]
 
 ### [0.15](../milestones/Beta%200.15)
 * Code changes:
