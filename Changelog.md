@@ -44,15 +44,20 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Code changes:
   * [Improved error handling](../issues/159)
 
-### 0.15.1
+### 0.15.x
 * Code changes:
   * Compiled against ResourcePackAPI for MC 1.11
+
+### 0.15.2
+* Bugfixes:
+  * ...
 
 # History
 ## Beta
 ### 0.15.1
 * Code changes:
   * Compiled against BRCommons 1.0.3 and Caliburn 0.2.3
+  * Removed performance debug
 * New features:
   * Custom ready titles
 * Bugfixes:
@@ -61,6 +66,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed bug with overscaled health](../issues/175)
   * [Fixed bug when a player tries to loot a chest for the second time](../issues/177)
   * [Fixed erroneous MFD check](../issues/183)
+  * [groupColorPriority list is now fixed automatically if it's wrong / in the old format](../issues/174)
 
 ### [0.15](../milestones/Beta%200.15)
 * Code changes:
