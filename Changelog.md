@@ -50,7 +50,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.15.2
 * Bugfixes:
-  * ...
+  * Blocked PlugMan
 
 # History
 ## Beta
