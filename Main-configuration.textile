@@ -5,7 +5,7 @@
 configVersion: 13
 
 # Languagefile that can be found in DungeonsXL/languages folder
-language: en
+language: english
 
 # If the economy integration shall get enabled
 enableEconomy: true
