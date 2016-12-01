@@ -2,7 +2,7 @@
 # Main configuration of DungeonsXL (config.yml in DungeonsXL folder)
 
 # Don't edit this one.
-configVersion: 11
+configVersion: 13
 
 # Languagefile that can be found in DungeonsXL/languages folder
 language: en
@@ -81,20 +81,27 @@ editPermissions:
   - worldedit.clipboard.*
   - worldedit.history.*
 
-# A list of wool color values like here: http://minecraft.gamepedia.com/Wool#Block_data
-# The colors will be used to identify groups for example in the announcement GUI.
+# These colors will be used to identify groups for example in the announcement GUI.
 # Make sure to add enough values for your maximum group count!
 groupColorPriority:
-  - 11
-  - 14
-  - 4
-  - 5
-  - 10
-  - 1
-  - 0
-  - 15
+- DARK_BLUE
+- LIGHT_RED
+- YELLOW
+- LIGHT_GREEN
+- PURPLE
+- ORANGE
+- WHITE
+- BLACK
+- LIGHT_BLUE
+- DARK_GREEN
+- DARK_RED
+- LIGHT_GRAY
+- CYAN
+- MAGENTA
+- DARK_GRAY
 
 # Default configuration values for floors
 # If a value in the config.yml of an individual floor or dungeon is missing, the value of this section is used.
+# Take care of indents! You'll have to add two spaces to comply with the YAML syntax.
 default:
 ```
