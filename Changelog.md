@@ -50,7 +50,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.15.2
 * New features:
-  * [Rename command that allows you to rename floors without breaking dungeons etc.](../issues/41)
+  * [Rename command that allows you to rename floors without breaking dungeons, signs etc.](../issues/41)
+  * [Delete command](../issues/41)
 * Bugfixes:
   * [Fixed incompatibility with some plugins that forcefully set a gamemode after teleporting into a world](../issues/184)
   * Fixed /dxl lives NPE
