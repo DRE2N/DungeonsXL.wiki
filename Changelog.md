@@ -49,8 +49,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Compiled against ResourcePackAPI for MC 1.11
 
 ### 0.15.2
+* New features:
+  * [Rename command that allows you to rename floors without breaking dungeons etc.](../issues/41)
 * Bugfixes:
-  * Blocked PlugMan
+  * [Fixed incompatibility with some plugins that forcefully set a gamemode after teleporting into a world](../issues/184)
+  * Fixed /dxl lives NPE
+  * Blocked PlugMan (just for DungeonsXL)
 
 # History
 ## Beta
