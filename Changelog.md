@@ -54,6 +54,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Bugfixes:
   * [Fixed incompatibility with some plugins that forcefully set a gamemode after teleporting into a world](../issues/184)
   * Fixed /dxl lives NPE
+  * [Fixed /dxl invite NPE](../issues/186)
   * Blocked PlugMan (just for DungeonsXL)
 
 # History
