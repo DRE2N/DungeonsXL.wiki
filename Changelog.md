@@ -48,6 +48,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Code changes:
   * Compiled against ResourcePackAPI for MC 1.11
 
+# History
+## Beta
 ### 0.15.2
 * New features:
   * [Rename command that allows you to rename floors without breaking dungeons, signs etc.](../issues/41)
@@ -58,8 +60,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed /dxl invite NPE](../issues/186)
   * Blocked PlugMan (just for DungeonsXL)
 
-# History
-## Beta
 ### 0.15.1
 * Code changes:
   * Compiled against BRCommons 1.0.3 and Caliburn 0.2.3
