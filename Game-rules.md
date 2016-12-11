@@ -1,4 +1,4 @@
-One of the most important things you need to understand in order to work effectively with DungeonsXL is the _game rule priority system_.
+One of the most important things you need to understand in order to work effectively with DungeonsXL is the _game rule priority system_. _Game rules_ define the frame conditions of your DXL games.
 
 ***
 
@@ -9,6 +9,7 @@ One of the most important things you need to understand in order to work effecti
 
 
 ## Inheritance system
+Game rules can be fetched from multiple sources. In case of a conflict, only one rule will finally affect the game. Which one is determinated by the inheritance system:
 
 ### 1. Game type
 The game type you specify on the [ready sign](signs#ready).
@@ -16,6 +17,7 @@ The game type you specify on the [ready sign](signs#ready).
 ### 2. [Dungeon config](dungeon-configuration) override values
 
 ### 3. [Floor config](floor-configuration) values
+Note that not all floor configuration values are game rules, like for example the list of invited players.
 
 ### 4. Dungeon config default values
 
