@@ -7,7 +7,7 @@ As of v0.8.1, American English is the main language of DungeonsXL. An English la
 An official German translation is planned. If you'd like to contribute, please comment on [this issue](../issues/152).
 
 ## French
-An official French translation is planned. If you'd like to contribute, please comment on [this issue](../issues/153).
+An official French translation created by Tiplish is available [here](french.yml). If you'd like to contribute, please comment on [this issue](../issues/153).
 
 ## Korean
 An inofficial Korean translation created by wysohn for DungeonsXL Beta 0.14.4 is available [here](korean.yml).
