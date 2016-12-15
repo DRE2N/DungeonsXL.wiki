@@ -3,16 +3,16 @@ Chat outputs and GUI texts may be changed by changing the existing or creating a
 Custom translations can be found [here](../tree/translations/).
 
 ## English
-As of v0.8.1, American English is the main language of DungeonsXL. An English language file will be generated automatically. A copy is available [here](../tree/translations/english.yml). If you'd like to contribute fixes and improvements, please make a pull request or comment on [this issue](../issues/188).
+As of v0.8.1, American English is the main language of DungeonsXL. An English language file will be generated automatically. A copy is available [here](../tree/translations/languages/english.yml). If you'd like to contribute fixes and improvements, please make a pull request or comment on [this issue](../issues/188).
 
 ## German
 An official German translation is planned. If you'd like to contribute, please comment on [this issue](../issues/152).
 
 ## French
-An official French translation created by Tiplish for DungeonsXL Beta 0.15.2 is available [here](../tree/translations/french.yml). If you'd like to contribute, please comment on [this issue](../issues/153).
+An official French translation created by Tiplish for DungeonsXL Beta 0.15.2 is available [here](../tree/translations/languages/french.yml). If you'd like to contribute, please comment on [this issue](../issues/153).
 
 ## Korean
-An inofficial Korean translation created by wysohn for DungeonsXL Beta 0.14.4 is available [here](../tree/translations/korean.yml).
+An inofficial Korean translation created by wysohn for DungeonsXL Beta 0.14.4 is available [here](../tree/translations/languages/korean.yml).
 
 ## Other languages
 > For reasons of maintenance and redacting, I cannot offer any official support for languages that I do not understand. If you'd like to share your language files, I'd gladly add them as inofficial translations. Please feel free to submit an issue!
