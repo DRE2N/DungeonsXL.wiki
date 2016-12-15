@@ -17,4 +17,4 @@ An inofficial Korean translation created by wysohn for DungeonsXL Beta 0.14.4 is
 ## Other languages
 > For reasons of maintenance and redacting, I cannot offer any official support for languages that I do not understand. If you'd like to share your language files, I'd gladly add them as inofficial translations. Please feel free to submit an issue!
 
-~Sataniel
+~Sataniel, maintainer of DungeonsXL
