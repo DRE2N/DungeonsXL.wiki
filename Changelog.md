@@ -50,6 +50,17 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
+
+### 0.15.3
+* Code changes:
+  * Compiled against BRCommons 1.0.4
+* Bugfixes:
+  * Fixed a minor shading bug
+  - [ ] [Fixed /dxl reload breaking games](../issues/185)
+  - [ ] [#181](../issues/181)
+  - [ ] [#178](../issues/178)
+  - [ ] [#177](../issues/177)
+
 ### 0.15.2
 * New features:
   * [Rename command that allows you to rename floors without breaking dungeons, signs etc.](../issues/41)
