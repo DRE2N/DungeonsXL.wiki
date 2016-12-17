@@ -57,7 +57,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Bugfixes:
   - [x] Fixed a minor shading bug
   - [x] [Fixed /dxl reload breaking games](../issues/185)
-  - [ ] [#181](../issues/181)
+  - [x] [Made DXL player representation getters more robust](../issues/181)
   - [ ] [#178](../issues/178)
   - [ ] [#177](../issues/177)
 
