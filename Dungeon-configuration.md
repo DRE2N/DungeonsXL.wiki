@@ -1,5 +1,7 @@
 Note that this is an <b>EXAMPLE FILE</b>. You can't just grab it and assume that it works as is.
 
+The name of the dungeon is defined by the name of the file (without the .yml file extension). A dungeon name must be unique and must not equal the name of a map.
+
 <pre><code>#The first floor the players enter. Needs at least lobby, ready, start and floor signs.
 startFloor: MyDungeon_floor_01
 # The last floor the players enter. Needs at least start and end signs.
