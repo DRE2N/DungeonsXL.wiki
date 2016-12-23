@@ -75,7 +75,7 @@ You should also add a leave sign as an alternative for the command.
 
 ![[DXL] / Game / TEST / 1,3,+](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Game.png)
 
-A game sign works just like the group sign with the difference that it stores a collection of groups instead of a collection of players. Use a game sign if you want to create an instance for multiple groups. Players have to be the captain of their group to be allowed to punch the sign in order to add their group to the game.
+A game sign works just like the group sign with the difference that it stores a collection of groups instead of a collection of players. Use a game sign if you want to create an instance for multiple groups. Players have to be the captain of their group to be allowed to punch the sign in order to add their group to the game. The "+" is not necessary anymore as of DungeonsXL 0.15.3.
 
 ***
 
