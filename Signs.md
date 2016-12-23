@@ -60,7 +60,7 @@ You can create a group sign with this lines:
 
 ![[DXL] / Group / TEST / 1,3](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Group.png)
 
-The third line equals the name of the dungeon or, if only one floor shall be played, of the map. The last sign defines the amount of groups who can play parallelly, the amount of players in one group and, if another variable is added, whether a whole dungeon with multiple maps (multi floor dungeon; MFD) or a single map (single floor dungeon; SFD) is specified. The last line for an MFD would therefore be e.g. "3,4,+", for an SFD, it would be "3,4".
+The third line equals the name of the dungeon or, if only one floor shall be played, of the map. The last line defines the amount of groups that can play parallelly and the amount of players in one group. The "+" is not necessary anymore as of DungeonsXL 0.15.3.
 
 ***
 
