@@ -53,14 +53,15 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.15.3
 * Code changes:
-  - [x] Compiled against BRCommons 1.0.4
+  * Compiled against BRCommons 1.0.5
+  * ...and some improvements which are linked to the bugfixes
 * Bugfixes:
-  - [x] Fixed a minor shading bug
-  - [x] [Fixed /dxl reload breaking games](../issues/185)
-  - [x] [Made DXL player representation getters more robust](../issues/181)
-  - [ ] [#178](../issues/178)
-  - [x] [Fixed end sign NPE](../issues/177)
-  - [x] Announcers are not sent to players in an instance anymore
+  * Fixed a minor shading bug
+  * [Fixed /dxl reload breaking games](../issues/185)
+  * [Made DXL player representation getters more robust](../issues/181)
+  * [Fixed end sign NPE](../issues/177)
+  * Announcers are not sent to players in an instance anymore
+  * Fixed rename command not updating sign data
 
 ### 0.15.2
 * New features:
