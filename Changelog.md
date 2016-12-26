@@ -50,6 +50,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
+### 0.15.4
+* New features:
+  * ActionBar sign
+  * Title sign
 
 ### 0.15.3
 * Code changes:
