@@ -36,6 +36,8 @@
   * 27. [Bed](#bed)
   * 28. [Flag](#flag)
   * 29. [Sound message](#sound-message)
+  * 30. [Action bar](#action-bar)
+  * 31. [Title](#title)
 
 3. [Triggers](#triggers)
   * 1. [Distance](#distance)
@@ -520,6 +522,30 @@ ResourcePack signs get enabled before the game starts and generate an interact t
 ![BossShop sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/BossShop.png)
 
 The BossShop sign provides basic integration with blackixx' [BossShop](https://www.spigotmc.org/resources/bossshop-powerful-and-playerfriendly-chest-gui-shop-menu-plugin.222/) plugin. BossShop is a powerful, free, open source and user-friendly solution to easily script inventory GUIs and shops.
+
+***
+
+### Bed
+
+***
+
+### Flag
+
+***
+
+### Sound message
+
+***
+
+### Action bar
+
+[ActionBar] / Text / More text (optional) / Trigger
+
+***
+
+### Title
+
+[Title] / Title text / Subtitle text / Trigger
 
 ***
 
