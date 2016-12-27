@@ -56,7 +56,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Code changes:
   * Recoded /dxl play command
   * Recoded floor / finish system (should be more reliable now)
-  * /dxl test command now works inside edit worlds
   * Compiled against BRCommons 1.0.6
 * Bugfixes:
   * The console may now execute /dxl kick; dxl.kick node now works as it should
