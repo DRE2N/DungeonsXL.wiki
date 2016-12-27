@@ -54,9 +54,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Code changes:
   * Recoded /dxl play command
   * /dxl test command now works inside edit worlds
+  * Compiled against BRCommons 1.0.6
 * Bugfixes:
   * The console may now execute /dxl kick; dxl.kick node now works as it should
-  * [Fixed some bugs with multi floor dungeons](../issues/192)
+  * Fixed some bugs with multi floor dungeons
+  * [Fixed dungeon config initialization bug](../issues/192)
   * Fixed /dxl test command
   * Game types without rewards now don't give rewards anymore
   * ...and a few minor things
