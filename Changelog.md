@@ -51,6 +51,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 # History
 ## Beta
 ### 0.15.5
+* New features:
+  * /dxl test now works in edit worlds
 * Code changes:
   * Recoded /dxl play command
   * Recoded floor / finish system (should be more reliable now)
