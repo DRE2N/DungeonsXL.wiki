@@ -44,12 +44,13 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Code changes:
   * [Improved error handling](../issues/159)
 
-### 0.15.x
-* Code changes:
-  * Compiled against ResourcePackAPI for MC 1.11
 
 # History
 ## Beta
+### 0.15.6
+* New features:
+  * Added 1.11-1.11.2 support module for ResourcepackAPI
+
 ### 0.15.5
 * New features:
   * /dxl test now works in edit worlds
