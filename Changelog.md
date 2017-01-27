@@ -47,6 +47,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
+### 0.15.7
+* Bugfixes:
+  * Fixed BossShop integration
+
 ### 0.15.6
 * New features:
   * Added 1.11-1.11.2 support module for ResourcepackAPI
