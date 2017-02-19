@@ -29,7 +29,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   * Integrations:
     * [MCMMO](../issues/100)
-    * [FactionsOne](../issues/129)
+    * [FactionsXL](../issues/129)
     * [BetonQuest](..issues/5)
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
@@ -39,15 +39,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Removed features:
   * [Remove legacy support](../issues/123)
 
-## Beta
-### 0.15 cut branch
-* Code changes:
-  * [Improved error handling](../issues/159)
-
-
 # History
 ## Beta
 ### 0.15.7
+* Code changes:
+  * Refactored listeners
 * Bugfixes:
   * Fixed BossShop integration
 
