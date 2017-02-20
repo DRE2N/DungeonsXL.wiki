@@ -39,6 +39,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Removed features:
   * [Remove legacy support](../issues/123)
 
+## Beta
+### 0.15.7
+* Bugfixes:
+  * [Fixed that tems in hand are lost when a player creates a portal](../issues/209)
+
 # History
 ## Beta
 ### 0.15.7
