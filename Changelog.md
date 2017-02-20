@@ -42,7 +42,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### 0.15.7
 * Bugfixes:
-  * [Fixed that tems in hand are lost when a player creates a portal](../issues/209)
+  => issue tracker
 
 # History
 ## Beta
@@ -52,6 +52,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Recoded chat system](../issues/207)
 * Bugfixes:
   * Fixed BossShop integration
+  * [Fixed that tems in hand are lost when a player creates a portal](../issues/209)
 
 ### 0.15.6
 * New features:
