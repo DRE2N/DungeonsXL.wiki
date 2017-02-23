@@ -50,9 +50,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Code changes:
   * Refactored listeners
   * [Recoded chat system](../issues/207)
+  * ...and more
 * Bugfixes:
   * Fixed BossShop integration
   * [Fixed that tems in hand are lost when a player creates a portal](../issues/209)
+  * [Fixed CustomMobs incompatibility](../issues/204)
 
 ### 0.15.6
 * New features:
