@@ -80,6 +80,8 @@ build: true
 
 # Amount of lives a player initially has when he enters a dungeon
 initialLives: 3
+# Alternatively, you can use group lives.
+initialGroupLives: 5
 
 # Messages also to be created with /dxl msg
 message:
