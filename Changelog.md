@@ -39,11 +39,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Removed features:
   * [Remove legacy support](../issues/123)
 
-## Beta
-### 0.15.7
-* Bugfixes:
-  => issue tracker
-
 # History
 ## Beta
 ### 0.15.7
@@ -54,6 +49,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   * Made a few buttons translatable
   * Groups now have the name of their color instead of an ID name
+  * Group tags flying over the head if enabled
 * Bugfixes:
   * Fixed BossShop integration
   * [Fixed that tems in hand are lost when a player creates a portal](../issues/209)
