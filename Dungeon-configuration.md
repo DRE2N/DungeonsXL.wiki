@@ -2,13 +2,17 @@ Note that this is an <b>EXAMPLE FILE</b>. You can't just grab it and assume that
 
 The name of the dungeon is defined by the name of the file (without the .yml file extension). A dungeon name must be unique and must not equal the name of a map.
 
-<pre><code># Dungeon configuration of DungeonsXL (%dungeon name%.yml in DungeonsXL/scripts/dungeons/ folder)
+<pre><code># Dungeon configuration of DungeonsXL (%dungeon name%.yml in
+# DungeonsXL/scripts/dungeons/ folder)
 
-#The first floor the players enter. Needs at least lobby, ready, start and floor signs.
+# The first floor the players enter.
+# Needs at least lobby, ready, start and floor signs.
 startFloor: MyDungeon_floor_01
-# The last floor the players enter. Needs at least start and end signs.
+# The last floor the players enter.
+# Needs at least start and end signs.
 endFloor: MyDungeon_floor_12
-# A list of all other floors in the dungeon. Needs at least lobby, ready, start and floor signs.
+# A list of all other floors in the dungeon.
+# Needs at least lobby, ready, start and floor signs.
 floors:
   - MyDungeon_floor_02
   - MyDungeon_floor_03
