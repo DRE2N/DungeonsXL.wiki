@@ -251,7 +251,7 @@ Shows a Message, that was set before.
 
 ### Place
 
-![Place Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Place.png)
+![Place Sign](http://i.imgur.com/jd4ueOs.png)
 
 Allows placing of Blocks on this position.
 
@@ -273,7 +273,7 @@ Allows placing of Blocks on this position.
 
 ### Checkpoint
 
-![Checkpoint Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Checkpoint.png)
+![Checkpoint Sign](http://i.imgur.com/uOTbd8e.png)
 
 Creates a Checkpoint.
 If you die, you will automatically get to the latest Checkpoint, otherwise to the Startpoint.
@@ -297,7 +297,7 @@ All chests in near by a chest sign become reward chests. When a player opens a r
 
 ### Trigger
 
-![Trigger Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Trigger.png)
+![Trigger Sign](http://i.imgur.com/IvXFROO.png)
 
 Can Trigger other signs.
 Triggers all signs, that have defined this sign as Trigger
@@ -320,7 +320,7 @@ Triggers all signs, that have defined this sign as Trigger
 
 ### Redstone
 
-![Redstone Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Redstone.png)
+![Redstone Sign](http://i.imgur.com/CXZWiAJ.png)
 
 Turns into a Redstone block, that provides redstone power.  
 In addition it can be delayed and also repeated.
@@ -369,7 +369,7 @@ _**Tipp:** To find out BlockId and Blockdata of a Block, rightclick it with a st
 
 ### Interact
 
-![Interact Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Interact.png)
+![Interact Sign](http://i.imgur.com/ovT2qDX.png)
 
 Transforms into a clickable sign:
 
