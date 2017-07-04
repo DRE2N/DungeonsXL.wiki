@@ -96,7 +96,7 @@ Each dungeon needs at least these signs:
 
 ### Lobby
 
-![Lobby Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Lobby.png)
+![Lobby Sign](http://i.imgur.com/kUJUCqQ.png)
 
 Creates a lobby spawn point
 
@@ -112,7 +112,7 @@ Creates a "Ready" Sign, which, after choosing the class in the lobby, has to be 
 
 ### Leave
 
-![Leave Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Leave.png)
+![Leave Sign](http://i.imgur.com/HTa0G1b.png)
 
 With this Sign you can leave the Dungeon and the Group.
 
@@ -162,7 +162,7 @@ This sign requires [CommandsXL](https://github.com/DRE2N/CommandsXL). It execute
 
 ### Mob
 
-![Mob Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Mob.png)
+![Mob Sign](http://i.imgur.com/MwVm1Ws.png)
 
 Creates a mob spawn point.
 
@@ -229,7 +229,7 @@ You can also add other custom mob plugins if they provide a spawn command with a
 
 ### Message
 
-![Msg Sign](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Msg.png)
+![Msg Sign](http://i.imgur.com/yQlrrLW.png)
 
 Shows a Message, that was set before.
 
