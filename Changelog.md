@@ -39,6 +39,15 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Removed features:
   * [Remove legacy support](../issues/123)
 
+## Beta
+### 0.16
+* Code changes:
+  - [x] Compile against DRECommons 3.1.3
+  - [x] Use DRECommons PlayerCollection
+  - [x] No more NMS usage
+* Bugfixes:
+  - [ ] [Fix compatibility with CraftBukkit](../issues/308)
+
 # History
 ## Beta
 ### 0.15.7
