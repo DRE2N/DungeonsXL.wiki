@@ -45,9 +45,26 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Compile against DRECommons 3.1.3
   - [x] Use DRECommons PlayerCollection
   - [x] No more NMS usage
+* New features:
+  - [ ] [Sign localizations](../issues/228)
+  - [ ] [Finished break / build rules](../issues/234)
+  - [ ] [Per floor weather and time settings](../issues/237)
+  - [ ] [Retry countdown for dungeon fails](../issues/241)
 * Bugfixes:
-  - [ ] [Fix compatibility with CraftBukkit](../issues/308)
-
+  - [ ] [Fixed compatibility with CraftBukkit](../issues/308)
+  - [ ] [Review wave triggers](../issues/163)
+  - [ ] [Fixed Citizens support](../issues/166) [also](../issues/235)
+  - [ ] [Fixed random plugin breaking randomly (/dxl leave)](../issues/225)
+  - [ ] [Fixed reward bugs](../issues/226)
+  - [ ] [Fixed sign protections](../issues/215), [also](../issues/246)
+  - [ ] [Fixed finishing dungeons](../issues/216)
+  - [ ] [Fixed game mode resets](../issues/227)
+  - [ ] [Fixed /dxl reload bug](../issues/233)
+  - [ ] [Fixed offline players not leaving the dungeon properly when the server stops](../issues/240), [also](../issues/244)
+  - [ ] [Fixed item attribute health resets](../issues/239)
+  - [ ] [Fixed death message visibility](../issues/234)
+  - [ ] [Teleportations now consider pitch and yaw](../issues/234)
+  - [ ] [And more](../issues/)
 # History
 ## Beta
 ### 0.15.7
