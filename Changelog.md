@@ -35,7 +35,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Caliburn 1.0
   * Implement unimplemented events
 * Bugfixes:
-  * [Fix global sign multiple column bugs](../issues/77)
+  * [Fix global sign bugs](../issues/77), [also](../issues/258)
 * Removed features:
   * [Remove legacy support](../issues/123)
 
@@ -50,12 +50,13 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Finished break / build rules](../issues/234)
   - [ ] [Per floor weather and time settings](../issues/237)
   - [ ] [Retry countdown for dungeon fails](../issues/241)
+  - [ ] [Build rules now affect item frames](../issues/301)
 * Bugfixes:
   - [ ] [Fixed compatibility with CraftBukkit](../issues/308)
   - [ ] [Review wave triggers](../issues/163)
-  - [ ] [Fixed Citizens support](../issues/166) [also](../issues/235)
+  - [ ] [Fixed Citizens support](../issues/166), [also](../issues/235)
   - [ ] [Fixed random plugin breaking randomly (/dxl leave)](../issues/225)
-  - [ ] [Fixed reward bugs](../issues/226)
+  - [ ] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
   - [ ] [Fixed sign protections](../issues/215), [also](../issues/246)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed game mode resets](../issues/227)
@@ -64,7 +65,27 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed item attribute health resets](../issues/239)
   - [ ] [Fixed death message visibility](../issues/234)
   - [ ] [Teleportations now consider pitch and yaw](../issues/234)
-  - [ ] [And more](../issues/)
+  - [ ] [Better error handling if HolographicDisplays is not enabled but hologram signs are used](../issues/267)
+  - [ ] [Fixed saving health scales](../issues/271)
+  - [ ] [Messages are not sent to players who are offline anymore](../issues/311)
+* Not confirmed possible bugfixes:
+  - [ ] [Fixed DPlayer instantiation issue](../issues/278)
+  - [ ] [244](../issues/244)
+  - [ ] [246](../issues/246)
+  - [ ] [254](../issues/254)
+  - [ ] [258](../issues/258)
+  - [ ] [269](../issues/269)
+  - [ ] [272](../issues/272)
+  - [ ] [273](../issues/273)
+  - [ ] [275](../issues/275)
+  - [ ] [286](../issues/286)
+  - [ ] [294](../issues/294)
+  - [ ] [302](../issues/302)
+  - [ ] [304](../issues/304)
+  - [ ] [312](../issues/312)
+  - [ ] [319](../issues/319)
+  - [ ] [321](../issues/319)
+
 # History
 ## Beta
 ### 0.15.7
