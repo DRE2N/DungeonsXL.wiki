@@ -37,7 +37,7 @@ externalMobProviders:
 # Useful to prevent overloading.
 maxInstances: 10
 
-# Enables a few performance tweaks, such as:
+# Enables a few unsafe performance tweaks, such as:
 # Asynchronous world loading 
 # Asynchronous file copying
 # Copying a pre generated flat world instead of generating an actual new one
