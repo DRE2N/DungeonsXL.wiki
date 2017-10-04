@@ -36,8 +36,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Implement unimplemented events
 * Bugfixes:
   * [Fix global sign bugs](../issues/77), [also](../issues/258)
-* Removed features:
-  * [Remove legacy support](../issues/123)
 
 ## Beta
 ### 0.16
@@ -52,7 +50,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Retry countdown for dungeon fails](../issues/241)
   - [ ] [Build rules now affect item frames](../issues/301)
 * Bugfixes:
-  - [ ] [Fixed compatibility with CraftBukkit](../issues/308)
+  - [x] [Fixed compatibility with CraftBukkit](../issues/308)
   - [ ] [Review wave triggers](../issues/163)
   - [ ] [Fixed Citizens support](../issues/166), [also](../issues/235)
   - [ ] [Fixed random plugin breaking randomly (/dxl leave)](../issues/225)
@@ -68,6 +66,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Better error handling if HolographicDisplays is not enabled but hologram signs are used](../issues/267)
   - [ ] [Fixed saving health scales](../issues/271)
   - [ ] [Messages are not sent to players who are offline anymore](../issues/311)
+* Removed features:
+  * [Remove legacy support](../issues/123)
 * Not confirmed possible bugfixes:
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
   - [ ] [244](../issues/244)
