@@ -67,7 +67,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed saving health scales](../issues/271)
   - [ ] [Messages are not sent to players who are offline anymore](../issues/311)
 * Removed features:
-  * [Remove legacy support](../issues/123)
+  - [ ] [Removed legacy support](../issues/123)
 * Not confirmed possible bugfixes:
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
   - [ ] [244](../issues/244)
