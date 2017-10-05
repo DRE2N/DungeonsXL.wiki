@@ -10,7 +10,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * MySQL support
   * [More pets](../issues/108)
 
-
 ## Planned for the [DungeonsXXL](../milestone/8) addon
 * New features:
   * [Edit GUIs](../issues/22)
@@ -54,7 +53,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Review wave triggers](../issues/163)
   - [ ] [Fixed Citizens support](../issues/166), [also](../issues/235)
   - [ ] [Fixed random plugin breaking randomly (/dxl leave)](../issues/225)
-  - [ ] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
+  - [x] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
   - [ ] [Fixed sign protections](../issues/215), [also](../issues/246)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed game mode resets](../issues/227)
