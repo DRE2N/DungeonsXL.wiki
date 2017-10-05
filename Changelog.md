@@ -65,6 +65,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Better error handling if HolographicDisplays is not enabled but hologram signs are used](../issues/267)
   - [ ] [Fixed saving health scales](../issues/271)
   - [ ] [Messages are not sent to players who are offline anymore](../issues/311)
+  - [x] Fixed announcers
 * Removed features:
   - [ ] [Removed legacy support](../issues/123)
 * Not confirmed possible bugfixes:
