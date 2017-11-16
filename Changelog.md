@@ -23,7 +23,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### [1.0](../milestones/Release%201.0) or earlier
 * Code changes:
   * Style improvements
-  * [Clean up messy listener code](../issues/93)
   * [Protections OOP improvements](../issues/122)
 * New features:
   * Integrations:
