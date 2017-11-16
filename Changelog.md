@@ -72,7 +72,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Removed legacy support](../issues/123)
 * Not confirmed possible bugfixes:
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
-  - [ ] [244](../issues/244)
   - [ ] [246](../issues/246)
   - [ ] [254](../issues/254)
   - [ ] [258](../issues/258)
