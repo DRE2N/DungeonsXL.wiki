@@ -54,7 +54,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed compatibility with CraftBukkit](../issues/308)
   - [ ] [Review wave triggers](../issues/163)
   - [x] [Fixed Citizens support](../issues/166), [also](../issues/235)
-  - [ ] [Fixed random plugin breaking randomly (/dxl leave)](../issues/225)
+  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225)
   - [x] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
   - [ ] [Fixed sign protections](../issues/215), [also](../issues/246)
   - [ ] [Fixed finishing dungeons](../issues/216)
