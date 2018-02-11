@@ -38,7 +38,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### 0.16
 * Code changes:
-  - [x] Compile against DRECommons 3.1.4
+  - [ ] Compile against DRECommons 4
   - [x] Use DRECommons PlayerCollection
   - [x] No more NMS usage
   - [ ] [Got rid of as many deprecated methods as possible to make DXL ready for 1.13](../issues/333)
@@ -56,7 +56,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed Citizens support](../issues/166), [also](../issues/235)
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225)
   - [x] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
-  - [ ] [Fixed sign protections](../issues/215), [also](../issues/246)
+  - [x] [Fixed sign protections](../issues/215), [also](../issues/246)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed game mode resets](../issues/227)
   - [ ] [Fixed /dxl reload bug](../issues/233)
