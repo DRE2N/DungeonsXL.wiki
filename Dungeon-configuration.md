@@ -2,6 +2,8 @@ Note that this is an <b>EXAMPLE FILE</b>. You can't just grab it and assume that
 
 The name of the dungeon is defined by the name of the file (without the .yml file extension). A dungeon name must be unique and must not equal the name of a map.
 
+If you intend to create a single floor dungeon, ignore this page. Dungeon configs are only necessary if you wish to link floors together in a multi floor dungeon.
+
 <pre><code># Dungeon configuration of DungeonsXL (%dungeon name%.yml in
 # DungeonsXL/scripts/dungeons/ folder)
 
