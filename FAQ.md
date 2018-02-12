@@ -33,3 +33,6 @@ Please check for syntax errors before you ask for support. A parser like [yamlli
 
 ### I get a "Could not pass event ChunkLoadEvent to HolographicDisplays" error when a dungeon is loaded.
 This error occurs if you use the performance tweaks. It is not a bug of DungeonsXL and there is no way to fix this as loading worlds and adding entities asynchronously is usually not intended to be done with the Vanilla Minecraft server. There are no known caveats apart from the stacktrace, though, so you can safely ignore it.
+
+### I can't hit mobs in my dungeon!
+This is in 99% of the cases caused by Vanilla Minecraft's spawn protection. To fix it, set spawn-protection to 0 in the server.properties.
