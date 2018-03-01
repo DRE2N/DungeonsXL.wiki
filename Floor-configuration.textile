@@ -8,8 +8,26 @@ Some tips:
 ```
 # Floor configuration of DungeonsXL (config.yml in DungeonsXL/map/%mapName% folder)
 
+#########################
+# MAP SPECIFIC SETTINGS #
+#########################
+
+# Defines the map environment, as this is not saved in the map itself.
+# May be set to either THE_END, NETHER or NORMAL.
+# If this setting is left out (or if no floor config is used at all), NORMAL will be used.
+worldEnvironment: THE_END
+
 # You can force a game type sothat the game type defined by a ready sign gets overriden.
 forcedGameType: DEFAULT
+
+# Players who can to edit the Dungeon (/dxl invite)
+# You can add both UUIDs and names.
+invitedPlayers:
+- sataniel
+
+##############
+# GAME RULES #
+##############
 
 # If the Lobby is disabled. This applies only to Dungeons that have to be solved alone and where there are no classes to choose from.
 isLobbyDisabled: false
@@ -104,11 +122,6 @@ message:
 # Items you cannot drop or destroy
 secureObjects:
 - 69
-
-# Players who can to edit the Dungeon (/dxl invite)
-# You can add both UUIDs and names.
-invitedPlayers:
-- sataniel
 
 # A list of permissions players get while they play the game.
 # The permissions get removed as soon as the player leaves the game.
