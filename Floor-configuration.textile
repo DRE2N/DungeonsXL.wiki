@@ -83,6 +83,14 @@ timeLastPlayed: 336
 requirements:
   feeMoney: 7.5
   feeLevel: 2
+  # If the group has too many or not enough members, the players will not be allowed to use the ready sign.
+  groupSize:
+    minimum: 1
+    maximum: 2
+  # Players must have these permission nodes to enter the dungeon:
+  permission:
+    - my.custom.node
+    - yet.another.node
 
 # Shall players play the dungeon with their own items or do you want to use classes?
 keepInventoryOnEnter: false
