@@ -69,6 +69,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed saving health scales](../issues/271)
   - [x] [Messages are not sent to players who are offline anymore](../issues/311)
   - [x] Fixed announcers
+  - [x] [Fixed level requirement with keepInventoryOnEnter](../issues/367)
+  - [x] [Requirements aren't demanded anymore if players have the ignorerequirements permission node](../issues/367)
 * Not confirmed possible bugfixes:
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
   - [ ] [244](../issues/244)
