@@ -541,13 +541,13 @@ The BossShop sign provides basic integration with blackixx' [BossShop](https://w
 
 ### Action bar
 
-[ActionBar] / Text / More text (optional) / Trigger
+![Action bar sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/ActionBar.png)
 
 ***
 
 ### Title
 
-[Title] / Title text / Subtitle text / Trigger
+![Title sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Title.png)
 
 ***
 
@@ -559,7 +559,7 @@ To trigger most of these signs, they need a Trigger. It is determined in the Bot
 
 ### [D]istance
 
-![Distance Trigger](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/Distance.png)
+![Redstone Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/DistanceTrigger.png)
  
 Sign will be triggered when a player is within the defined radius of Blocks. In this case it would be 15 Blocks.
 
@@ -583,7 +583,7 @@ Sign will be triggered upon triggering the Triggersign with the ID 1.
 
 ### [I]nteract
 
-![Interact Trigger](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/InteractTrigger.png)
+![Redstone Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/InteractTrigger.png)
 
 The sign will be triggered when the interact sign with the ID ( in this case 1) is clicked.
 
