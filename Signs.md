@@ -527,6 +527,10 @@ The BossShop sign provides basic integration with blackixx' [BossShop](https://w
 
 ### Bed
 
+![Bed sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Bed.png)
+
+A bed sign used for bedwars.
+
 ***
 
 ### Flag
@@ -536,6 +540,8 @@ The BossShop sign provides basic integration with blackixx' [BossShop](https://w
 ### Sound message
 
 ![Sound message sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/SoundMsg.png)
+
+Sound message signs use the same sound identifiers as the vanilla command. You can use custom sounds provided by a resourcepack.
 
 ***
 
