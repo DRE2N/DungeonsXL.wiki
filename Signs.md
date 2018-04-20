@@ -593,7 +593,7 @@ The sign will be triggered when the interact sign with the ID ( in this case 1) 
 
 ![Use item Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/UseItemTrigger.png)
 
-Sign will be triggered when a player uses the Item "Scroll" with a rightclick. The name of the item may be the name of a minecraft item, of a book, or of a renamed item. 
+Sign will be triggered when a player right clicks a stone (ID 1) in his hand. Instead of an ID, you may use the name of an item, of a book or of a renamed item. 
 
 ***
 
