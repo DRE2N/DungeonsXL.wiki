@@ -591,7 +591,7 @@ The sign will be triggered when the interact sign with the ID ( in this case 1) 
 
 ### [U]se item
 
-![Use Item Trigger](https://dl.dropboxusercontent.com/u/16240159/Minecraft/DungeonsXL/UseItem.png)
+![Use item Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/UseItemTrigger.png)
 
 Sign will be triggered when a player uses the Item "Scroll" with a rightclick. The name of the item may be the name of a minecraft item, of a book, or of a renamed item. 
 
