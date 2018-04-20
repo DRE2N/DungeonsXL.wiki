@@ -529,7 +529,7 @@ The BossShop sign provides basic integration with blackixx' [BossShop](https://w
 
 ![Bed sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Bed.png)
 
-A bed sign used for bedwars.
+A bed sign used for bedwars. The number is the team number just like start signs use them.
 
 ***
 
