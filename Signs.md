@@ -539,7 +539,7 @@ A bed sign used for bedwars. The number is the team number just like start signs
 
 ### Sound message
 
-![Sound message sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/SoundMsg.png)
+![Sound message sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/SoundMessage.png)
 
 Sound message signs use the same sound identifiers as the vanilla command. You can use custom sounds provided by a resourcepack.
 
