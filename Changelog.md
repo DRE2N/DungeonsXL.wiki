@@ -44,6 +44,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Got rid of as many deprecated methods as possible to make DXL ready for 1.13](../issues/333)
 * New features:
   - [x] [Floor config setting to modify world environments](../issues/362)
+  - [x] [Readded sound signs](../issues/366)
   - [ ] [Sign localizations](../issues/228)
   - [ ] [Finished break / build rules](../issues/234)
   - [ ] [Per floor weather and time settings](../issues/237)
