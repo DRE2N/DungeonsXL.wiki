@@ -109,7 +109,6 @@ keepInventoryOnEscape: false
 
 # If players can build and destroy blocks in this world.
 breakBlocks: true
-# CURRENTLY UNUSED
 # A whitelist of breakable blocks.
 # breakBlocks is supposed to be set to "true" if this should be used.
 breakWhiteList:
