@@ -111,7 +111,7 @@ keepInventoryOnEscape: false
 breakBlocks: true
 # A whitelist of breakable blocks.
 # breakBlocks is supposed to be set to "true" if this should be used.
-breakWhiteList:
+breakWhitelist:
   # A material value and a list of all tools that can destroy this block
   SPONGE: ["IRON_PICKAXE", "STICK"]
   # Dirt blocks can be destroyed with any tool
