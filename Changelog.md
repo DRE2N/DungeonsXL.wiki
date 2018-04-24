@@ -47,7 +47,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Readded sound signs](../issues/366)
   - [x] [Sign localizations](../issues/228)
   - [x] [Finished break / build rules](../issues/234)
-  - [ ] [Per floor weather and time settings](../issues/237)
+  - [x] [Per floor weather and time settings](../issues/237)
   - [ ] [Retry countdown for dungeon fails](../issues/241)
   - [ ] [Build rules now affect item frames](../issues/301)
 * Misc:
