@@ -38,9 +38,13 @@ isLobbyDisabled: false
 timeUntilKickOfflinePlayer: 10000
 
 # Time in hours until a player can play this dungeon again
+# This prevents players from playing the dungeon again if they started the dungeon,
+# no matter if they finished, left it or got kicked.
+timeToNextPlayAfterStart: 6
+
 # This only prevents players from playing the dungeon again if they finished it correctly.
 # If they leave it or get kicked, players can always retry a dungeon.
-timeToNextPlay: 6
+timeToNextPlayAfterFinish: 12
 
 # Time until a player can get loot for another time
 timeToNextLoot: 12
