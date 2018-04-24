@@ -63,11 +63,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed game mode resets](../issues/227)
   - [ ] [Fixed /dxl reload bug](../issues/233)
   - [ ] [Fixed offline players not leaving the dungeon properly when the server stops](../issues/240), [also](../issues/244)
-  - [ ] [Fixed item attribute health resets](../issues/239)
   - [ ] [Fixed death message visibility](../issues/234)
   - [ ] [Teleportations now consider pitch and yaw](../issues/234)
   - [x] [Better error handling if HolographicDisplays is not enabled but hologram signs are used](../issues/267)
-  - [ ] [Fixed saving health scales](../issues/271)
+  - [ ] [Fixed saving health scales](../issues/239), [also](../issues/271)
   - [x] [Messages are not sent to players who are offline anymore](../issues/311)
   - [x] Fixed announcers
   - [x] [Fixed level requirement with keepInventoryOnEnter](../issues/367)
