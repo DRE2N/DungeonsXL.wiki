@@ -167,4 +167,16 @@ title:
   show: 3.0
   fadeOut: 1.0
 
+# If it should rain permanently in the dungeon
+# true = permanent rain
+# false = permanent sun
+# leaving this out = random weather like in vanilla Minecraft
+rain: true
+
+# Same principle as above but for thunderstorms
+thunder: true
+
+# The time ticks (to be used like in the vanilla /time command)
+time: 20000
+
 ```
