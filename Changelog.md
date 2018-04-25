@@ -38,9 +38,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### 0.16
 * Code changes:
-  - [x] Compile against DRECommons 4
+  - [x] Compiled against DRECommons 4
   - [x] Use DRECommons PlayerCollection
-  - [x] No more NMS usage
+  - [x] No more direct NMS usage
+  - [x] Java 8
   - [ ] [Got rid of as many deprecated methods as possible to make DXL ready for 1.13](../issues/333)
 * New features:
   - [x] [Floor config setting to modify world environments](../issues/362)
