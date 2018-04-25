@@ -112,7 +112,9 @@ keepInventoryOnFinish: false
 keepInventoryOnEscape: false
 
 # If players can build and destroy blocks in this world.
-breakBlocks: true
+breakBlocks: false
+# If players may destroy blocks they placed themselves.
+breakPlacedBlocks: true
 # A whitelist of breakable blocks.
 # breakBlocks is supposed to be set to "true" if this should be used.
 breakWhitelist:
@@ -120,6 +122,21 @@ breakWhitelist:
   SPONGE: ["IRON_PICKAXE", "STICK"]
   # Dirt blocks can be destroyed with any tool
   DIRT: []
+
+# A list of all entity types that shall be protected from damage.
+# If this is left out AND if breakBlocks is false, armor stands, paintings
+# and item frames will be protected by default.
+# If this is left out and if breakBlocks is true, nothing will be protected by default.
+damageProtectedEntities:
+- SLIME
+- PAINTING
+# A list of all entity types 
+# If this is left out AND if breakBlocks is false, armor stands
+# and item frames will be protected by default.
+# If this is left out and if breakBlocks is true, nothing will be protected by default.
+interactionProtectedEntities:
+- ARMOR_STAND
+
 placeBlocks: true
 # A whitelist of placeable blocks.
 # placeBlocks is supposed to be set to "true" if this should be used.
