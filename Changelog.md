@@ -50,7 +50,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Finished break / build rules](../issues/234)
   - [x] [Per floor weather and time settings](../issues/237)
   - [x] [Retry countdown for started dungeons instead of just for finished ones](../issues/241), [also](../issues/367)
-  - [ ] [Added a list for protected entities](../issues/301)
+  - [x] [Added a list for protected entities](../issues/301)
 * Misc:
   - [x] ["0" is now the default value for timeUntilKickOfflinePlayer](../issues/327)
 * Bugfixes:
