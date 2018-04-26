@@ -61,7 +61,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
   - [x] [Fixed sign protections](../issues/215), [also](../issues/246)
   - [ ] [Fixed finishing dungeons](../issues/216)
-  - [ ] [Fixed game mode resets](../issues/227)
   - [ ] [Fixed /dxl reload bug](../issues/233)
   - [ ] [Fixed offline players not leaving the dungeon properly when the server stops](../issues/240), [also](../issues/244)
   - [ ] [Fixed death message visibility](../issues/234)
