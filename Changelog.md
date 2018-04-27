@@ -73,6 +73,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Requirements aren't demanded anymore if players have the ignorerequirements permission node](../issues/367)
   - [x] Fixed NPE on portal cration
   - [x] [Fixed portal rotation (like, for real this time)](../issues/9)
+  - [x] Fixed water portal protection
 * Not confirmed possible bugfixes:
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
   - [ ] [244](../issues/244)
