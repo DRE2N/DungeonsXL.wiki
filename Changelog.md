@@ -36,6 +36,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fix global sign bugs](../issues/77), [also](../issues/258)
 
 ## Beta
+### 0.16.x
+* Bugfixes:
+  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225)
+  - [ ] [Fixed finishing dungeons](../issues/216)
+  - [ ] [Fixed DPlayer instantiation issue](../issues/278)
+
 ### 0.16
 * Code changes:
   - [x] Compiled against DRECommons 4
@@ -57,10 +63,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed compatibility with CraftBukkit](../issues/308)
   - [ ] [Review wave triggers](../issues/163)
   - [x] [Fixed Citizens support](../issues/166), [also](../issues/235)
-  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225)
   - [x] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
   - [x] [Fixed sign protections](../issues/215), [also](../issues/246)
-  - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed /dxl reload bug](../issues/233)
   - [x] [Fixed offline players not leaving the dungeon properly when the server stops](../issues/240), [also](../issues/244)
   - [x] [Fixed death message visibility](../issues/234)
@@ -75,7 +79,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed portal rotation (like, for real this time)](../issues/9)
   - [x] Fixed water portal protection
 * Not confirmed possible bugfixes:
-  - [ ] [Fixed DPlayer instantiation issue](../issues/278)
   - [ ] [244](../issues/244)
   - [ ] [246](../issues/246)
   - [ ] [254](../issues/254)
