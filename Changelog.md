@@ -23,7 +23,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### [1.0](../milestones/Release%201.0) or earlier
 * Code changes:
   * Style improvements
-  * [Protections OOP improvements](../issues/122)
 * New features:
   * Integrations:
     * [MCMMO](../issues/100)
@@ -38,9 +37,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### 0.16.x
 * Bugfixes:
-  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225)
+  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/269)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
+  - [ ] [Reworked global signs](../issues/372) and [global protections in general](../issues/122)
+  - [ ] [Reviewed global protection persistence](../issues/294), [also](../issues/302)
+  - [ ] [Fixed wrong spawn locations](../issues/304)
 
 ### 0.16
 * Code changes:
@@ -61,12 +63,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] ["0" is now the default value for timeUntilKickOfflinePlayer](../issues/327)
 * Bugfixes:
   - [x] [Fixed compatibility with CraftBukkit](../issues/308)
-  - [ ] [Review wave triggers](../issues/163)
+  - [ ] [Reviewed wave triggers](../issues/163)
   - [x] [Fixed Citizens support](../issues/166), [also](../issues/235)
   - [x] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
   - [x] [Fixed sign protections](../issues/215), [also](../issues/246)
   - [ ] [Fixed /dxl reload bug](../issues/233)
-  - [x] [Fixed offline players not leaving the dungeon properly when the server stops](../issues/240), [also](../issues/244)
+  - [x] [Fixed offline players not leaving the dungeon properly when the server stops](../issues/240), [also](../issues/244), 
   - [x] [Fixed death message visibility](../issues/234)
   - [x] [Teleportations now consider pitch and yaw](../issues/234)
   - [x] [Better error handling if HolographicDisplays is not enabled but hologram signs are used](../issues/267)
@@ -78,21 +80,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Fixed NPE on portal cration
   - [x] [Fixed portal rotation (like, for real this time)](../issues/9)
   - [x] Fixed water portal protection
+  - [x] [Fixed game sign protections](../issues/246)
 * Not confirmed possible bugfixes:
-  - [ ] [244](../issues/244)
-  - [ ] [246](../issues/246)
   - [ ] [254](../issues/254)
-  - [ ] [258](../issues/258)
-  - [ ] [269](../issues/269)
-  - [ ] [272](../issues/272)
-  - [ ] [273](../issues/273)
-  - [ ] [286](../issues/286)
-  - [ ] [294](../issues/294)
-  - [ ] [302](../issues/302)
-  - [ ] [304](../issues/304)
-  - [ ] [312](../issues/312)
-  - [ ] [319](../issues/319)
-  - [ ] [321](../issues/321)
+  - [ ] [Fixed /dxl group show command](../issues/286)
+  - [ ] [Fixed tutorials](../issues/319)
+  - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
 # History
 ## Beta
