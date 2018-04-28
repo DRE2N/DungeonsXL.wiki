@@ -31,8 +31,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Mobs with attributes](../issues/45)
   * Caliburn 1.0
   * Implement unimplemented events
-* Bugfixes:
-  * [Fix global sign bugs](../issues/77), [also](../issues/258)
 
 ## Beta
 ### 0.16.x
@@ -40,7 +38,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/269)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
-  - [ ] [Reworked global signs](../issues/372) and [global protections in general](../issues/122)
+  - [ ] [Reworked global signs](../issues/372), [also](../issues/77) and [global protections in general](../issues/122)
   - [ ] [Reviewed global protection persistence](../issues/294), [also](../issues/302)
   - [ ] [Fixed wrong spawn locations](../issues/304)
 
