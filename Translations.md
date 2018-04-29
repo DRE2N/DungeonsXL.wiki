@@ -11,6 +11,9 @@ An official, maintained German translation is available [here](../tree/translati
 ## French
 An official, maintained French translation created by Tiplish is available [here](../tree/translations/languages/french.yml). If you'd like to contribute, please comment on [this issue](../issues/153).
 
+## Chinese
+An inofficial Chinese translation created by sumdream is available [here](../tree/translations/languages/chinese.yml). If you'd like to contribute, please comment [on this issue](../issues/378).
+
 ## Korean
 An inofficial Korean translation created by wysohn for DungeonsXL Beta 0.14.4 is available [here](../tree/translations/languages/korean.yml).
 
