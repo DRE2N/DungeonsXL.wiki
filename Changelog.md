@@ -61,7 +61,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] ["0" is now the default value for timeUntilKickOfflinePlayer](../issues/327)
 * Bugfixes:
   - [x] [Fixed compatibility with CraftBukkit](../issues/308)
-  - [ ] [Reviewed wave triggers](../issues/163)
+  - [ ] [Reviewed wave triggers](../issues/383), [also](../issues/163), [also](../issues/382)
   - [x] [Fixed Citizens support](../issues/166), [also](../issues/235)
   - [x] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
   - [x] [Fixed sign protections](../issues/215), [also](../issues/246)
