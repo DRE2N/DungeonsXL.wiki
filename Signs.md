@@ -112,9 +112,9 @@ Creates a "Ready" Sign, which, after choosing the class in the lobby, has to be 
 
 ### Leave
 
-![Leave sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Leave.png)
+![Leave sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/EditLeave.png)
 
-With this Sign you can leave the Dungeon and the Group.
+Players who trigger this sign will leave the dungeon.
 
 ***
 
