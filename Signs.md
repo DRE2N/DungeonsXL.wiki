@@ -549,7 +549,7 @@ The second line contains the [sound category](https://hub.spigotmc.org/javadocs/
 
 ### Action bar
 
-![Action bar sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/ActionBar.png)
+![Action bar sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/ActionBarMsg.png)
 
 ***
 
