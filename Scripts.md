@@ -69,24 +69,36 @@ items:
 # For more information about the Caliburn item serialization format,
 # please have a look at the Caliburn wiki:
 # https://github.com/DRE2N/CaliburnAPI/wiki/Custom-item-script
-  - ==: io.github.dre2n.caliburn.item.UniversalItemStack
-    type: "CUSTOM_DEFAULT"
-    material: "IRON_SWORD"
-    durability: 35
+  - ==: de.erethon.caliburn.item.ExItem
+    type: "DEFAULT"
+    material: "STICK"
+    amount: 3
     name: "&4CustomName"
-    amount: 1
     lores:
      - "&4This is the first line."
      - "&6This is the second line."
+    itemFlags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_ENCHANTS"
     enchantments:
       "PROTECTION_ENVIRONMENTAL": 4
       "THORNS": 1
     attributes:
-      name:
+      nameOfFirstAttribute:
         type: "GENERIC_ATTACK_DAMAGE"
         slots:
           - "MAIN_HAND"
+          - "OFF_HAND"
           - "HEAD"
+          - "TORSO"
+          - "LEGS"
+          - "FEET"
+        operation: "ADD_NUMBER"
+        amount: 8.5
+      nameOfSecondAttribute:
+        type: "GENERIC_MOVEMENT_SPEED"
+        slots:
+          - "OFF_HAND"
         operation: "ADD_NUMBER"
         amount: 8.5
 
@@ -175,24 +187,36 @@ In future versions, they will also be used for mob drops.
   # please have a look at the Caliburn wiki:
   # https://github.com/DRE2N/CaliburnAPI/wiki/Custom-item-script
   item:
-    ==: io.github.dre2n.caliburn.item.UniversalItemStack
-    type: "CUSTOM_DEFAULT"
-    material: "IRON_SWORD"
-    durability: 35
+    ==: de.erethon.caliburn.item.ExItem
+    type: "DEFAULT"
+    material: "STICK"
+    amount: 3
     name: "&4CustomName"
-    amount: 1
     lores:
      - "&4This is the first line."
      - "&6This is the second line."
+    itemFlags:
+      - "HIDE_ATTRIBUTES"
+      - "HIDE_ENCHANTS"
     enchantments:
       "PROTECTION_ENVIRONMENTAL": 4
       "THORNS": 1
     attributes:
-      name:
+      nameOfFirstAttribute:
         type: "GENERIC_ATTACK_DAMAGE"
         slots:
           - "MAIN_HAND"
+          - "OFF_HAND"
           - "HEAD"
+          - "TORSO"
+          - "LEGS"
+          - "FEET"
+        operation: "ADD_NUMBER"
+        amount: 8.5
+      nameOfSecondAttribute:
+        type: "GENERIC_MOVEMENT_SPEED"
+        slots:
+          - "OFF_HAND"
         operation: "ADD_NUMBER"
         amount: 8.5
   # The loot chance in percent
