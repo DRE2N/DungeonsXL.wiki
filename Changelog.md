@@ -79,6 +79,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed portal rotation (like, for real this time)](../issues/9)
   - [x] Fixed water portal protection
   - [x] [Fixed game sign protections](../issues/246)
+  - [x] [Fixed /dxl group show NPE](../issues/286)
   - [ ] [Reworked global signs](../issues/372), [also](../issues/77) and [global protections in general](../issues/122)
   - [ ] [Reviewed global protection persistence](../issues/294), [also](../issues/302)
   - [ ] [Fixed wrong spawn locations](../issues/304)
