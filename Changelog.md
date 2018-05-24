@@ -34,12 +34,15 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### 0.16.x
 * Bugfixes:
-  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/269)
+  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
-  - [ ] [Reworked global signs](../issues/372), [also](../issues/77) and [global protections in general](../issues/122)
-  - [ ] [Reviewed global protection persistence](../issues/294), [also](../issues/302)
-  - [ ] [Fixed wrong spawn locations](../issues/304)
+  - [ ] [Fixed live counter](../issues/384)
+* Not confirmed possible bugfixes:
+  - [ ] [254](../issues/254)
+  - [ ] [Fixed /dxl group show command](../issues/286)
+  - [ ] [Fixed tutorials](../issues/319)
+  - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
 ### 0.16
 * Code changes:
@@ -60,11 +63,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] ["0" is now the default value for timeUntilKickOfflinePlayer](../issues/327)
 * Bugfixes:
   - [x] [Fixed compatibility with CraftBukkit](../issues/308)
-  - [ ] [Reviewed wave triggers](../issues/383), [also](../issues/163), [also](../issues/382), [also](../issues/45)
   - [x] [Fixed Citizens support](../issues/166), [also](../issues/235)
   - [x] [Fixed reward bugs](../issues/226), [also](../issues/257), [also](../issues/261)
   - [x] [Fixed sign protections](../issues/215), [also](../issues/246)
-  - [ ] [Fixed /dxl reload bug](../issues/233)
   - [x] [Fixed offline players not leaving the dungeon properly when the server stops](../issues/240), [also](../issues/244), 
   - [x] [Fixed death message visibility](../issues/234)
   - [x] [Teleportations now consider pitch and yaw](../issues/234)
@@ -78,11 +79,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed portal rotation (like, for real this time)](../issues/9)
   - [x] Fixed water portal protection
   - [x] [Fixed game sign protections](../issues/246)
-* Not confirmed possible bugfixes:
-  - [ ] [254](../issues/254)
-  - [ ] [Fixed /dxl group show command](../issues/286)
-  - [ ] [Fixed tutorials](../issues/319)
-  - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
+  - [ ] [Reworked global signs](../issues/372), [also](../issues/77) and [global protections in general](../issues/122)
+  - [ ] [Reviewed global protection persistence](../issues/294), [also](../issues/302)
+  - [ ] [Fixed wrong spawn locations](../issues/304)
+  - [ ] [Reviewed wave triggers](../issues/383), [also](../issues/163), [also](../issues/382), [also](../issues/45)
+  - [ ] [Fixed /dxl reload bug](../issues/233)
+  - [ ] [Fixed instance deletion problems](../issues/396), [also](../issues/335)
 
 # History
 ## Beta
