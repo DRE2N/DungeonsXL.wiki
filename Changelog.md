@@ -33,6 +33,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ## Beta
 ### 0.16.x
+* Code changes:
+  - [ ] [Loading global protections](../issues/122)
 * Bugfixes:
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312)
   - [ ] [Fixed finishing dungeons](../issues/216)
@@ -59,7 +61,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Per floor weather and time settings](../issues/237)
   - [x] [Retry countdown for started dungeons instead of just for finished ones](../issues/241), [also](../issues/367)
   - [x] [Added a list for protected entities](../issues/301)
-  - [ ] [Reworked global signs](../issues/372), [also](../issues/77) and [global protections in general](../issues/122)
+  - [x] [Reworked global signs](../issues/372), [also](../issues/77)
 * Misc:
   - [x] ["0" is now the default value for timeUntilKickOfflinePlayer](../issues/327)
 * Bugfixes:
