@@ -53,6 +53,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] No more direct NMS usage
   - [x] Java 8
   - [ ] [Got rid of as many deprecated methods as possible to make DXL ready for 1.13](../issues/333)
+  - ... and more
 * New features:
   - [x] [Floor config setting to modify world environments](../issues/362)
   - [x] [Readded sound signs](../issues/366)
