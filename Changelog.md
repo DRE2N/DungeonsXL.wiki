@@ -87,7 +87,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed /dxl group show NPE](../issues/286)
   - [x] [Reviewed global protection persistence](../issues/294), [also](../issues/302)
   - [ ] [Reviewed wave triggers](../issues/383), [also](../issues/163), [also](../issues/382), [also](../issues/45)
-  - [ ] [Fixed /dxl reload bug](../issues/233)
+  - [ ] [Fixed /dxl reload bug](../issues/368)
   - [x] [Fixed instance deletion problems, improved stability](../issues/396), [also](../issues/335)
 
 # History
