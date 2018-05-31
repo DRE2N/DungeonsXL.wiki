@@ -51,6 +51,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed tutorials](../issues/319)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
+# History
+## Beta
 ### 0.16
 * Code changes:
   * Compiled against DRECommons 4.1.1
@@ -93,8 +95,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed /dxl reload bug](../issues/368)
   * [Fixed instance deletion problems, improved stability](../issues/396), [also](../issues/335)
 
-# History
-## Beta
 ### 0.15.7
 * Code changes:
   * Refactored listeners
