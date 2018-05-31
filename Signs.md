@@ -58,11 +58,11 @@ DungeonsXL offers signs which can be placed in the main world of your server to 
 ***
 
 ### Group
-You can create a group sign with this lines:
+You can create a group sign with these lines:
 
 ![[DXL] / Group / TEST / 3,GroupName](http://feuerstern.bplaced.net/ressourcen/DXLSigns/GroupNew.png)
 
-The third line equals the name of the dungeon or, if only one floor shall be played, of the map. The last line defines the amount of players in one group.
+The third line equals the name of the dungeon or, if only one floor shall be played, of the map. The last line defines the amount of players in one group. Note that the second line **is not** a placeholder, but what you are literally supposed to enter there :)
 
 ***
 
