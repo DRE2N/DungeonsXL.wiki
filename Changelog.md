@@ -40,6 +40,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
   - [ ] [Fixed live counter](../issues/384)
+  - [ ] [Fixed wrong spawn locations](../issues/304)
 * Not confirmed possible bugfixes:
   - [ ] [254](../issues/254)
   - [ ] [Fixed /dxl group show command](../issues/286)
@@ -85,10 +86,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed game sign protections](../issues/246)
   - [x] [Fixed /dxl group show NPE](../issues/286)
   - [x] [Reviewed global protection persistence](../issues/294), [also](../issues/302)
-  - [ ] [Fixed wrong spawn locations](../issues/304)
   - [ ] [Reviewed wave triggers](../issues/383), [also](../issues/163), [also](../issues/382), [also](../issues/45)
   - [ ] [Fixed /dxl reload bug](../issues/233)
-  - [ ] [Fixed instance deletion problems](../issues/396), [also](../issues/335)
+  - [x] [Fixed instance deletion problems, improved stability](../issues/396), [also](../issues/335)
 
 # History
 ## Beta
