@@ -2,7 +2,7 @@
 # Main configuration of DungeonsXL (config.yml in DungeonsXL folder)
 
 # Don't edit this one.
-configVersion: 13
+configVersion: 15
 
 # Languagefile that can be found in DungeonsXL/languages folder
 language: english
@@ -37,6 +37,7 @@ externalMobProviders:
 # Useful to prevent overloading.
 maxInstances: 10
 
+# Note that this is not at all guaranteed to work, completely unsupported and prone to errors.
 # Enables a few unsafe performance tweaks, such as:
 # Asynchronous world loading 
 # Asynchronous file copying
@@ -99,6 +100,9 @@ groupColorPriority:
 - CYAN
 - MAGENTA
 - DARK_GRAY
+
+# If death messages should be sent globally
+globalDeathMessagesDisabled: false
 
 # Default configuration values for floors
 # If a value in the config.yml of an individual floor or dungeon is missing, the value of this section is used.
