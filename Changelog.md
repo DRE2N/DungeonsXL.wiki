@@ -94,6 +94,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Reviewed global protection persistence](../issues/294), [also](../issues/302)
   * [Fixed /dxl reload bug](../issues/368)
   * [Fixed instance deletion problems, improved stability](../issues/396), [also](../issues/335)
+  * [Improved dungeon sign error handling](../issues/411)
 
 ### 0.15.7
 * Code changes:
