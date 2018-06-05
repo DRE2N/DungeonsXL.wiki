@@ -51,9 +51,19 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed tutorials](../issues/319)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
+### 0.16 Release Candidate #2
+* New features:
+  - [x] Erroneous signs now print debug output at least in some cases
+  - [ ] LWC integration
+* Bug fixes:
+  - [ ] [Eliminated circumstances where the game can be null](../issues/414)
+  - [x] [Improved dungeon sign error handling](../issues/411)
+  - [ ] [Improved error handling if a world saved in a serialized location is unloaded](../issues/410)
+  - [ ] [Fixed players wrong allocation of players to instances after restart](../issues/407)
+
 # History
 ## Beta
-### 0.16
+### 0.16 Release Candidate #1
 * Code changes:
   * Compiled against DRECommons 4.1.1
   * Use DRECommons PlayerCollection
@@ -94,7 +104,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Reviewed global protection persistence](../issues/294), [also](../issues/302)
   * [Fixed /dxl reload bug](../issues/368)
   * [Fixed instance deletion problems, improved stability](../issues/396), [also](../issues/335)
-  * [Improved dungeon sign error handling](../issues/411)
 
 ### 0.15.7
 * Code changes:
