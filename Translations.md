@@ -11,6 +11,9 @@ An official, maintained German translation is available [here](../tree/translati
 ## French
 An official, maintained French translation created by Tiplish is available [here](../tree/translations/languages/french.yml). If you'd like to contribute, please comment on [this issue](../issues/153).
 
+## Italian
+An inofficial Italian translation created by architetto14 is available [here](../tree/translations/languages/italian.yml). If you'd like to contribute, please comment on [this issue](../issues/416).
+
 ## Chinese
 An inofficial Chinese translation created by sumdream is available [here](../tree/translations/languages/chinese.yml). If you'd like to contribute, please comment on [this issue](../issues/378).
 
