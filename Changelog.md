@@ -54,12 +54,13 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### 0.16 Release Candidate #2
 * New features:
   - [x] Erroneous signs now print debug output at least in some cases
-  - [ ] LWC integration
+  - [x] LWC integration
 * Bug fixes:
   - [ ] [Eliminated circumstances where the game can be null](../issues/414)
   - [x] [Improved dungeon sign error handling](../issues/411)
   - [ ] [Improved error handling if a world saved in a serialized location is unloaded](../issues/410)
   - [ ] [Fixed wrong allocation of players to instances after restart](../issues/407)
+  - [x] [Fixed NPE if the dungeon of a group / game sign is unknown](../issues/419)
 
 # History
 ## Beta
