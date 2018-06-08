@@ -59,7 +59,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Eliminated circumstances where the game can be null](../issues/414)
   - [x] [Improved dungeon sign error handling](../issues/411)
   - [ ] [Improved error handling if a world saved in a serialized location is unloaded](../issues/410)
-  - [ ] [Fixed players wrong allocation of players to instances after restart](../issues/407)
+  - [ ] [Fixed wrong allocation of players to instances after restart](../issues/407)
 
 # History
 ## Beta
