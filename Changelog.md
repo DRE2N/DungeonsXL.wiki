@@ -52,6 +52,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
 ### 0.16 Release Candidate #2
+* Code changes:
+  - [x] Improved stability of instantiation system
 * New features:
   - [x] Erroneous signs now print debug output at least in some cases
   - [x] LWC integration
