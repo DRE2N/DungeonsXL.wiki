@@ -53,6 +53,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.16 Release Candidate #2
 * Code changes:
+  - [ ] Updated to DRECommons 4.1.2 (that means full 1.13 compatibility!)
   - [x] Improved stability of instantiation system
 * New features:
   - [x] Erroneous signs now print debug output at least in some cases
