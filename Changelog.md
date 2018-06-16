@@ -53,7 +53,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.16 Release Candidate #2
 * Code changes:
-  - [ ] Updated to DRECommons 4.1.2 (that means full 1.13 compatibility!)
+  - [ ] Updated to Caliburn 0.4.1 and DRECommons 4.2 (that means full 1.13 compatibility!)
   - [x] Improved stability of instantiation system
 * New features:
   - [x] Erroneous signs now print debug output at least in some cases
@@ -64,6 +64,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Improved error handling if a world saved in a serialized location is unloaded](../issues/410)
   - [x] [Fixed wrong allocation of players to instances after restart](../issues/407)
   - [x] [Fixed NPE if the dungeon of a group / game sign is unknown](../issues/419)
+  - [x] [Fixed incompatibility with plugins that change sign blocks onSignChange](../issues/423)
 
 # History
 ## Beta
