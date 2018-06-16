@@ -51,7 +51,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed tutorials](../issues/319)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
-### 0.16 Release Candidate #2
+### 0.16
 * Code changes:
   - [ ] Updated to Caliburn 0.4.1 and DRECommons 4.2 (that means full 1.13 compatibility!)
   - [x] Improved stability of instantiation system
