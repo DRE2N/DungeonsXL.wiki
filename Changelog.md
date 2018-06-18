@@ -53,7 +53,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.16
 * Code changes:
-  - [ ] Updated to Caliburn 0.4.1 and DRECommons 4.2 (that means full 1.13 compatibility!)
+  - [x] Updated to Caliburn 0.4.1 and DRECommons 4.2
   - [x] Improved stability of instantiation system
 * New features:
   - [x] Erroneous signs now print debug output at least in some cases
@@ -65,6 +65,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed wrong allocation of players to instances after restart](../issues/407)
   - [x] [Fixed NPE if the dungeon of a group / game sign is unknown](../issues/419)
   - [x] [Fixed incompatibility with plugins that change sign blocks onSignChange](../issues/423)
+  - [ ] [Fixed that players were teleported to the spawn instead of their last location after exhausting all lives](../issues/341)
 
 # History
 ## Beta
