@@ -10,15 +10,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * MySQL support
   * [More pets](../issues/108)
 
-## Planned for the [DungeonsXXL](../milestone/8) addon
-* New features:
-  * [Edit GUIs](../issues/22)
-  * [Settings GUIs](../issues/83)
-  * [Script GUIs](../issues/110)
-  * [Scoreboards](../issues/64)
-  * [Statistics](../issues/65)
-  * [Holographic menus](../issues/6)
-
 ## Release
 ### [1.0](../milestones/Release%201.0) or earlier
 * Code changes:
