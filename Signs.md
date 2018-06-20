@@ -48,6 +48,7 @@
   * 6. [Mob death](#mob-death)
   * 7. [Wave](#wave-1)
   * 8. [Progress](#progress)
+  * 9. [Fortune](#fortune)
 
 ***
 
@@ -628,6 +629,14 @@ The sign will be triggered when all mobs in the game world are killed. The amoun
 ![Progress Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/ProgressTrigger.png)
 
 The progress trigger triggers signs when a specific game progress is reached. The first value is the amount of floors and the second value is the amount of waves to finish, for example "P 0/5". You can also use the name of a floor instead of the numbers.
+
+***
+
+### [F]ortune
+
+F 69.4
+
+Fortune triggers add a chance for the sign to be triggered. Possible use-cases are for example mob or reward chest signs.
 
 ***
 
