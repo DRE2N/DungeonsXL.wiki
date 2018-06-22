@@ -176,6 +176,8 @@ Sometimes, it is hard to put all the triggers at one tiny line of a sign. And so
   - "D 4"
 ```
 
+If you include signs that replace the block the sign like [block] signs, make sure to put this sign last sothat none of the other signs overrides the block change.
+
 ## Loot tables
 Loot tables can be used to add chance values for items in [reward chests](signs#chest).
 
