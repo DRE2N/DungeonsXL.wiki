@@ -18,7 +18,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Integrations:
     * [MCMMO](../issues/100)
     * [FactionsXL](../issues/129)
-    * [BetonQuest](..issues/5)
+    * [BetonQuest](../issues/5)
   * Caliburn 1.0
   * Implement unimplemented events
 
@@ -34,13 +34,18 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed DPlayer instantiation issue](../issues/278)
-  - [ ] [Fixed live counter](../issues/384)
   - [ ] [Fixed wrong spawn locations](../issues/304)
 * Not confirmed possible bugfixes:
   - [ ] [254](../issues/254)
   - [ ] [Fixed /dxl group show command](../issues/286)
   - [ ] [Fixed tutorials](../issues/319)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
+
+### 0.16
+* Bugfixes:
+  * [Fixed load order with Citizens & its addons](../issues/430)
+  * [Fixed live counter](../issues/384), [also](../issues/440)
+  * Fixed script signs overriding block sign blocks with their own replacement air
 
 # History
 ## Beta
