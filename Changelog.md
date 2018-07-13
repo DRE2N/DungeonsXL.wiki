@@ -45,7 +45,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### 0.16 Release Candidate #3
 * Code changes:
-  * Updated to Caliburn 0.4.4 and DRECommons 4.2.2
+  * Updated to Caliburn 0.4.4 and DRECommons 4.2.1
   * Use DRECommons PlayerCollection
   * No more direct NMS usage
   * Java 8
