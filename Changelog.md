@@ -41,17 +41,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed tutorials](../issues/319)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
-### 0.16
-* Bugfixes:
-  * [Fixed load order with Citizens & its addons](../issues/430)
-  * [Fixed live counter](../issues/384), [also](../issues/440)
-  * Fixed script signs overriding block sign blocks with their own replacement air
-
 # History
 ## Beta
-### 0.16 Release Candidate #2
+### 0.16 Release Candidate #3
 * Code changes:
-  * Updated to Caliburn 0.4.2 and DRECommons 4.2.1
+  * Updated to Caliburn 0.4.4 and DRECommons 4.2.2
   * Use DRECommons PlayerCollection
   * No more direct NMS usage
   * Java 8
@@ -100,6 +94,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed NPE if the dungeon of a group / game sign is unknown](../issues/419)
   * [Fixed incompatibility with plugins that change sign blocks onSignChange](../issues/423)
   * [Fixed that players were teleported to the spawn instead of their last location after exhausting all lives](../issues/341)
+  * [Fixed load order with Citizens & its addons](../issues/430)
+  * [Fixed live counter](../issues/384), [also](../issues/440)
+  * Fixed script signs overriding block sign blocks with their own replacement air
 
 ### 0.15.7
 * Code changes:
