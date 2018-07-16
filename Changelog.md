@@ -41,6 +41,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed tutorials](../issues/319)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
+### 0.16
+* Bugfixes:
+  * [Fixed dungeon portals teleporting players into the nether](../issues/444)
+
 # History
 ## Beta
 ### 0.16 Release Candidate #3
