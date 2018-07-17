@@ -41,15 +41,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed tutorials](../issues/319)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
-### 0.16
-* Bugfixes:
-  * [Fixed dungeon portals teleporting players into the nether](../issues/444)
-
 # History
 ## Beta
-### 0.16 Release Candidate #3
+### 0.16 Release Candidate #4
 * Code changes:
-  * Updated to Caliburn 0.4.4 and DRECommons 4.2.1
+  * Updated to Caliburn 0.4.5 and DRECommons 4.3
   * Use DRECommons PlayerCollection
   * No more direct NMS usage
   * Java 8
@@ -67,6 +63,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Reworked global signs](../issues/372), [also](../issues/77)
   * Erroneous signs now print debug output at least in some cases
   * LWC integration
+  * 1.13 compatibility
 * Misc:
   * ["0" is now the default value for timeUntilKickOfflinePlayer](../issues/327)
 * Bugfixes:
@@ -101,6 +98,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed load order with Citizens & its addons](../issues/430)
   * [Fixed live counter](../issues/384), [also](../issues/440)
   * Fixed script signs overriding block sign blocks with their own replacement air
+  * [Fixed dungeon portals teleporting players into the nether](../issues/444)
 
 ### 0.15.7
 * Code changes:
