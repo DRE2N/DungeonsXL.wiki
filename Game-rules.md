@@ -30,40 +30,40 @@ If no values are set, DXL will use its internal default values.
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
 | isLobbyDisabled | If the Lobby is disabled. | Boolean | false | Works only with singleplayer dungeons without classes. |
-| timeUntilKickOfflinePlayer | The time until a player who left the game gets kicked from the dungeon. | Integer | 0 (= instant) | -1 = never |
-| timeToNextPlayAfterStart |   |   |   |   |
-| timeToNextPlayAfterFinish |   |   |   |   |
-| timeToNextLoot |   |   |   |   |
-| timeToNextWave |   |   |   |   |
-| timeToFinish |   |   |   |   |
-| gameMode |   |   |   |   |
-| playerVersusPlayer |   |   |   |   |
-| friendlyFire |   |   |   |   |
-| gameCommandWhitelist |   |   |   |   |
-| mustFinishOne |   |   |   |   |
-| mustFinishAll |   |   |   |   |
-| timeLastPlayed |   |   |   |   |
-| requirements |   |   |   |   |
-| keepInventoryOnEnter |   |   |   |   |
-| keepInventoryOnDeath |   |   |   |   |
-| keepInventoryOnFinish |   |   |   |   |
-| keepInventoryOnEscape |   |   |   |   |
-| breakBlocks |   |   |   |   |
-| breakPlacedBlocks |   |   |   |   |
-| breakWhitelist |   |   |   |   |
-| damageProtectedEntities |   |   |   |   |
-| interactionProtectedEntities |   |   |   |   |
-| placeBlocks |   |   |   |   |
-| placeWhitelist |   |   |   |   |
-| initialLives |   |   |   |   |
-| initialGroupLives |   |   |   |   |
-| message |   |   |   |   |
-| secureObjects |   |   |   |   |
-| gamePermissions |   |   |   |   |
-| title |   |   |   |   |
-| rain |   |   |   |   |
-| thunder |   |   |   |   |
-| time |   |   |   |   |
+| timeUntilKickOfflinePlayer | The time in seconds until a player who left the game gets kicked from the dungeon. | Integer | 0 (= instant) | -1 = never |
+| timeToNextPlayAfterStart | The time in hours until a player can play this dungeon again after starting it. | Integer |   |  |
+| timeToNextPlayAfterFinish | The time in hours until a player can play this dungeon again after finishing it. | Integer |   |  |
+| timeToNextLoot | The time in hours until a player can get loot from this dungeon again. | Integer |   |   |
+| timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer |   |   |
+| timeToFinish | The time to finish the dungeon in seconds. If the group has no time left, the players get kicked. | Integer |   |   |
+| gameMode | Vanilla game mode. | "ADVENTURE", "CREATIVE", "SPECTATOR" or "SURVIVAL" | SURVIVAL |   |
+| playerVersusPlayer | If players in general may hurt each other. | Boolean |   |   |
+| friendlyFire | If players in the same group may hurt each other. | Boolean |   |   |
+| gameCommandWhitelist | Commands that are not to be blocked. | List of commands | (empty) | The dxl.bypass permission still allows a player to perform commands. All /dxl commands are allowed by default. |
+| mustFinishOne |   | List of dungeons |   |   |
+| mustFinishAll |   | List of dungeons |   |   |
+| timeLastPlayed |   | Integer |   |   |
+| requirements |   | Map of requirements |   |   |
+| keepInventoryOnEnter |   | Boolean |   |   |
+| keepInventoryOnDeath |   | Boolean |   |   |
+| keepInventoryOnFinish |   | Boolean |   |   |
+| keepInventoryOnEscape |   | Boolean |   |   |
+| breakBlocks |   | Boolean |   |   |
+| breakPlacedBlocks |   | Boolean |   |   |
+| breakWhitelist |   | Map of materials to break and tools to use to do so |   | Keep the value list empty to allow any tool. |
+| damageProtectedEntities |   | List of entities |   |   |
+| interactionProtectedEntities |   | List of entities |   |   |
+| placeBlocks |   | Boolean |   |   |
+| placeWhitelist |   | List of materials |   |   |
+| initialLives |   | Integer |   |   |
+| initialGroupLives |   | Integer |   |   |
+| message |   | Map of ID Integers and message Strings |   |   |
+| secureObjects |   | List of materials |   |   |
+| gamePermissions |   | List of permission Strings |   |   |
+| title |   | Title data |   |   |
+| rain |   | Boolean |   |   |
+| thunder |   | Boolean |   |   |
+| time |   | Integer |   |   |
 
 * Boolean: "true" or "false"
 * Integer: Numeric value; no decimals
