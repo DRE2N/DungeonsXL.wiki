@@ -31,7 +31,8 @@ If no values are set, DXL will use its internal default values.
 |---|---|---|---|---|
 | isLobbyDisabled | If the Lobby is disabled. | Boolean | false | Works only with singleplayer dungeons without classes. |
 | timeUntilKickOfflinePlayer | The time until a player who left the game gets kicked from the dungeon. | Integer | 0 (= instant) | -1 = never |
-| timeToNextPlay |   |   |   |   |
+| timeToNextPlayAfterStart |   |   |   |   |
+| timeToNextPlayAfterFinish |   |   |   |   |
 | timeToNextLoot |   |   |   |   |
 | timeToNextWave |   |   |   |   |
 | timeToFinish |   |   |   |   |
@@ -47,11 +48,22 @@ If no values are set, DXL will use its internal default values.
 | keepInventoryOnDeath |   |   |   |   |
 | keepInventoryOnFinish |   |   |   |   |
 | keepInventoryOnEscape |   |   |   |   |
-| build |   |   |   |   |
+| breakBlocks |   |   |   |   |
+| breakPlacedBlocks |   |   |   |   |
+| breakWhitelist |   |   |   |   |
+| damageProtectedEntities |   |   |   |   |
+| interactionProtectedEntities |   |   |   |   |
+| placeBlocks |   |   |   |   |
+| placeWhitelist |   |   |   |   |
 | initialLives |   |   |   |   |
+| initialGroupLives |   |   |   |   |
 | message |   |   |   |   |
 | secureObjects |   |   |   |   |
 | gamePermissions |   |   |   |   |
+| title |   |   |   |   |
+| rain |   |   |   |   |
+| thunder |   |   |   |   |
+| time |   |   |   |   |
 
 * Boolean: "true" or "false"
 * Integer: Numeric value; no decimals
