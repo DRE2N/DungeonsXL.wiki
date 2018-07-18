@@ -9,7 +9,7 @@ One of the most important things you need to understand in order to work effecti
 
 
 ## Inheritance system
-Game rules can be fetched from multiple sources. In case of a conflict, only one rule will finally affect the game. Which one is determinated by the inheritance system:
+Game rules follow a principle of subsidiarity and can be fetched from multiple sources. Thus, dungeon and floor configurations are by design not created automatically. In case of contradicting game rules, only one rule will finally affect the game. Which one is determinated by the inheritance system (first = overriding; last = subsidiary):
 
 ### 1. Game type
 The game type you specify on the [ready sign](signs#ready).
