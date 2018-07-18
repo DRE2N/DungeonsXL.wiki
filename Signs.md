@@ -457,7 +457,7 @@ DungeonsXL provides support for [Holographic Displays](http://dev.bukkit.org/buk
 
 ![Drop sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Drop.png)
 
-The drop sign will spawn dropped items at its location. The second line may contain any Caliburn item, the third one contains the stack size and the drop rate.
+The drop sign will spawn dropped items at its location. The second line may contain any Caliburn item, the third one contains the stack size and the drop rate. If no drop rate is specified, the item will drop only once.
 
 ***
 
