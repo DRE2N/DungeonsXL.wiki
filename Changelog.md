@@ -37,13 +37,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed wrong spawn locations](../issues/304)
 * Not confirmed possible bugfixes:
   - [ ] [254](../issues/254)
-  - [ ] [Fixed /dxl group show command](../issues/286)
   - [ ] [Fixed tutorials](../issues/319)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
 # History
 ## Beta
-### 0.16 Release Candidate #4
+### 0.16
 * Code changes:
   * Updated to Caliburn 0.4.5 and DRECommons 4.3
   * Use DRECommons PlayerCollection
