@@ -109,7 +109,7 @@ dog: true
 ## Mobs
 Besides support for multiple external custom mob plugins, _DungeonsXL_ also has its own custom mob system. Just create a script and the identifier can be used at a mob sign instead of the vanilla mob name.
 
-_The custom mob feature currently does not use the Caliburn format because it is not mature enough at the moment._
+_The custom mob feature currently does not use the Caliburn format because it is not mature enough at the moment. Note that this format is deprecated and will be removed sooner or later._
 
 ```
 # Type of the Mob
