@@ -18,6 +18,11 @@
     * [Game types](game-types)
     * [Dungeon configuration](dungeon-configuration)
     * [Floor configuration](floor-configuration)
+  * Examples (WIP)
+    * [Bedwars](bedwars)
+    * [PVP arena](pvp-arena)
+    * [Mob arena](mob-arena)
+    * [Tutorial](tutorial)
 * [FAQ](faq)
 
 ### Developer's guide
