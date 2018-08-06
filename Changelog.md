@@ -12,7 +12,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ## Release
 ### [1.0](../milestones/Release%201.0) or earlier
-* Code changes:
+* Changes:
   * Style improvements
 * New features:
   * Integrations:
@@ -28,9 +28,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Reviewed wave triggers](../issues/383), [also](../issues/163), [also](../issues/382), [also](../issues/45)
 
 ### 0.16.x
-* Code changes:
+* Changes:
   - [ ] [Loading global protections](../issues/122)
-  * Merged external mob signs and mob signs. This reduces duplicated code and hopefully resolves problems with multiplied amounts of mobs spawned. See [here](../issues/442) and [here](../issues/321)
 * Bugfixes:
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312)
   - [ ] [Fixed finishing dungeons](../issues/216)
@@ -40,6 +39,13 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [254](../issues/254)
   - [ ] [Fixed tutorials](../issues/319)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
+
+### 0.16.1
+* Changes:
+  * Merged external mob signs and mob signs. This reduces duplicated code and hopefully resolves problems with multiplied amounts of mobs spawned. See [here](../issues/442) and [here](../issues/321)
+  * Merged floor and end signs to reduce duplicated code
+* Removed features:
+  * Removed MythicMobs signs (have been deprecated in favor of ExternalMob signs a long time ago)
 
 # History
 ## Beta
