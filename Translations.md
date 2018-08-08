@@ -17,6 +17,9 @@ An inofficial Italian translation created by architetto14 is available [here](..
 ## Chinese
 An inofficial Chinese translation created by sumdream is available [here](../tree/translations/languages/chinese.yml). If you'd like to contribute, please comment on [this issue](../issues/378).
 
+## Chinese (traditional)
+An inofficial traditional Chinese translation created by moontai0724 is available [here](../tree/translations/languages/chinese_traditional.yml). If you'd like to contribute, please comment on [this issue](../issues/455).
+
 ## Korean
 An inofficial Korean translation created by wysohn for DungeonsXL Beta 0.14.4 is available [here](../tree/translations/languages/korean.yml).
 
