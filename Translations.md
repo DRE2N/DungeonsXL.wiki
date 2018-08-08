@@ -2,7 +2,7 @@ Chat outputs and GUI texts may be changed by changing the existing or creating a
 
 Custom translations can be found [here](../tree/translations/).
 
-## English
+## American English
 As of v0.8.1, American English is the main language of DungeonsXL. An English language file will be generated automatically. A copy is available [here](../tree/translations/languages/english.yml). If you'd like to contribute fixes and improvements, please make a pull request or comment on [this issue](../issues/188).
 
 ## German
