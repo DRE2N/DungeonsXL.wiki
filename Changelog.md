@@ -49,6 +49,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] Fixed max instances setting
 * Removed features:
   * Removed MythicMobs signs (have been deprecated in favor of ExternalMob signs a long time ago)
+  - [ ] Removed unsafe performance tweaks
 
 # History
 ## Beta
