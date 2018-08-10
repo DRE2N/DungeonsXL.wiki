@@ -39,6 +39,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [254](../issues/254)
   - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
+# History
 ### 0.16.1
 * Changes:
   * Merged external mob signs and mob signs. This reduces duplicated code and hopefully resolves problems with multiplied amounts of mobs spawned. See [here](../issues/442) and [here](../issues/321)
@@ -51,7 +52,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Removed MythicMobs signs (have been deprecated in favor of ExternalMob signs a long time ago)
   * Removed unsafe performance tweaks
 
-# History
 ## Beta
 ### 0.16
 * Code changes:
