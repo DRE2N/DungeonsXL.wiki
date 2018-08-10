@@ -44,7 +44,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Merged external mob signs and mob signs. This reduces duplicated code and hopefully resolves problems with multiplied amounts of mobs spawned. See [here](../issues/442) and [here](../issues/321)
   * Merged floor and end signs to reduce duplicated code
 * New features:
-  * [Reworked tutorials](../issues/319), [also](../issues/352) They now support MFDs, are less error prone and don't depend on deprecated methods anymore
+  * [Reworked tutorials](../issues/319), [also](../issues/352). They now support MFDs, are less error prone and don't depend on deprecated methods anymore
 * Bugfixes:
   * Fixed max instances setting
 * Removed features:
