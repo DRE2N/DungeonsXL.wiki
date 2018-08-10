@@ -45,7 +45,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Merged floor and end signs to reduce duplicated code
   * [Reworked tutorials](../issues/319), [also](../issues/352) They now support MFDs, are less error prone and don't depend on deprecated methods anymore
 * Bugfixes:
-  - [ ] [Minimum group sizes](../issues/445), [also](../issues/445)
   * Fixed max instances setting
 * Removed features:
   * Removed MythicMobs signs (have been deprecated in favor of ExternalMob signs a long time ago)
