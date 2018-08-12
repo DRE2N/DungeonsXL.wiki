@@ -23,9 +23,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Implement unimplemented events
 
 ## Beta
-### ???
-* Bugfixes:
-  * [Reviewed wave triggers](../issues/383), [also](../issues/163), [also](../issues/382), [also](../issues/45)
+### 0.17
+* Changes:
+  * [Recoded mob waves](../issues/383)
 
 ### 0.16.x
 * Changes:
