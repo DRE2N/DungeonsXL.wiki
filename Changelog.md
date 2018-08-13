@@ -43,10 +43,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed wrong spawn locations](../issues/304)
 
 ### 0.16.2
+* New features:
+  - [x] [Readded chat in edit mode](../issues/457)
 * Bugfixes:
-  - [ ] [Fixed entity protection game rules](../issues/456)
+  - [x] [Fixed entity protection game rules](../issues/456)
   - [ ] [Fixed /dxl rename](../issues/454)
-  - [ ] [Fixed chat in edit mode](../issues/457)
 
 # History
 ## Beta
