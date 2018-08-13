@@ -48,6 +48,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Bugfixes:
   - [x] [Fixed entity protection game rules](../issues/456)
   - [ ] [Fixed /dxl rename](../issues/454)
+  - [ ] Fixed MFDs not linking correctly
 
 # History
 ## Beta
