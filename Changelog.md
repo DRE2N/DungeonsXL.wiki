@@ -5,8 +5,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   * Integrations:
     * XServer
-    * [Heroes](../issues/91)
-    * RPGMe
   * MySQL support
   * [More pets](../issues/108)
 
@@ -18,7 +16,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Integrations:
     * [MCMMO](../issues/100)
     * [FactionsXL](../issues/129)
-    * [BetonQuest](../issues/5)
   * Caliburn 1.0
   * Implement unimplemented events
 
@@ -32,8 +29,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Key items requirement](../issues/364)
   - [x] [Forbidden items requirement](../issues/437)
   - [ ] [Possibility to keep durability of items lost in dungeons](../issues/274)
-  - [ ] [Support for dynmap](../issues/420)
-  - [ ] [Support for BetonQuests](../issues/5)
+  * Integrations:
+    - [ ] [Dynmap](../issues/420)
+    - [ ] [BetonQuests](../issues/5)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Possibility to load dungeons without portals if a group or game sign is full](../issues/451)
   - [ ] [Global dungeon access time frames](../issues/328)
