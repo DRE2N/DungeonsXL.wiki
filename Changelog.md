@@ -25,18 +25,25 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### 0.17
 * Changes:
-  * [Recoded mob waves](../issues/383)
+  - [ ] [Recoded mob waves](../issues/383)
+  - [ ] [Changed code to load global protections](../issues/122)
+* New features:
+  - [x] [Dungeon only items that cannot be taken out of a dungeon](../issues/351)
+  - [x] [Key items requirement](../issues/364)
+  - [x] [Forbidden items requirement](../issues/437)
+  - [ ] [Possibility to keep durability of items lost in dungeons](../issues/274)
+  - [ ] [Support for dynmap](../issues/420)
+  - [ ] [Support for BetonQuests](../issues/5)
+  - [ ] [Feature to block fire spread and melting of ice](../issues/348)
+  - [ ] [Possibility to load dungeons without portals if a group or game sign is full](../issues/451)
+  - [ ] [Global dungeon access time frames](../issues/328)
 
 ### 0.16.x
 * Changes:
-  - [ ] [Loading global protections](../issues/122)
 * Bugfixes:
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed wrong spawn locations](../issues/304)
-* Not confirmed possible bugfixes:
-  - [ ] [254](../issues/254)
-  - [ ] [Fixed wrong amount of mobs spawned](../issues/321)
 
 # History
 ## Beta
