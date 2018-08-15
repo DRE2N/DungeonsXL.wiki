@@ -14,6 +14,7 @@
   * [Legacy support](legacy-support)
 * Dungeon setup
   * [Signs](signs)
+  * [Dungeon items](dungeon-items)
   * [Game rules](game-rules)
     * [Game types](game-types)
     * [Dungeon configuration](dungeon-configuration)
