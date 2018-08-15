@@ -31,7 +31,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Recoded mob waves](../issues/383)
   - [ ] [Changed code to load global protections](../issues/122)
   - [ ] Code style improvements
-  - [ ] Better toString() methods for debug
+  - [x] Better toString() methods for debug
 * New features:
   - [x] [Dungeon only items that cannot be taken out of a dungeon](../issues/351)
   - [x] [Key items requirement](../issues/364)
