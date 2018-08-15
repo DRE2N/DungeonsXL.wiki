@@ -4,6 +4,7 @@
 | chat | Change the chat mode |
 | chatspy | Dis/enables the spymode |
 | create | Creates a new dungeon |
+| dungeonItem ([true/false]) | Shows / sets the item in your hand to be a [dungeon item](dungeon-item) |
 | edit | Edit an existing dungeon |
 | escape | Leaves the current dungeon, without saving! |
 | help | Shows the help page |
