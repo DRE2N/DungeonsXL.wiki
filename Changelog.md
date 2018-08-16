@@ -45,6 +45,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Possibility to load dungeons without portals if a group or game sign is full](../issues/451)
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
+* Removed features:
+  * /dxl deletePortal command
 * Bugfixes:
   - [ ] [Auto ready behavior](../issues/435)
 
