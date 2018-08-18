@@ -49,6 +49,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * /dxl deletePortal command
 * Bugfixes:
   - [ ] [Auto ready behavior](../issues/435)
+  - [ ] Fixed /dxl lives NPE if the sender is not in a dungeon
 
 # History
 ## Beta
