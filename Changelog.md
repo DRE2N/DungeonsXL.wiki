@@ -29,15 +29,16 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### 0.17
 * Changes:
   - [ ] [Recoded mob waves](../issues/383)
-  - [ ] [Changed code to load global protections](../issues/122)
   * Code improvements:
+    - [ ] [New code to load global protections](../issues/122)
     - [x] Better toString() methods for debug
-    - [ ] Proper dependency injection
+    - [x] Proper dependency injection
 * New features:
-  - [x] [Dungeon only items that cannot be taken out of a dungeon](../issues/351)
-  - [x] [Key items requirement](../issues/364)
-  - [x] [Forbidden items requirement](../issues/437)
-  - [ ] [Possibility to keep durability of items lost in dungeons](../issues/274)
+  * Items:
+    - [x] [Dungeon only items that cannot be taken out of a dungeon](../issues/351)
+    - [x] [Key items requirement](../issues/364)
+    - [x] [Forbidden items requirement](../issues/437)
+    - [ ] [Possibility to keep durability of items lost in dungeons](../issues/274)
   * Integrations:
     - [ ] [Dynmap](../issues/420)
     - [ ] [BetonQuests](../issues/5)
