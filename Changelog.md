@@ -53,7 +53,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.16.3
 * Changes:
-  * Compiled against DRECommons for Minecraft 1.13.1
+  * Compiled against DRECommons 4.3.1 for Minecraft 1.13.1
 * Bugfixes:
   * Fixed /dxl lives NPE if the sender is not in a dungeon
 
