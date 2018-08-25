@@ -51,14 +51,18 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Bugfixes:
   - [ ] [Auto ready behavior](../issues/435)
 
-### 0.16.3
+### 0.16.4
 * Changes:
   * Compiled against DRECommons 4.3.1 for Minecraft 1.13.1
-* Bugfixes:
-  * Fixed /dxl lives NPE if the sender is not in a dungeon
 
 # History
 ## Beta
+### 0.16.3
+* New features:
+  * Reimplemented timeToNextLoot game rule
+* Bugfixes:
+  * Fixed /dxl lives NPE if the sender is not in a dungeon
+
 ### 0.16.2
 * New features:
   * [Readded chat in edit mode](../issues/457)
