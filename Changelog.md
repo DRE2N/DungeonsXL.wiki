@@ -41,7 +41,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [x] [Forbidden items requirement](../issues/437)
     - [ ] [Possibility to keep durability of items lost in dungeons](../issues/274)
   * Integrations:
-    - [ ] [Dynmap](../issues/420)
+    - [x] [Dynmap](../issues/420)
     - [ ] [BetonQuests](../issues/5)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Possibility to load dungeons without portals if a group or game sign is full](../issues/451)
