@@ -44,7 +44,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [x] [Dynmap](../issues/420)
     - [ ] [BetonQuests](../issues/5)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
-  - [ ] [Possibility to load dungeons without portals if a group or game sign is full](../issues/451)
+  - [x] [Possibility to load dungeons without portals if a group or game sign is full](../issues/451)
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
 * Removed features:
