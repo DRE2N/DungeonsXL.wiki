@@ -31,7 +31,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] Recoded game rule system
   - [ ] [Recoded mob waves](../issues/383)
   * Code improvements:
-    - [ ] [New code to load global protections](../issues/122)
+    - [x] [New code to load global protections](../issues/122)
     - [x] Better toString() methods for debug
     - [x] Proper dependency injection
 * New features:
