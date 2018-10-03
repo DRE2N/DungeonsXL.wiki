@@ -26,10 +26,18 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed wrong spawn locations](../issues/304)
 
-### 0.17
+### 0.18
 * Changes:
   - [ ] Recoded game rule system
   - [ ] [Recoded mob waves](../issues/383)
+* New features:
+  - [ ] [BetonQuests integration](../issues/5)
+  - [ ] [Feature to block fire spread and melting of ice](../issues/348)
+  - [ ] [Global dungeon access time frames](../issues/328)
+  - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
+
+### 0.17
+* Changes:
   * Code improvements:
     - [x] [New code to load global protections](../issues/122)
     - [x] Better toString() methods for debug
@@ -39,14 +47,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [x] [Dungeon only items that cannot be taken out of a dungeon](../issues/351)
     - [x] [Key items requirement](../issues/364)
     - [x] [Forbidden items requirement](../issues/437)
-    - [ ] [Possibility to keep durability of items lost in dungeons](../issues/274)
-  * Integrations:
-    - [x] [Dynmap](../issues/420)
-    - [ ] [BetonQuests](../issues/5)
-  - [ ] [Feature to block fire spread and melting of ice](../issues/348)
+  - [x] [Dynmap integration](../issues/420)
   - [x] [Possibility to load dungeons without portals if a group or game sign is full](../issues/451)
-  - [ ] [Global dungeon access time frames](../issues/328)
-  - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
   - [x] 1.13.1 compatibility
 * Removed features:
   * /dxl deletePortal command
