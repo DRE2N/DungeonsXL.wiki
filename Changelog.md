@@ -20,7 +20,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Implement unimplemented events
 
 ## Beta
-### 0.17.x
+### 0.18.x
 * Bugfixes:
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312)
   - [ ] [Fixed finishing dungeons](../issues/216)
