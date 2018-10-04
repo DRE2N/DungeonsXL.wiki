@@ -54,6 +54,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * /dxl deletePortal command
 * Bugfixes:
   - [ ] [Auto ready behavior](../issues/435)
+  - [x] [Fixed resetting health in 1.8.8](../issues/468)
 
 # History
 ## Beta
