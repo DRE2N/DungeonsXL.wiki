@@ -38,6 +38,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.17
 * Changes:
+  - [ ] Update to DRECommons 5
   * Code improvements:
     - [x] [New code to load global protections](../issues/122)
     - [x] Better toString() methods for debug
