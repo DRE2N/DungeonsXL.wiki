@@ -10,23 +10,20 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ## Release
 ### [1.0](../milestones/Release%201.0) or earlier
-* Changes:
-  * Style improvements
 * New features:
   * Integrations:
-    * [MCMMO](../issues/100)
     * [FactionsXL](../issues/129)
   * Caliburn 1.0
   * Implement unimplemented events
 
 ## Beta
-### 0.18.x
+### [0.18.x](../milestone/11)
 * Bugfixes:
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed wrong spawn locations](../issues/304)
 
-### 0.18
+### [0.18](../milestone/13)
 * Changes:
   - [ ] Recoded game rule system
   - [ ] [Recoded mob waves](../issues/383)
@@ -38,7 +35,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
-### 0.17
+### [0.17](../milestone/12)
 * Changes:
   * Update to DRECommons 5
   * Code improvements:
@@ -85,7 +82,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Removed MythicMobs signs (have been deprecated in favor of ExternalMob signs a long time ago)
   * Removed unsafe performance tweaks
 
-### 0.16
+### [0.16](../milestone/10)
 * Code changes:
   * Updated to Caliburn 0.4.5 and DRECommons 4.3
   * Use DRECommons PlayerCollection
