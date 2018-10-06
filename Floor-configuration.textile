@@ -101,6 +101,14 @@ requirements:
   permission:
     - my.custom.node
     - yet.another.node
+  # Items that may not be taken into the dungeon
+  forbiddenItems:
+    - IRON_SWORD
+    - MY_CUSTOM_ITEM
+  # Items the player must have to play the dungeon
+  keyItems:
+    - GOLD_INGOT
+    - MY_CUSTOM_ITEM
 
 # Shall players play the dungeon with their own items or do you want to use classes?
 keepInventoryOnEnter: false
