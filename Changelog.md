@@ -36,29 +36,29 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
 
+# History
+## Beta
 ### 0.17
 * Changes:
-  - [x] Update to DRECommons 5
+  * Update to DRECommons 5
   * Code improvements:
-    - [x] [New code to load global protections](../issues/122)
-    - [x] Better toString() methods for debug
-    - [x] Proper dependency injection
+    * [New code to load global protections](../issues/122)
+    * Better toString() methods for debug
+    * Proper dependency injection
 * New features:
   * Items:
-    - [x] [Dungeon only items that cannot be taken out of a dungeon](../issues/351)
-    - [x] [Key items requirement](../issues/364)
-    - [x] [Forbidden items requirement](../issues/437)
-  - [x] [Dynmap integration](../issues/420)
-  - [x] [Possibility to load dungeons without portals if a group or game sign is full](../issues/451)
-  - [x] 1.13.1 compatibility
+    * [Dungeon only items that cannot be taken out of a dungeon](../issues/351)
+    * [Key items requirement](../issues/364)
+    * [Forbidden items requirement](../issues/437)
+  * [Dynmap integration](../issues/420)
+  * [Possibility to load dungeons without portals if a group or game sign is full](../issues/451)
+  * 1.13.1 compatibility
 * Removed features:
   * /dxl deletePortal command
 * Bugfixes:
-  - [ ] [Auto ready behavior](../issues/435)
-  - [x] [Fixed resetting health in 1.8.8](../issues/468)
+  * [Auto ready behavior](../issues/435)
+  * [Fixed resetting health in 1.8.8](../issues/468)
 
-# History
-## Beta
 ### 0.16.3
 * New features:
   * Reimplemented timeToNextLoot game rule
