@@ -35,6 +35,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
+### 0.17.1
+* Bugfixes:
+  * [Fixed global signs being set to 0 maximum elements on /dxl reload or restart](../issues/471)
+  * [Fixed issue with 1.8.8 compatibility](../issues/472)
+  * [Fixed inventory GUIs, including the reward screen, not opening](../issues/473)
+
 ### [0.17](../milestone/12)
 * Changes:
   * Update to DRECommons 5.1
