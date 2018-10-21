@@ -26,7 +26,7 @@ tutorial:
 
 # DungeonsXL allows you to create basic integrations with any custom mob plugin.
 # You can register a provider tag and the spawn command to use here.
-# The custom external mob providers should work with the mobsign and the M trigger.
+# The custom external mob providers should work with the mob sign and the M trigger.
 # The mobs spawned by a custom external mob provider should be recognized by the kill counter (/dxl game).
 externalMobProviders:
     # providerTag: spawn command
