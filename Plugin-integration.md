@@ -19,7 +19,7 @@ List of natively supported plugins:
 * [InsaneMobs](signs#externalmob): Alternative custom mob plugin.
 * [CustomMobs](signs#externalmob): Alternative custom mob plugin.
 * [Any other custom mob plugin](signs#externalmob) that has a spawn command with mob type, world and position parameters can be added to the [main config](main-configuration).
-* ItemsXL: Custom item and mob manager. All custom item IDs from IXL can be used anywhere where item IDs can be entered (work in progress!)
+* [ItemsXL](https://www.spigotmc.org/resources/itemsxl.14472/): Custom item and mob manager. All custom item IDs from IXL can be used anywhere where item IDs can be entered (work in progress!)
 * [Any permission plugin](main-configuration) that supports Vault. Required for tutorial groups and instance permissions.
 * [Any economy plugin](main-configuration) that supports Vault. Required for - well, for all economy features.
 
