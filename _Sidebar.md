@@ -20,6 +20,7 @@
     * [Dungeon configuration](dungeon-configuration)
     * [Floor configuration](floor-configuration)
   * Examples (WIP)
+    * [Simple dungeon](simple-dungeon)
     * [Bedwars](bedwars)
     * [PVP arena](pvp-arena)
     * [Mob arena](mob-arena)
