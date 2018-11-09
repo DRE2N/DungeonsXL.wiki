@@ -34,7 +34,7 @@ keepInventoryOnFinish: true
 keepInventoryOnEscape: true
 ```
 
-Alternatively if you feel that you need a non-default setting in most, if not all of your dungeons, you can avoid the need to set the values again and again in each single floor config by setting it to the default section of the main configuration](main-configuration):
+Alternatively if you feel that you need a non-default setting in most, if not all of your dungeons, you can avoid the need to set the values again and again in each single floor config by setting it to the default section of the [main configuration](main-configuration):
 
 ```
 default:
@@ -43,7 +43,7 @@ default:
   keepInventoryOnEscape: true
 ```
 
-Take care of the indents - values that are not indented into the default section cannot be read.
+These values will be used in all dungeons unless their respective floor config overrides them. Take care of the indentation. Values that are not indented into the default section cannot be read.
 
 ## Download
 _TODO_
