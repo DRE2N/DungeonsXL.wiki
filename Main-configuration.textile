@@ -10,6 +10,13 @@ language: english
 # If the economy integration shall get enabled
 enableEconomy: true
 
+chatEnabled: true
+chatFormat:
+    edit: "&2[Edit] &r%player_name%: "
+    game: "&2[Game] %group_color%%player_name%: &r"
+    group: "&2%group_color%[%group_name%] %player_name%: &r"
+    spy: "&2[Chat Spy] %player_name%: &r";
+
 # Options for the tutorial
 tutorial:
     # If this function should be used
