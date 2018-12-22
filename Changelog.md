@@ -33,8 +33,23 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
 
+### 0.17.5
+* Bugfixes:
+  * [Fixed group and game sign rotations](../issues/501)
+
 # History
 ## Beta
+### 0.17.4
+* Updated the item library, Caliburn, to its latest version (0.5.4). This resolves multiple problems in 1.13.2 - including the ready sign issues.
+
+### 0.17.3
+* Fixed keepInventory killing players after they leave the dungeon even if not necessary
+
+### 0.17.2
+* Updated to Minecraft 1.13.2
+* Removed NoReload
+* Fixed mob trigger ID issues
+
 ### 0.17.1
 * Bugfixes:
   * [Fixed global signs being set to 0 maximum elements on /dxl reload or restart](../issues/471)
