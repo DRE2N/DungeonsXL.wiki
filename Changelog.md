@@ -34,8 +34,13 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
 
 ### 0.17.5
+* New features:
+  * [Added dungeon chests that allow items from loot tables to be put into a chest](../issues/509)
+* Changes:
+  * "Chest" signs have been renamed to "RewardChest" signs. Older signs are still supported.
 * Bugfixes:
   * [Fixed group and game sign rotations](../issues/501)
+  * [Fixed gamemode not being reset if keepInventory is true](../issues/491)
 
 # History
 ## Beta
