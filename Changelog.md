@@ -40,6 +40,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * "Chest" signs have been renamed to "RewardChest" signs. Older signs are still supported
   * Reward and dungeon chest signs now work without a chest attached. They set a chest automatically where they stand and fill it with the contents of their loot table.
 * Bugfixes:
+  * [Fixed loading global data](../issues/447), [also](../issues/513)
   * [Fixed group and game sign rotations](../issues/501)
   * [Fixed gamemode not being reset if keepInventory is true](../issues/491)
   * [Fixed "An unrecognized junk instance (DXL_Game_*) has been found, but could not be deleted.](../issues/506)
