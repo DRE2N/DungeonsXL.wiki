@@ -15,8 +15,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [FactionsXL](../issues/129)
   * Caliburn 1.0
   * Implement unimplemented events
-  * Configurable Game type system
-  * Global placeholder system
+  * [Configurable Game type system](../issues/518)
+  * [Global placeholder system](../issues/537)
 
 ## Beta
 ### [0.18.x](../milestone/11)
@@ -40,12 +40,15 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Changes:
   - [x] "Chest" signs have been renamed to "RewardChest" signs. Older signs are still supported
   - [x] Reward and dungeon chest signs now work without a chest attached. They set a chest automatically where they stand and fill it with the contents of their loot table.
+  - [ ] [Groups are not necessarily tied to colors anymore - this allows more than 15 groups per game](../issues/516)
 * Bugfixes:
   - [x] /dxl reload and /dxl now show the amounf of maps correctly
   - [x] [Fixed loading global data in worlds that are not loaded on startup (like Multiverse worlds)](../issues/447), [also](../issues/513)
   - [x] [Fixed group and game sign rotations](../issues/501)
   - [x] [Fixed gamemode not being reset if keepInventory is true](../issues/491)
   - [ ] [Fixed "An unrecognized junk instance (DXL_Game_*) has been found, but could not be deleted." bug](../issues/506)
+  - [ ] [Improved configuration error handling](../issues/523)
+  - [ ] [A player's flight state is now saved and, if necessary, restored after entering a dungeon](../issues/535)
 
 # History
 ## Beta
