@@ -15,6 +15,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [FactionsXL](../issues/129)
   * Caliburn 1.0
   * Implement unimplemented events
+  * Configurable Game type system
+  * Global placeholder system
 
 ## Beta
 ### [0.18.x](../milestone/11)
@@ -25,10 +27,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### [0.18](../milestone/13)
 * Changes:
-  - [ ] Recoded game rule system
   - [ ] [Recoded mob waves](../issues/383)
 * New features:
-  - [ ] [BetonQuests integration](../issues/5)
+  - [ ] [BetonQuests / Quests integration](../issues/5)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
