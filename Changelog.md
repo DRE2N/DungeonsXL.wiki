@@ -38,6 +38,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   - [ ] [Added dungeon chests that allow items from loot tables to be put into a chest](../issues/509)
   - [x] [Added enderchest, bed and dispenser permissions in addition to bypass node](../issues/417)
+  - [x] [Added %block_x%, %block_y% and %block_z% placeholders to the externalMobProviders map in the main config. They are replaced with whole numbers instead of decimals as some mob plugins don't support them](../issues/538)
 * Changes:
   - [x] "Chest" signs have been renamed to "RewardChest" signs. Older signs are still supported
   - [x] Reward and dungeon chest signs now work without a chest attached. They set a chest automatically where they stand and fill it with the contents of their loot table.
