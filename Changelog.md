@@ -49,7 +49,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed gamemode not being reset if keepInventory is true](../issues/491)
   - [ ] [Fixed "An unrecognized junk instance (DXL_Game_*) has been found, but could not be deleted." bug](../issues/506)
   - [ ] [Improved configuration error handling](../issues/523)
-  - [ ] [A player's flight state is now saved and, if necessary, restored after entering a dungeon](../issues/535)
+  - [x] [A player's flight (all versions), invulnerability and collidability (only 1.9+) states are now saved and, if necessary, restored after entering a dungeon](../issues/535)
   - [x] [Fixed NPE on weather change in a game world if the game has not started yet](../issues/538)
 
 # History
