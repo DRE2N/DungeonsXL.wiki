@@ -37,6 +37,7 @@ If no values are set, DXL will use its internal default values.
 | timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer |   |   |
 | timeToFinish | The time to finish the dungeon in seconds. If the group has no time left, the players get kicked. | Integer |   |   |
 | gameMode | Vanilla game mode. | "ADVENTURE", "CREATIVE", "SPECTATOR" or "SURVIVAL" | SURVIVAL |   |
+| fly | If players may fly. | Boolean | false |   |
 | playerVersusPlayer | If players in general may hurt each other. | Boolean |   |   |
 | friendlyFire | If players in the same group may hurt each other. | Boolean |   |   |
 | gameCommandWhitelist | Commands that are not to be blocked. | List of commands | (empty) | The dxl.bypass permission still allows a player to perform commands. All /dxl commands are allowed by default. |
