@@ -55,6 +55,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [A player's flight (all versions), invulnerability and collidability (only 1.9+) states are now saved and, if necessary, restored after entering a dungeon](../issues/535)
   - [x] [Fixed NPE on weather change in a game world if the game has not started yet](../issues/538)
   - [x] Fixed NPE on entity interaction in a game world if the game has not started yet
+  - [x] Fixed message select class message when a player clicks a ready sign
 
 # History
 ## Beta
