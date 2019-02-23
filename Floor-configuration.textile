@@ -56,8 +56,11 @@ timeToNextWave: 10
 # If the group has no time left, the players get kicked.
 timeToFinish: 240
 
-#The game mode, SURVIVAL if nothing
+# The game mode, SURVIVAL if nothing
 gameMode: ADVENTURE
+
+# If players may fly.
+fly: false
 
 # PvP
 playerVersusPlayer: true
