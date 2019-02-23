@@ -39,6 +39,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Added dungeon chests that allow items from loot tables to be put into a chest](../issues/509)
   - [x] [Added enderchest, bed and dispenser permissions in addition to bypass node](../issues/417)
   - [x] [Added %block_x%, %block_y% and %block_z% placeholders to the externalMobProviders map in the main config. They are replaced with whole numbers instead of decimals as some mob plugins don't support them](../issues/538)
+  - [x] Added "fly" game rule
 * Changes:
   - [x] "Chest" signs have been renamed to "RewardChest" signs. Older signs are still supported
   - [x] Reward and dungeon chest signs now work without a chest attached. They set a chest automatically where they stand and fill it with the contents of their loot table.
@@ -50,7 +51,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed group and game sign rotations](../issues/501)
   - [x] [Fixed gamemode not being reset if keepInventory is true](../issues/491)
   - [ ] [Fixed "An unrecognized junk instance (DXL_Game_*) has been found, but could not be deleted." bug](../issues/506)
-  - [ ] [Improved configuration error handling](../issues/523)
+  - [x] [Improved configuration error handling](../issues/523)
   - [x] [A player's flight (all versions), invulnerability and collidability (only 1.9+) states are now saved and, if necessary, restored after entering a dungeon](../issues/535)
   - [x] [Fixed NPE on weather change in a game world if the game has not started yet](../issues/538)
   - [x] Fixed NPE on entity interaction in a game world if the game has not started yet
