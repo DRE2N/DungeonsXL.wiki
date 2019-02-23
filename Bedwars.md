@@ -20,7 +20,7 @@ _TO DO: IMAGE_
 ## The game
 Add a [start sign](signs#start) and a bed with an attached [bed sign](signs#bed) for each group. In both cases, the number (starting with 0!) in the second line determines the player's group.
 
-![Bed sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Bed.png
+![Bed sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Bed.png)
 
 You can use [BossShop signs](signs#bossshop) for shops and [drop signs](signs#drop) for currency resources.
 
