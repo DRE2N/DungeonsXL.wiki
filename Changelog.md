@@ -11,6 +11,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Release
 ### [1.0](../milestones/Release%201.0) or earlier
 * New features:
+  * [Trigger rework](../issues/452)
   * Integrations:
     * [FactionsXL](../issues/129)
   * Caliburn 1.0
@@ -21,9 +22,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Beta
 ### [0.18.x](../milestone/11)
 * Bugfixes:
-  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312)
+  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/542)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed wrong spawn locations](../issues/304)
+  - [ ] [Fixed "An unrecognized junk instance (DXL_Game_*) has been found, but could not be deleted." bug](../issues/506)
+
 
 ### [0.18](../milestone/13)
 * Changes:
@@ -50,7 +53,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed loading global data in worlds that are not loaded on startup (like Multiverse worlds)](../issues/447), [also](../issues/513)
   - [x] [Fixed group and game sign rotations](../issues/501)
   - [x] [Fixed gamemode not being reset if keepInventory is true](../issues/491)
-  - [ ] [Fixed "An unrecognized junk instance (DXL_Game_*) has been found, but could not be deleted." bug](../issues/506)
   - [x] [Improved configuration error handling](../issues/523)
   - [x] [A player's flight (all versions), invulnerability and collidability (only 1.9+) states are now saved and, if necessary, restored after entering a dungeon](../issues/535)
   - [x] [Fixed NPE on weather change in a game world if the game has not started yet](../issues/538)
