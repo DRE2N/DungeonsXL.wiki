@@ -36,7 +36,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### 0.17.5
 * New features:
-  - [ ] [Added dungeon chests that allow items from loot tables to be put into a chest](../issues/509)
+  - [x] [Added dungeon chests that allow items from loot tables to be put into a chest](../issues/509)
   - [x] [Added enderchest, bed and dispenser permissions in addition to bypass node](../issues/417)
   - [x] [Added %block_x%, %block_y% and %block_z% placeholders to the externalMobProviders map in the main config. They are replaced with whole numbers instead of decimals as some mob plugins don't support them](../issues/538)
   - [x] Added "fly" game rule
