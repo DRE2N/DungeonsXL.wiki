@@ -56,6 +56,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed NPE on weather change in a game world if the game has not started yet](../issues/538)
   - [x] Fixed NPE on entity interaction in a game world if the game has not started yet
   - [x] Fixed message select class message when a player clicks a ready sign
+  - [x] Properly close I/O streams
 
 # History
 ## Beta
