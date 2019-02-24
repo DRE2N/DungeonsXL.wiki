@@ -3,9 +3,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 # Upcoming
 ## Unconfirmed
 * New features:
-  * Integrations:
-    * XServer
-  * MySQL support
   * [More pets](../issues/108)
 
 ## Release
@@ -20,7 +17,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Global placeholder system](../issues/537)
 
 ## Beta
-### [0.18.x](../milestone/11)
+### 0.17.x / [0.18.x](../milestone/11)
 * Bugfixes:
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/542)
   - [ ] [Fixed finishing dungeons](../issues/216)
