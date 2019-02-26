@@ -1,4 +1,5 @@
-If you use DungeonsXL with an older version than the latest, note that some features might not work. Besides that, DungeonsXL is created to work with server softwares that implement the Spigot API, which is slightly extended compared to the pure Bukkit API. Therefore, some features will work with Spigot, but not with CraftBukkit.
+If you use DungeonsXL with an older version than the latest, note that these features might not work:
 
-* Drop signs don't work with 1.8.8.
 * Health will not be saved or modified by DungeonsXL in 1.8.8
+
+DungeonsXL is programmed with older versions in mind, but only tested with the latest version of CraftBukkit. If you encounter any issues running an older version, please report them.
