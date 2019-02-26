@@ -44,6 +44,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] "Chest" signs have been renamed to "RewardChest" signs. Older signs are still supported
   - [x] Reward and dungeon chest signs now work without a chest attached. They set a chest automatically where they stand and fill it with the contents of their loot table.
   - [ ] [Groups are not necessarily tied to colors anymore - this allows more than 15 groups per game](../issues/516)
+  - [x] Recoded announcement cache initialization
   * Code improvements and cleanups
 * Bugfixes:
   - [x] /dxl reload and /dxl now show the amounf of maps correctly
@@ -56,6 +57,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Fixed NPE on entity interaction in a game world if the game has not started yet
   - [x] Fixed message select class message when a player clicks a ready sign
   - [x] Properly close I/O streams
+  - [x] Fixed announcers
 
 # History
 ## Beta
