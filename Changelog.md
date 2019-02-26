@@ -57,7 +57,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Fixed NPE on entity interaction in a game world if the game has not started yet
   - [x] Fixed message select class message when a player clicks a ready sign
   - [x] Properly close I/O streams
-  - [x] Fixed announcers
+  - [x] Fixed announcers in 1.13.x
 
 # History
 ## Beta
