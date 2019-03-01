@@ -101,7 +101,6 @@ groupColorPriority:
 - LIGHT_GREEN
 - PURPLE
 - ORANGE
-- WHITE
 - BLACK
 - LIGHT_BLUE
 - DARK_GREEN
@@ -110,6 +109,7 @@ groupColorPriority:
 - CYAN
 - MAGENTA
 - DARK_GRAY
+- PINK
 
 # If death messages should be sent globally
 globalDeathMessagesDisabled: false
