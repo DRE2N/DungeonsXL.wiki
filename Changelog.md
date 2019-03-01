@@ -34,6 +34,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
 
+### 0.17.6
+* New features:
+  * [Added a "note" sign that can be used to add notes in edit mode that are invisible in games](../issues/511)
+
 # History
 ## Beta
 ### 0.17.5
