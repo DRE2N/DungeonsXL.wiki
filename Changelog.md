@@ -38,6 +38,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   * [Added a "note" sign that can be used to add notes in edit mode that are invisible in games](../issues/511)
   * Added PlaceholderAPI integration
+* Bugfixes:
+  * [Fixed command sign NPE](../issues/544)
 
 # History
 ## Beta
