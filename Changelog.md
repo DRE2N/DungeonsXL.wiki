@@ -40,6 +40,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Added PlaceholderAPI integration
 * Bugfixes:
   * [Fixed command sign NPE](../issues/544)
+  * [Fixed NPE when players leave the dungeon](../issues/546)
 
 # History
 ## Beta
