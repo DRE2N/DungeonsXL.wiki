@@ -34,6 +34,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
 
+# History
+## Beta
 ### 0.17.6
 * New features:
   * [Added a "note" sign that can be used to add notes in edit mode that are invisible in games](../issues/511)
@@ -42,8 +44,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed command sign NPE](../issues/544)
   * [Fixed NPE when players leave the dungeon](../issues/546)
 
-# History
-## Beta
 ### 0.17.5
 * New features:
   * [Added dungeon chests that allow items from loot tables to be put into a chest](../issues/509)
