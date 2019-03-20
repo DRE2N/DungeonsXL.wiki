@@ -36,6 +36,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 # History
 ## Beta
+### 0.17.7
+* Fixed door signs in 1.13+
+
 ### 0.17.6
 * New features:
   * [Added a "note" sign that can be used to add notes in edit mode that are invisible in games](../issues/511)
