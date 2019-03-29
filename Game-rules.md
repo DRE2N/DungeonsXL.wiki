@@ -41,30 +41,30 @@ If no values are set, DXL will use its internal default values.
 | playerVersusPlayer | If players in general may hurt each other. | Boolean |   |   |
 | friendlyFire | If players in the same group may hurt each other. | Boolean |   |   |
 | gameCommandWhitelist | Commands that are not to be blocked. | List of commands | (empty) | The dxl.bypass permission still allows a player to perform commands. All /dxl commands are allowed by default. |
-| mustFinishOne |   | List of dungeons |   |   |
-| mustFinishAll |   | List of dungeons |   |   |
+| mustFinishOne | The dungeons of which one must be finished to start this dungeon. | List of dungeons |   |   |
+| mustFinishAll | The dungeons of which all must be finished to start this dungeon. | List of dungeons |   |   |
 | timeLastPlayed |   | Integer |   |   |
-| requirements |   | Map of requirements |   |   |
-| keepInventoryOnEnter |   | Boolean |   |   |
-| keepInventoryOnDeath |   | Boolean |   |   |
-| keepInventoryOnFinish |   | Boolean |   |   |
-| keepInventoryOnEscape |   | Boolean |   |   |
-| breakBlocks |   | Boolean |   |   |
-| breakPlacedBlocks |   | Boolean |   |   |
-| breakWhitelist |   | Map of materials to break and tools to use to do so |   | Keep the value list empty to allow any tool. |
-| damageProtectedEntities |   | List of entities |   |   |
-| interactionProtectedEntities |   | List of entities |   |   |
-| placeBlocks |   | Boolean |   |   |
-| placeWhitelist |   | List of materials |   |   |
-| initialLives |   | Integer |   |   |
-| initialGroupLives |   | Integer |   |   |
-| message |   | Map of ID Integers and message Strings |   |   |
-| secureObjects |   | List of materials |   |   |
-| gamePermissions |   | List of permission Strings |   |   |
-| title |   | Title data |   |   |
-| rain |   | Boolean |   |   |
-| thunder |   | Boolean |   |   |
-| time |   | Integer |   |   |
+| requirements | The requirements to start this dungeon. | Map of requirements |   |   |
+| keepInventoryOnEnter | If the inventory shall be kept when the player enters the dungeon. | Boolean |   |   |
+| keepInventoryOnDeath | If the inventory shall be kept when the player dies. | Boolean |   |   |
+| keepInventoryOnFinish | If the inventory shall be kept when the player finishs the dungeon. | Boolean |   |   |
+| keepInventoryOnEscape | If the inventory shall be kept when the player escapes through a sign, command, losing the last life or anything else without finishing the dungeon. | Boolean |   |   |
+| breakBlocks | If blocks may be broken. | Boolean |   |   |
+| breakPlacedBlocks | If blocks that have been placed by players may be broken. | Boolean |   |   |
+| breakWhitelist | Blocks that may be broken with or without specific tools. | Map of materials to break and tools to use to do so |   | Keep the value list empty to allow any tool. |
+| damageProtectedEntities | Entities that may not be damaged. | List of entities |   |   |
+| interactionProtectedEntities | Entities that players may not interact with. | List of entities |   |   |
+| placeBlocks | If blocks may be placed. | Boolean |   |   |
+| placeWhitelist | Blocks that may be placed. | List of materials |   |   |
+| initialLives | Initial per player lives. | Integer |   |   |
+| initialGroupLives | Initial per group lives. | Integer |   |   |
+| message | Messages that can be sent in the dungeon. | Map of ID Integers and message Strings |   |   |
+| secureObjects | Items that are given to other group members if the player who has them leaves. | List of materials |   |   |
+| gamePermissions | Permission nodes players have only in the dungeon. | List of permission Strings |   |   |
+| title | The title that shows when the game begins. | Title data |   |   |
+| rain | Enforces permanent downfall. | Boolean |   |   |
+| thunder | Enforces permanent thunder. | Boolean |   |   |
+| time | Timer to finish the dungeon. | Integer |   |   |
 
 * Boolean: "true" or "false"
 * Integer: Numeric value; no decimals
