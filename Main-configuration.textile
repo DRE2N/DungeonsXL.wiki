@@ -73,7 +73,7 @@ secureMode:
     dropItems: false
 
     # A list of commands that may be used while in edit mode. /dxl commands can always be used.
-    editCommandWhiteList:
+    editCommandWhitelist:
       - help
       - version
 
