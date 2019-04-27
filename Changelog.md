@@ -36,6 +36,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
 
+### 0.17.8
+* Updated to Minecraft 1.14
+* Improved group disbanding message
+
 # History
 ## Beta
 ### 0.17.7
