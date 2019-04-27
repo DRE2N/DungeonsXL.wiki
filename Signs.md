@@ -414,6 +414,8 @@ Transforms into a clickable sign:
 
 ### Wave
 
+**This feature is subject to change and not supported!**
+
 ![Wave Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Wave.png)
 
 Marks the beginning of a new mob wave. When a new wave starts, all triggered mob spawn points will spawn their mobs once again.
@@ -636,6 +638,8 @@ The sign will be triggered when the mob "Boss" is killed. The name of the mob ma
 
 ### [W]ave
 
+**This feature is subject to change and not supported!**
+
 ![Wave Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/WaveTrigger.png)
 
 The sign will be triggered when all mobs in the game world are killed. The amount of mobs to to kill can be lowered through the multiplier: While 100/100 mobs have to be killed if the trigger is "W 1", just 95/100 mobs have to be killed if it is "W 0.95".
@@ -643,6 +647,8 @@ The sign will be triggered when all mobs in the game world are killed. The amoun
 ***
 
 ### [P]rogress
+
+**This feature is subject to change and not supported!**
 
 ![Progress Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/ProgressTrigger.png)
 
