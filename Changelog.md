@@ -37,7 +37,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
 
 ### 0.17.8
-* Updated to Minecraft 1.14
+* [Fixed script sign behavior](../issues/443), [also](../issues/563)
 * Improved group disbanding message
 
 # History
