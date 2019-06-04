@@ -16,7 +16,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Global placeholder system](../issues/537)
 
 ## Beta
-### 0.17.x / 0.18.x / [0.19.x](../milestone/11)
+### 0.18.x / [0.19.x](../milestone/11)
 * Bugfixes:
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/542)
   - [ ] [Fixed finishing dungeons](../issues/216)
@@ -29,6 +29,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### [0.18](../milestone/13)
 * New features:
+  - [ ] Updated to Minecraft 1.14.2
   - [ ] [Overhauled trigger system](../issues/452)
   - [ ] [Group adapter API](../issues/91)
   - [ ] [BetonQuests / Quests integration](../issues/5)
@@ -36,12 +37,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
 
+# History
+## Beta
 ### 0.17.8
 * [Fixed script sign behavior](../issues/443), [also](../issues/563)
 * Improved group disbanding message
 
-# History
-## Beta
 ### 0.17.7
 * Fixed door signs in 1.13+
 
