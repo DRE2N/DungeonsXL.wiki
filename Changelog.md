@@ -36,6 +36,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
+* Removed features:
+  * Everything related to chunk loading
 
 # History
 ## Beta
