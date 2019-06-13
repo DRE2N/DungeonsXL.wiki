@@ -28,8 +28,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [New mob wave system](../issues/383)
 
 ### [0.18](../milestone/13)
+* Changes:
+  - [x] Switched GUI library to Vignette
 * New features:
-  - [ ] Updated to Minecraft 1.14.2
+  - [ ] API module
+  - [x] Updated to Minecraft 1.14.2
   - [ ] [Overhauled trigger system](../issues/452)
   - [ ] [Group adapter API](../issues/91)
   - [ ] [BetonQuests / Quests integration](../issues/5)
