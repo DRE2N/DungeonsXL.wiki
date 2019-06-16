@@ -6,7 +6,7 @@ Some tips:
 * (Ignore this if you do not work with multi floor dungeons) The value priority of floor configuration game rules is relatively high. default values from the dungeon script will be overriden, but override values from the dungeon script will override the floor configuration values.
 
 ```
-# Floor configuration of DungeonsXL (config.yml in DungeonsXL/map/%mapName% folder)
+# Floor configuration of DungeonsXL (config.yml in DungeonsXL/maps/%mapName% folder)
 
 #########################
 # MAP SPECIFIC SETTINGS #
