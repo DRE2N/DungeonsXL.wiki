@@ -45,6 +45,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Switched GUI library to Vignette
   * New legacy support system
   * Code improvements and modernizations for 1.13 and 1.14
+  * Rewrote keepInventoryOnDeath implementation 
 * Bugfixes:
   * Fixed worlds being loaded twice at the same time (1.14)
   * Fixed resetting experience statistics instead of actual EXP after entering dungeon
