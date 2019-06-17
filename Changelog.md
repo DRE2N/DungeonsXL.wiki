@@ -47,6 +47,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Code improvements and modernizations for 1.13 and 1.14
 * Bugfixes:
   * Fixed worlds being loaded twice at the same time (1.14)
+  * Fixed resetting experience statistics instead of actual EXP after entering dungeon
+  * Fixed EXP loss after dying in a dungeon with keepInventoryOnDeath: true
 * Removed features:
   * Everything related to chunk loading
 
