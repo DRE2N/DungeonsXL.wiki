@@ -49,6 +49,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Fixed worlds being loaded twice at the same time (1.14)
   * Fixed resetting experience statistics instead of actual EXP after entering dungeon
   * [Fixed EXP loss after dying in a dungeon with keepInventoryOnDeath: true](../issues/579)
+  * [Fixed that end signs didn't work when the player quit the server while being in a dungeon before](../issues/594)
 * Removed features:
   * Everything related to chunk loading
 
