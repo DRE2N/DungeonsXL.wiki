@@ -21,7 +21,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/542)
   - [ ] [Fixed finishing dungeons](../issues/216)
   - [ ] [Fixed wrong spawn locations](../issues/304)
-  - [ ] [Fixed "An unrecognized junk instance (DXL_Game_*) has been found, but could not be deleted." bug](../issues/506)
 
 ### [0.19](../milestone/14)
 * New features:
@@ -54,6 +53,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed EXP loss after dying in a dungeon with keepInventoryOnDeath: true](../issues/579)
   * [Fixed that end signs didn't work when the player quit the server while being in a dungeon before](../issues/594)
   * [Fixed that use item triggers didn't work when a block was touched directly](../issues/593)
+  * [Fixed bug where old game instances were kept in memory and only deleted on startup](../issues/506)
 * Removed features:
   * Everything related to chunk loading
 
