@@ -32,6 +32,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Updated to Minecraft 1.14.2
   - [x] World loading performance improvements
   - [x] Improved directions util (support for e.g. NNE for north-northeast)
+  - [x] Support for BossShopPro
   - [ ] API module
   - [ ] [Overhauled trigger system](../issues/452)
   - [ ] [Group adapter API](../issues/91)
