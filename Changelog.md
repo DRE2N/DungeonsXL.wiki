@@ -46,6 +46,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * New legacy support system
   * Code improvements and modernizations for 1.13 and 1.14
   * Rewrote keepInventoryOnDeath implementation 
+  * [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
 * Bugfixes:
   * Fixed worlds being loaded twice at the same time (1.14)
   * Fixed resetting experience statistics instead of actual EXP after entering dungeon
