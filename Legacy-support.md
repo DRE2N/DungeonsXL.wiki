@@ -5,9 +5,10 @@ If you use DungeonsXL with an older version than the latest, note that these fea
   * Health
   * Collidability
   * Invulnerability
+
 Players who obtain or lose these states in a dungeon / the main world will not get the old state back upon leaving / entering the dungeon.
 
-DungeonsXL is programmed with older versions in mind, but only tested with the latest version of CraftBukkit. If you encounter any issues running an older version, please report them.
+DungeonsXL is programmed with older versions in mind, but only tested with the latest version of Spigot. If you encounter any issues running an older version, please report them.
 
 ## Updating
 As DungeonsXL is still in Beta, it is possible that some aspects of it change during the ongoing development. This is a list of features that have been removed or replaced:
