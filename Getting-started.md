@@ -67,6 +67,8 @@ A correct sign / portal setup should look similar to this:
 
 ![Enter with a portal](http://feuerstern.bplaced.net/ressourcen/DXLSigns/EnterPortal.png)
 
+To remove a portal or global sign, use _/dxl break_.
+
 ### Command
 A game can also be started with the _/dxl play_ command. This is the easiest way to test your dungeons. Groups can be set up with the _/dxl group_ command. Make sure to give players the correct permissions if you want to use this feature - by default, they are disabled.
 
