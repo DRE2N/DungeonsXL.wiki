@@ -28,7 +28,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### [0.18](../milestone/13)
 * New features:
-  - [x] Updated to Minecraft 1.14.2
+  - [x] Updated to Minecraft 1.14.4
   - [x] World loading performance improvements
   - [x] Improved directions util (support for e.g. NNE for north-northeast)
   - [x] Support for BossShopPro
