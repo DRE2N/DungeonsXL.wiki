@@ -35,7 +35,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] API module
   - [ ] [Overhauled trigger system](../issues/452)
   - [ ] [Group adapter API](../issues/91)
-  - [ ] [BetonQuests / Quests integration](../issues/5)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
