@@ -39,6 +39,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
+  - [ ] Built-in command signs
 * Changes:
   * DungeonsXL now depends on the Spigot API, not Bukkit
   * Updated to Commons 6
