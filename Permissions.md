@@ -10,9 +10,7 @@
 | dxl.dispenser | Allows to use dispensers in a dungeon. | OP |
 | dxl.enderchest | Allows to use ender chests in a dungeon. | OP |
 | dxl.cmdedit | Allows to use commands while in dungeon. | OP |
-
-These nodes contain other nodes:
-
+|  | **The following nodes don't allow anything themselves but contain other permissions:** |
 | dxl.halfplayer | CHAT, ESCAPE, GAME, HELP, JOIN, LEAVE, LIVES, MAIN | true |
 | dxl.fullplayer | halfplayer, GROUP | OP |
 | dxl.halfeditor | ESCAPE, LIST, MESSAGE, SAVE | OP |
