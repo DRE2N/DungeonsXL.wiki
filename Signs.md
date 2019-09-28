@@ -189,12 +189,12 @@ This sign requires [CommandsXL](https://github.com/DRE2N/CommandsXL). It execute
 
 Creates a mob spawn point. Note that the old MythicMobs and ExternalMob signs have been merged with mob signs.
 
-<table>
+<table>F
   <tr>
     <td>1</td><th>[Mob]</th><td></td>
   </tr>
   <tr>
-    <td>2</td><th>Type</th><td>The type of the Mob. You can use custom mobs from the floor config.
+    <td>2</td><th>Type</th><td>The type of the Mob. You can use custom mobs from scripts.
   <tr>
   <td>3</td><th>delay,amount(,provider)</th><td>The delay determines how many seconds it takes for the next mob to spawn and the amount how many mobs are spawned altogether. The third, optional parameter specifies which external mob provider will be used.</td>
   </tr>
