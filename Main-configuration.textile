@@ -36,11 +36,13 @@ tutorial:
 # The custom external mob providers should work with the mob sign and the M trigger.
 # The mobs spawned by a custom external mob provider should be recognized by the kill counter (/dxl game).
 externalMobProviders:
-    # providerTag: spawn command
-    # "%%"indicate placeholders
+    # The value to the left of the ":" is the shortcut to put on the sign,
+    # like e.g. "MM" for MythicMobs, which is built in.
+    # The value to the right of the ":" is the command the plugin uses to spawn mobs.
+    # "%%"indicate placeholders.
     XY: custommobplugin spawnmob %mob% %world% %x% %y% %z%
     # Some mob plugins for some reason forbid decimals. 
-    # In such a case, use the block placeholders instead.
+    # In such a case, use the block coordinate placeholders instead.
     YZ: othermobplugin summon %mob% %world% %block_x% %block_y% %block_z%
 
 # The maximum amount of games that may run at once.
