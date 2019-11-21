@@ -31,18 +31,18 @@ If no values are set, DXL will use its internal default values.
 |---|---|---|---|---|
 | isLobbyDisabled | If the Lobby is disabled. | Boolean | false | Works only with singleplayer dungeons without classes. |
 | timeUntilKickOfflinePlayer | The time in seconds until a player who left the game gets kicked from the dungeon. | Integer | 0 (= instant) | -1 = never |
-| timeToNextPlayAfterStart | The time in hours until a player can play this dungeon again after starting it. | Integer |   |  |
-| timeToNextPlayAfterFinish | The time in hours until a player can play this dungeon again after finishing it. | Integer |   |  |
-| timeToNextLoot | The time in hours until a player can get loot from this dungeon again. | Integer |   |   |
-| timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer |   |   |
-| timeToFinish | The time to finish the dungeon in seconds. If the group has no time left, the players get kicked. | Integer |   |   |
+| timeToNextPlayAfterStart | The time in hours until a player can play this dungeon again after starting it. | Integer | 0 |  |
+| timeToNextPlayAfterFinish | The time in hours until a player can play this dungeon again after finishing it. | Integer | 0 |  |
+| timeToNextLoot | The time in hours until a player can get loot from this dungeon again. | Integer | 0 |   |
+| timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer | 10 |   |
+| timeToFinish | The time to finish the dungeon in seconds. If the group has no time left, the players get kicked. | Integer | -1 | -1 = no time limit |
 | gameMode | Vanilla game mode. | "ADVENTURE", "CREATIVE", "SPECTATOR" or "SURVIVAL" | SURVIVAL |   |
 | fly | If players may fly. | Boolean | false |   |
-| playerVersusPlayer | If players in general may hurt each other. | Boolean |   |   |
-| friendlyFire | If players in the same group may hurt each other. | Boolean |   |   |
+| playerVersusPlayer | If players in general may hurt each other. | Boolean | false |   |
+| friendlyFire | If players in the same group may hurt each other. | Boolean | false |   |
 | gameCommandWhitelist | Commands that are not to be blocked. | List of commands | (empty) | The dxl.bypass permission still allows a player to perform commands. All /dxl commands are allowed by default. |
-| mustFinishOne | The dungeons of which one must be finished to start this dungeon. | List of dungeons |   |   |
-| mustFinishAll | The dungeons of which all must be finished to start this dungeon. | List of dungeons |   |   |
+| mustFinishOne | The dungeons of which one must be finished to start this dungeon. | List of dungeons | null | null = none |
+| mustFinishAll | The dungeons of which all must be finished to start this dungeon. | List of dungeons | null | null = none |
 | timeLastPlayed |   | Integer |   |   |
 | requirements | The requirements to start this dungeon. | Map of requirements |   |   |
 | keepInventoryOnEnter | If the inventory shall be kept when the player enters the dungeon. | Boolean |   |   |
