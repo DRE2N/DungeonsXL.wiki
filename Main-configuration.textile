@@ -43,7 +43,7 @@ externalMobProviders:
     XY: custommobplugin spawnmob %mob% %world% %x% %y% %z%
     # Some mob plugins for some reason forbid decimals. 
     # In such a case, use the block coordinate placeholders instead.
-    YZ: othermobplugin summon %mob% %world% %block_x% %block_y% %block_z%
+    YZ: otherplugincommand summon %mob% %world% %block_x% %block_y% %block_z%
 
 # The maximum amount of games that may run at once.
 # Useful to prevent overloading.
