@@ -3,13 +3,13 @@ Note that this is an **EXAMPLE FILE**. You can't just grab it and assume that it
 This file is to be named _config.yml_ and should be placed in the _DungeonsXL/maps/%mapName%_ directory.
 
 Some tips:
-* For clearness, better create a new file and **add just the values you need.** Most of them behave like you expect them to by default (see: "game-rules#rules":game-rules#rules) and can be left out.
+* For clearness, better create a new file and **add just the values you need.** Most of them behave like you expect them to by default (see: [game-rules#rules](game-rules#rules)) and can be left out.
 * In case you're confused because you do not find a config.yml file in your map folder: This is intended because a map does not necessarily need a config file. The values can also be fetched from the "dungeon configuration":dungeon-configuration, which is more convenient if a dungeon has multiple floors with the same rules, or from the "main configuration":main-configuration, which might be more convenient if the game is very simple or for testing / building purposes.
 * (Ignore this if you do not work with multi floor dungeons) The value priority of floor configuration game rules is relatively high. default values from the dungeon script will be overriden, but override values from the dungeon script will override the floor configuration values.
-* Use "yamllint.com":http://yamllint.com to ensure your config is syntactically correct. Take care of indents.
+* Use http://yamllint.com to ensure your config is syntactically correct. Take care of indents.
 
 ## Map specific settings
-These values are map specific settings. They don't work as game rules, can't be used in "dungeon configurations":dungeon-configuration or the main config and thus aren't inherited.
+These values are map specific settings. They don't work as game rules, can't be used in [dungeon configurations](dungeon-configuration) or the main config and thus aren't inherited.
 
 ```
 #########################
