@@ -31,9 +31,6 @@ invitedPlayers:
 ##############
 # GAME RULES #
 ##############
-# You can force a game type sothat the game type defined by a ready sign gets overriden.
-forcedGameType: DEFAULT
-
 # If the Lobby is disabled. This applies only to Dungeons that have to be solved
 # alone and where there are no classes to choose from.
 isLobbyDisabled: false
