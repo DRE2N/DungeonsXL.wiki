@@ -8,13 +8,13 @@ If you intend to create a single floor dungeon, ignore this page. Dungeon config
 # DungeonsXL/scripts/dungeons/ folder)
 
 # The first floor the players enter.
-# Needs at least lobby, ready, start and floor signs.
+# Needs at least lobby, ready, start and end signs.
 startFloor: MyDungeon_floor_01
 # The last floor the players enter.
 # Needs at least start and end signs.
 endFloor: MyDungeon_floor_12
 # A list of all other floors in the dungeon.
-# Needs at least lobby, ready, start and floor signs.
+# Needs at least start and end signs.
 floors:
   - MyDungeon_floor_02
   - MyDungeon_floor_03
