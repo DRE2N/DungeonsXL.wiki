@@ -21,9 +21,6 @@ These values are map specific settings. They don't work as game rules, can't be 
 # If this setting is left out (or if no floor config is used at all), NORMAL will be used.
 worldEnvironment: THE_END
 
-# You can force a game type sothat the game type defined by a ready sign gets overriden.
-forcedGameType: DEFAULT
-
 # Players who can edit the dungeon (/dxl invite)
 # You my add both UUIDs and names.
 invitedPlayers:
@@ -34,6 +31,8 @@ invitedPlayers:
 ##############
 # GAME RULES #
 ##############
+# You can force a game type sothat the game type defined by a ready sign gets overriden.
+forcedGameType: DEFAULT
 
 # If the Lobby is disabled. This applies only to Dungeons that have to be solved
 # alone and where there are no classes to choose from.
