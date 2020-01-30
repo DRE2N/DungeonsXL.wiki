@@ -25,6 +25,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### [0.19](../milestone/14)
 * New features:
   - [ ] [New mob wave system](../issues/383)
+  - [ ] [Overhauled trigger system](../issues/452)
 
 ### [0.18](../milestone/13)
 * New features:
@@ -33,7 +34,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Improved directions util (support for e.g. NNE for north-northeast)
   - [x] Support for BossShopPro
   - [ ] API module
-  - [ ] [Overhauled trigger system](../issues/452)
   - [ ] [Group adapter API](../issues/91)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
@@ -47,6 +47,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Code improvements and modernizations for 1.13 and 1.14
   * Rewrote keepInventoryOnDeath implementation 
   * [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
+  - [ ] Game rules are now "dungeon rules" which means they are known before the game is initialized
+* Removed features:
+  * Game types
 * Bugfixes:
   * Fixed worlds being loaded twice at the same time (1.14)
   * Fixed resetting experience statistics instead of actual EXP after entering dungeon
