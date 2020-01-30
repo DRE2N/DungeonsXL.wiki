@@ -12,7 +12,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * [FactionsXL](../issues/129)
   * Caliburn 1.0
   * Implement unimplemented events
-  * [Configurable Game type system](../issues/518)
   * [Global placeholder system](../issues/537)
 
 ## Beta
@@ -35,6 +34,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Support for BossShopPro
   - [ ] API module
   - [ ] [Group adapter API](../issues/91)
+  - [ ] [Configurable Game type system](../issues/518)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
   - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
