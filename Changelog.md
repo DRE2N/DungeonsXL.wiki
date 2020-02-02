@@ -10,9 +10,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * New features:
   * Integrations:
     * [FactionsXL](../issues/129)
-  * Caliburn 1.0
-  * Implement unimplemented events
   * [Global placeholder system](../issues/537)
+  * ["Spectator" implementation of DInstancePlayer](../issues/429)
 
 ## Beta
 ### 0.18.x / [0.19.x](../milestone/11)
@@ -28,7 +27,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### [0.18](../milestone/13)
 * New features:
-  - [x] Updated to Minecraft 1.14.4
+  - [ ] Updated to Caliburn 1.0 (improved item serialization system)
+  - [x] Updated to DRECommons 6.1.1
+  - [x] Updated to Spigot 1.15.2
   - [x] World loading performance improvements
   - [x] Improved directions util (support for e.g. NNE for north-northeast)
   - [x] Support for BossShopPro
@@ -37,14 +38,13 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] [Configurable Game type system](../issues/518)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
-  - [ ] ["Spectator" implementation of DInstancePlayer](../issues/429)
   - [ ] Built-in command signs
 * Changes:
   * DungeonsXL now depends on the Spigot API, not Bukkit
   * Updated to Commons 6
   * Switched GUI library to Vignette
   * New legacy support system
-  * Code improvements and modernizations for 1.13 and 1.14
+  * Code improvements and modernizations for 1.13-1.15
   * Rewrote keepInventoryOnDeath implementation 
   * [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
   - [ ] Game rules are now "dungeon rules" which means they are known before the game is initialized
@@ -57,8 +57,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed that end signs didn't work when the player quit the server while being in a dungeon before](../issues/594)
   * [Fixed that use item triggers didn't work when a block was touched directly](../issues/593)
   * [Fixed bug where old game instances were kept in memory and only deleted on startup](../issues/506)
+  * [Fixed keepInventoryOnDeath duplicating items in 1.14+](../issues/647)
 * Removed features:
   * Everything related to chunk loading
+  * Game type parameter on ready signs
 
 # History
 ## Beta
