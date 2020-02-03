@@ -267,13 +267,15 @@ Allows placing of Blocks on this position.
     <td>2</td><th>BlockID</th><td>[Optional] The Block ID of the Block, that can be placed here</td>
   </tr>
   <tr>
-  <td>3</td><th>?</th><td>[Optional] The Side of the Block, to that the Block can be placed?</td>
+  <td>3</td><th>Further arguments:</th><td>[Optional] The Side of the Block, to that the block can be placed like on a compass and fired sign triggers (e.g. "N,NNE,1")</td>
   </tr>
   <td>4</td><th></th><td></td>
   </tr>
 </table>
 
 ***
+
+The fired sign trigger works like a [trigger sign](#trigger), so the argument "[anything],1" fires a sign with the trigger "T1".
 
 ### Checkpoint
 
