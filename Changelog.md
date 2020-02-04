@@ -38,6 +38,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] Built-in command signs
   - [x] Official support for French and German language
   - [x] Place signs now take a numeric parameter that fires a sign trigger with it as the ID when the block is placed
+  - [x] [All containers can now be dungeon chests](../issues/666)
 * Changes:
   * DungeonsXL now depends on the Spigot API, not Bukkit
   * Updated to Commons 6.1.1
