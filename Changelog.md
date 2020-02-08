@@ -40,27 +40,25 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Place signs now take a numeric parameter that fires a sign trigger with it as the ID when the block is placed
   - [x] [All containers can now be dungeon chests](../issues/666)
 * Changes:
-  * DungeonsXL now depends on the Spigot API, not Bukkit
-  * Updated to Commons 6.1.2
+  - [x] DungeonsXL now depends on the Spigot API, not Bukkit
+  - [x] Updated to Commons 6.1.2
   - [ ] Updated to Caliburn 1.0 (improved item serialization system)
-  * Switched GUI library to Vignette
-  * New legacy support system
-  * Code improvements and modernizations for 1.13-1.15
-  * [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
+  - [x] Switched GUI library to Vignette
+  - [x] New legacy support system
+  - [x] Code improvements and modernizations for 1.13-1.15
+  - [x] [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
   - [ ] Game rules are now "dungeon rules" which means they are known before the game is initialized
-* Removed features:
-  * Game types
 * Bugfixes:
-  * Fixed worlds being loaded twice at the same time (1.14)
-  * Fixed resetting experience statistics instead of actual EXP after entering dungeon
-  * [Fixed EXP loss after dying in a dungeon with keepInventoryOnDeath: true](../issues/579)
-  * [Fixed that end signs didn't work when the player quit the server while being in a dungeon before](../issues/594)
-  * [Fixed that use item triggers didn't work when a block was touched directly](../issues/593)
-  * [Fixed bug where old game instances were kept in memory and only deleted on startup](../issues/506)
-  * [Fixed keepInventoryOnDeath duplicating items in 1.14+](../issues/647)
+  - [x] Fixed worlds being loaded twice at the same time (1.14)
+  - [x] Fixed resetting experience statistics instead of actual EXP after entering dungeon
+  - [x] [Fixed EXP loss after dying in a dungeon with keepInventoryOnDeath: true](../issues/579)
+  - [x] [Fixed that end signs didn't work when the player quit the server while being in a dungeon before](../issues/594)
+  - [x] [Fixed that use item triggers didn't work when a block was touched directly](../issues/593)
+  - [x] [Fixed bug where old game instances were kept in memory and only deleted on startup](../issues/506)
+  - [x] [Fixed keepInventoryOnDeath duplicating items in 1.14+](../issues/647)
 * Removed features:
-  * Everything related to chunk loading
-  * Game type parameter on ready signs
+  - [x] Everything related to chunk loading
+  - [ ] Game types and game type parameter on ready signs
 
 # History
 ## Beta
