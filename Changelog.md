@@ -31,7 +31,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Improved directions util (support for e.g. NNE for north-northeast)
   - [x] Support for BossShopPro
   - [ ] API module
-  - [ ] [Group adapter API](../issues/91)
+    - [ ] Game rule API
+    - [ ] [Group adapter API](../issues/91)
   - [ ] [Configurable Game type system](../issues/518)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
