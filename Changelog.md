@@ -42,6 +42,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Changes:
   - [x] DungeonsXL now depends on the Spigot API, not Bukkit
   - [x] Updated to Commons 6.1.2
+  - [x] New language file system
   - [ ] Updated to Caliburn 1.0 (improved item serialization system)
   - [x] Switched GUI library to Vignette
   - [x] New legacy support system
