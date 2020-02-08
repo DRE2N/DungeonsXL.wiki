@@ -41,7 +41,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [All containers can now be dungeon chests](../issues/666)
 * Changes:
   * DungeonsXL now depends on the Spigot API, not Bukkit
-  * Updated to Commons 6.1.1
+  * Updated to Commons 6.1.2
   - [ ] Updated to Caliburn 1.0 (improved item serialization system)
   * Switched GUI library to Vignette
   * New legacy support system
