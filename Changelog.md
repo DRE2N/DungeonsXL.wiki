@@ -31,7 +31,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Improved directions util (support for e.g. NNE for north-northeast)
   - [x] Support for BossShopPro
   - [ ] API module
+    - [ ] Event system
     - [ ] Game rule API
+    - [ ] New sign system and API
     - [ ] [Group adapter API](../issues/91)
   - [ ] [Configurable Game type system](../issues/518)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
@@ -50,6 +52,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Code improvements and modernizations for 1.13-1.15
   - [x] [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
   - [ ] Game rules are now "dungeon rules" which means they are known before the game is initialized
+* Removed features:
+  - [x] Everything related to chunk loading
+  - [ ] Game types and game type parameter on ready signs
 * Bugfixes:
   - [x] Fixed worlds being loaded twice at the same time (1.14)
   - [x] Fixed resetting experience statistics instead of actual EXP after entering dungeon
@@ -58,9 +63,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed that use item triggers didn't work when a block was touched directly](../issues/593)
   - [x] [Fixed bug where old game instances were kept in memory and only deleted on startup](../issues/506)
   - [x] [Fixed keepInventoryOnDeath duplicating items in 1.14+](../issues/647)
-* Removed features:
-  - [x] Everything related to chunk loading
-  - [ ] Game types and game type parameter on ready signs
 
 # History
 ## Beta
