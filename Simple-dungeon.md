@@ -17,7 +17,7 @@ The lobby spawn position is marked with a [lobby](signs#lobby) sign. The sign wh
 _TODO: IMAGE_
 
 ## The game
-Now that our lobby is created, let us focus on the game part. The game part is where the players actually play whatever you have built. When all players click at the ready sign, they are teleported to the position of the [start](signs#start) sign and all remaining signs - like mob spawners - get initialized. The game part finishs with an [end](signs#end) sign that has its own built-in interact trigger if nothing is specified just like the ready sign.
+Now that our lobby is created, let us focus on the game part. The game part is where the players actually play whatever you have built. When all players click the ready sign, they are teleported to the position of the [start](signs#start) sign and all remaining signs - like mob spawners - get initialized. The game part finishs with an [end](signs#end) sign that has its own built-in interact trigger if nothing is specified just like the ready sign.
 
 _TODO: IMAGE_
 
