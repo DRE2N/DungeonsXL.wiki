@@ -51,6 +51,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] New legacy support system
   - [x] Code improvements and modernizations for 1.13-1.15
   - [x] [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
+  - [x] Renamed "timeLastPlayed" to "timeLastPlayedRequiredDungeons"
   - [ ] Game rules are now "dungeon rules" which means they are known before the game is initialized
 * Removed features:
   - [x] Everything related to chunk loading
