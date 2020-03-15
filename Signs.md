@@ -189,7 +189,7 @@ This sign requires [CommandsXL](https://github.com/DRE2N/CommandsXL). It execute
 
 Creates a mob spawn point. Note that the old MythicMobs and ExternalMob signs have been merged with mob signs.
 
-<table>F
+<table>
   <tr>
     <td>1</td><th>[Mob]</th><td></td>
   </tr>
