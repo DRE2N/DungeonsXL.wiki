@@ -54,8 +54,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
   - [x] Renamed "timeLastPlayed" to "timeLastPlayedRequiredDungeons"
   - [x] Game rules are now "dungeon rules" which means they are known before the game is initialized
-  - [ ] Message and similar signs are now initialized when the world loads instead of when the game starts
-  - [ ] Signs similar to the message sign now take their text from the same game rule as message signs
+  - [x] Message and similar signs are now initialized when the world loads instead of when the game starts
+  - [x] Signs similar to the message sign now take their text from the same game rule as message signs
 * Removed features:
   - [x] Everything related to chunk loading
   - [x] Game types and game type parameter on ready signs
