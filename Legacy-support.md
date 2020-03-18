@@ -8,6 +8,8 @@ If you use DungeonsXL with an older version than the latest, note that these fea
 
 Players who obtain or lose these states in a dungeon / the main world will not get the old state back upon leaving / entering the dungeon.
 
+Other containers can only be reward or dungeon chests in Minecraft 1.12.1 and higher.
+
 DungeonsXL is programmed with older versions in mind, but only tested with the latest version of Spigot. If you encounter any issues running an older version, please report them.
 
 ## Updating
