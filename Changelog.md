@@ -32,8 +32,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Support for BossShopPro
   - [ ] API module
     - [ ] Event system
-    - [ ] Game rule API
-    - [ ] New sign system and API
+    - [x] Game rule API
+    - [x] New sign system and API
     - [ ] [Group adapter API](../issues/91)
   - [ ] [Configurable Game type system](../issues/518)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
@@ -42,6 +42,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Official support for French and German language
   - [x] Place signs now take a numeric parameter that fires a sign trigger with it as the ID when the block is placed
   - [x] [All containers can now be dungeon chests](../issues/666)
+  - [x] gameGoal game rule
 * Changes:
   - [x] DungeonsXL now depends on the Spigot API, not Bukkit
   - [x] Updated to Commons 6.1.3
@@ -57,7 +58,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [ ] Signs similar to the message sign now take their text from the same game rule as message signs
 * Removed features:
   - [x] Everything related to chunk loading
-  - [ ] Game types and game type parameter on ready signs
+  - [x] Game types and game type parameter on ready signs
+  - [x] Old CommandsXL command signs
 * Bugfixes:
   - [x] Fixed worlds being loaded twice at the same time (1.14)
   - [x] Fixed resetting experience statistics instead of actual EXP after entering dungeon
