@@ -35,10 +35,6 @@ If no values are set, DXL will use its internal default values.
 ### Messages
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
-| isLobbyDisabled | If the Lobby is disabled. | Boolean | false | Works only with singleplayer dungeons without classes. |
-| timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer | 10 |   |
-
-
 | messages | Messages that can be sent in the dungeon. | Map of ID Integers and message Strings | Empty map | This can be set in edit mode with /dxl msg |
 | title | The title that shows when the game begins. | Title data | null (Strings) | If the game rule isn't used (=null), the name of the dungeon will be sent. |
 Title data:
@@ -100,7 +96,7 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | thunder | Enforces permanent thunder. | Boolean | null | null = Vanilla weather |
 | time | The world time in ticks. | Integer | null | null = Vanilla time |
 
-### Goal
+### Game type settings
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
 | gameMode | Vanilla game mode. | "ADVENTURE", "CREATIVE", "SPECTATOR" or "SURVIVAL" | SURVIVAL |   |
@@ -108,6 +104,12 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | initialScore | Score used for capture the flag and similar game types. | Integer | 3 |   |
 | scoreGoal | The amount of goals to score before the game ends. | Integer | -1 | -1 = not used |
 | timeToFinish | The time to finish the dungeon in seconds. If the group has no time left, the players get kicked. | Integer | -1 | -1 = no time limit |
+| timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer | 10 |   |
+
+### Lobby options
+| Name | Explanation | Possible values | Default value | Annotation |
+|---|---|---|---|---|
+| isLobbyDisabled | If the Lobby is disabled. | Boolean | false | Works only with singleplayer dungeons without classes. |
 
 * Boolean: "true" or "false"
 * Integer: Numeric value; no decimals
@@ -115,6 +117,3 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 * String: Text
 * List: A list of values
 * Map: A list of key / value pairs
-
-### Requirements
-_TO DO_
