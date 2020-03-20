@@ -30,14 +30,26 @@ If no values are set, DXL will use its internal default values.
 | timeUntilKickOfflinePlayer | The time in seconds until a player who left the game is kicked from the dungeon. | Integer | 0 (= instant) | -1 = never |
 | gameCommandWhitelist | Commands that are not to be blocked. | List of commands | (empty) | The dxl.bypass permission still allows a player to perform commands. All /dxl commands are allowed by default. |
 | gamePermissions | Permission nodes players have only in the dungeon. | List of permission nodes | empty list |   |
+| groupTagEnabled | If group name tags are used. | Boolean | false | Requires HolographicDisplays |
 
 ### Messages
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
 | isLobbyDisabled | If the Lobby is disabled. | Boolean | false | Works only with singleplayer dungeons without classes. |
+| timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer | 10 |   |
 
-| title | The title that shows when the game begins. | Title data | TO DO | TO DO |
+
 | messages | Messages that can be sent in the dungeon. | Map of ID Integers and message Strings | Empty map | This can be set in edit mode with /dxl msg |
+| title | The title that shows when the game begins. | Title data | null (Strings) | If the game rule isn't used (=null), the name of the dungeon will be sent. |
+Title data:
+These values set the sent messages:
+* title.title - String
+* title.subtitle - String
+* title.actionBar - String
+These values set for how many ticks the title is showed:
+* title.fadeIn - Integer (20)
+* title.show - Integer (60)
+* title.fadeOut - Integer (20)
 
 ### Requirements
 | Name | Explanation | Possible values | Default value | Annotation |
@@ -45,12 +57,13 @@ If no values are set, DXL will use its internal default values.
 | requirements | The requirements to start this dungeon. | List of requirements | Empty list | How exactly a requirement is represented in YAML is determined by its type or even by a custom reader. See [here](#requirements). |
 | timeToNextPlayAfterStart | The time in hours until a player can play this dungeon again after starting it. | Integer | 0 |  |
 | timeToNextPlayAfterFinish | The time in hours until a player can play this dungeon again after finishing it. | Integer | 0 |  |
-| timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer | 10 |   |
-| timeToFinish | The time to finish the dungeon in seconds. If the group has no time left, the players get kicked. | Integer | -1 | -1 = no time limit |
 | mustFinishOne | The dungeons of which one must be finished to start this dungeon. | List of dungeons | null | null = none |
 | mustFinishAll | The dungeons of which all must be finished to start this dungeon. | List of dungeons | null | null = none |
 | timeLastPlayedReqiredDungeons | Maximum time in hours since the dungeons specified by other rules were finished. | Integer | 0 | 0 = ignore |
 | timeToNextLoot | The time in hours until a player can get loot from this dungeon again. | Integer | 0 | This does not prevent the player from playing the game. He may still join the game and help others getting rewards, but won't get any himself. |
+
+### Rewards
+DungeonsXL currently does not use the rewards game rule internally. However, addons may use the API in order to add rewards through it.
 
 ### PvP
 | Name | Explanation | Possible values | Default value | Annotation |
@@ -94,6 +107,7 @@ If no values are set, DXL will use its internal default values.
 | gameGoal | Sets the goal of the game. | [Game goal](game-goal) | END |   |
 | initialScore | Score used for capture the flag and similar game types. | Integer | 3 |   |
 | scoreGoal | The amount of goals to score before the game ends. | Integer | -1 | -1 = not used |
+| timeToFinish | The time to finish the dungeon in seconds. If the group has no time left, the players get kicked. | Integer | -1 | -1 = no time limit |
 
 * Boolean: "true" or "false"
 * Integer: Numeric value; no decimals
