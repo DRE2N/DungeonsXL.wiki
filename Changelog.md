@@ -35,14 +35,13 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [x] Game rule API
     - [x] New sign system and API
     - [ ] [Group adapter API](../issues/91)
-  - [ ] [Configurable Game type system](../issues/518)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
   - [x] Built-in command signs
   - [x] Official support for French and German language
   - [x] Place signs now take a numeric parameter that fires a sign trigger with it as the ID when the block is placed
   - [x] [All containers can now be dungeon chests](../issues/666)
-  - [x] gameGoal game rule
+  - [x] [gameGoal game rule](../issues/518)
 * Changes:
   - [x] DungeonsXL now depends on the Spigot API, not Bukkit
   - [x] Updated to Commons 6.1.3
