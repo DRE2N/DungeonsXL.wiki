@@ -1,7 +1,7 @@
 ## Outdated Minecraft versions
 If you use DungeonsXL with an older version than the latest, note that these features might not work:
 
-* These things are not saved or modified by DungeonsXL in 1.8.8:
+* These things are not saved or modified by DungeonsXL in 1.8.x:
   * Health
   * Collidability
   * Invulnerability
