@@ -31,7 +31,6 @@ Alternatively, binaries can be downloaded manually [here](https://erethon.de/rep
 ## Hooking into DXL
 The main class of the API is the [DungeonsAPI](https://erethon.de/javadocs/dungeonsxl/de/erethon/dungeonsxl/api/DungeonsAPI.html) singleton.
 ```
-
 DungeonsAPI dxl;
 
 @Override
