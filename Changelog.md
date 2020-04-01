@@ -34,7 +34,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [ ] Event system
     - [x] Game rule API
     - [x] New sign system and API
-    - [ ] [Group adapter API](../issues/91)
+    - [x] [Group adapter API](../issues/91)
   - [ ] [Feature to block fire spread and melting of ice](../issues/348)
   - [ ] [Global dungeon access time frames](../issues/328)
   - [x] Built-in command signs
