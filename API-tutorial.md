@@ -34,7 +34,8 @@ The main class of the API is the [DungeonsAPI](https://erethon.de/javadocs/dunge
 
 DungeonsAPI dxl;
 
-void loadDungeonsAPI() {
+@Override
+public void onEnable() {
     if (!Bukkit.getPluginManager().isPluginEnabled("DungeonsXL")) return;
     dxl = (DungeonsAPI) Bukkit.getPluginManager().getPlugin("DungeonsXL");
 }
