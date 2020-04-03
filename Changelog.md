@@ -42,7 +42,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Place signs now take a numeric parameter that fires a sign trigger with it as the ID when the block is placed
   - [x] [All containers can now be dungeon chests](../issues/666)
   - [x] [gameGoal game rule](../issues/518)
-  - [x] Send an error message when a dungeon without a ready sign is played
+  - [x] [Send an error message when a dungeon without a ready sign is played](../issues/707)
 * Changes:
   - [x] DungeonsXL now depends on the Spigot API, not Bukkit
   - [x] Updated to Commons 6.1.3
