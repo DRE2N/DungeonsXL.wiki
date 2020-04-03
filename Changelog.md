@@ -70,6 +70,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed bug where old game instances were kept in memory and only deleted on startup](../issues/506)
   - [x] [Fixed keepInventoryOnDeath duplicating items in 1.14+](../issues/647)
   - [x] Improved script sign compatibility
+  - [x] [Fixed possible memory leak](../issues/746)
 
 # History
 ## Beta
