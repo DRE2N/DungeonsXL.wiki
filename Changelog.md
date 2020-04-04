@@ -6,7 +6,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [More pets](../issues/108)
 
 ## Release
-### [1.0](../milestones/Release%201.0) or earlier
+### Far future
 * New features:
   * Integrations:
     * [FactionsXL](../issues/129)
