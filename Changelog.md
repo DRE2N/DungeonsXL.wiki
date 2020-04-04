@@ -73,6 +73,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed keepInventoryOnDeath duplicating items in 1.14+](../issues/647)
   - [x] Improved script sign compatibility
   - [x] [Fixed possible memory leak](../issues/746)
+  - [x] [Block signs now work even if they are not placed on ground](../issues/604)
+  - [x] [Fixed that global signs couldn't load startIfElementsAtLeast from file](../issues/638)
 
 # History
 ## Beta
