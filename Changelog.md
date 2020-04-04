@@ -45,6 +45,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [x] [difficulty](../issues/621)
     - [ ] [Feature to block fire spread and melting of ice](../issues/348)
     - [ ] [Global dungeon access time frames](../issues/328)
+    - [ ] [deathScreen: Heals the player and copies him to the respawn location instead of actually killing him](../issues/734)
+    - [ ] [hunger](../issues/699)
+    - [ ] [escapeLocation and finishLocation: Sets the location where the player is teleported when he finishs or escapes from the dungeon](../issues/598)
+    - [ ] [command reward](../issues/694)
 * Changes:
   - [x] DungeonsXL now depends on the Spigot API, not Bukkit
   - [x] Updated to Commons 6.1.3
@@ -74,7 +78,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Improved script sign compatibility
   - [x] [Fixed possible memory leak](../issues/746)
   - [x] [Block signs now work even if they are not placed on ground](../issues/604)
-  - [x] [Fixed that global signs couldn't load startIfElementsAtLeast from file](../issues/638)
+  - [x] [Fixed that global signs couldn't load startIfElementsAtLeast from file](../issues/638), [also](../issues/683)
 
 # History
 ## Beta
