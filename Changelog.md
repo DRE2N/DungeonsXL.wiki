@@ -35,6 +35,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [x] Game rule API
     - [x] New sign system and API
     - [x] [Group adapter API](../issues/91)
+  - [ ] Parties integration
   - [x] Built-in command signs
   - [x] Official support for French and German language
   - [x] Place signs now take a numeric parameter that fires a sign trigger with it as the ID when the block is placed
