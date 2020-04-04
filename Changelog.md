@@ -50,6 +50,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [ ] [hunger](../issues/699)
     - [ ] [escapeLocation and finishLocation: Sets the location where the player is teleported when he finishs or escapes from the dungeon](../issues/598)
     - [ ] [command reward](../issues/694)
+    - [ ] [interactBlacklist: A list of items you can't use to interact with blocks, e.g. buckets to take fluids](../issues/536)
 * Changes:
   - [x] DungeonsXL now depends on the Spigot API, not Bukkit
   - [x] Updated to Commons 6.1.3
@@ -80,6 +81,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed possible memory leak](../issues/746)
   - [x] [Block signs now work even if they are not placed on ground](../issues/604)
   - [x] [Fixed that global signs couldn't load startIfElementsAtLeast from file](../issues/638), [also](../issues/683)
+  - [ ] [Once more: Portal rotation](../issues/668)
 
 # History
 ## Beta
