@@ -24,7 +24,7 @@ An inofficial traditional Chinese translation created by moontai0724 is availabl
 An inofficial Korean translation created by wysohn for DungeonsXL Beta 0.14.4 is available [here](../tree/translations/languages/korean.yml).
 
 ## Brazilian Portuguese
-An inoffical Brazilian Portuguese translation created by Edson-G for DungeonsXL Beta 0.17.7 is available [here]. If you'd like to contribute, please comment on [this issue](../issues/703)
+An inoffical Brazilian Portuguese translation created by Edson-G for DungeonsXL Beta 0.17.7 is available [here](../tree/translations/languages/brazilian_portuguese.yml). If you'd like to contribute, please comment on [this issue](../issues/703)
 
 ## Other languages
 > For reasons of maintenance and redacting, I cannot offer any official support for languages that I do not understand. If you'd like to share your language files, I'd gladly add them as inofficial translations. Please feel free to submit an issue!
