@@ -47,7 +47,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [ ] [Feature to block fire spread and melting of ice](../issues/348)
     - [ ] [Global dungeon access time frames](../issues/328)
     - [ ] [deathScreen: Heals the player and copies him to the respawn location instead of actually killing him](../issues/734)
-    - [ ] [hunger](../issues/699)
+    - [ ] [foodLevel](../issues/699)
     - [ ] [escapeLocation and finishLocation: Sets the location where the player is teleported when he finishs or escapes from the dungeon](../issues/598)
     - [ ] [command reward](../issues/694)
     - [ ] [interactBlacklist: A list of items you can't use to interact with blocks, e.g. buckets to take fluids](../issues/536)
