@@ -31,6 +31,7 @@ If no values are set, DXL will use its internal default values.
 | gameCommandWhitelist | Commands that are not to be blocked. | List of commands | (empty) | The dxl.bypass permission still allows a player to perform commands. All /dxl commands are allowed by default. |
 | gamePermissions | Permission nodes players have only in the dungeon. | List of permission nodes | empty list |   |
 | groupTagEnabled | If group name tags are used. | Boolean | false | Requires HolographicDisplays |
+| foodLevel | If food levels (hunger) are used. | Boolean | true |   |
 
 ### Messages
 | Name | Explanation | Possible values | Default value | Annotation |
@@ -70,6 +71,7 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | friendlyFire | If players in the same group may hurt each other. | Boolean | false |   |
 | initialLives | Initial per player lives. | Integer | -1 | Do not use this together with group lives. -1 = unlimited |
 | initialGroupLives | Initial per group lives. | Integer | -1 | Do not use this together with player lives. -1 = unlimited |
+| deathScreens | If disabled, players who lose all of their health are healed, teleported to their respawn point and their inventory and experience is dropped as if they actually died. This saves some performance and time. | Boolean | false |
 
 ### World and entity protection etc.
 | Name | Explanation | Possible values | Default value | Annotation |
@@ -102,6 +104,7 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
 | gameMode | Vanilla game mode. | "ADVENTURE", "CREATIVE", "SPECTATOR" or "SURVIVAL" | SURVIVAL |   |
+| difficulty | Vanilla difficulty. | "PEACEFUL", "EASY", "NORMAL" or "HARD" | NORMAL |   |
 | gameGoal | Sets the goal of the game. | [Game goal](game-goal) | END |   |
 | initialScore | Score used for capture the flag and similar game types. | Integer | 3 |   |
 | scoreGoal | The amount of goals to score before the game ends. | Integer | -1 | -1 = not used |
