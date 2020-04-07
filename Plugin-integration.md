@@ -59,6 +59,6 @@ As of v0.17.6, DungeonsXL supports the following placeholders:
 These plugins are not compatible with DungeonsXL:
 
 * Corpses
-* Plugins that allow to edit signs without breaking them
+* [Plugins that allow to edit signs without breaking them](../issues/475)
 
 In many cases, the issues can be resolved by limiting these plugins to the worlds where you need them with [PerWorldPlugins](http://dev.bukkit.org/bukkit-plugins/perworldplugins/).
