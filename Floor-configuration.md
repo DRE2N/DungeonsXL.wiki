@@ -162,7 +162,7 @@ initialLives: 3
 initialGroupLives: 5
 
 # Messages also to be created with /dxl msg
-message:
+messages:
   '1': Welcome to this dungeon!
   '2': Another message
 
