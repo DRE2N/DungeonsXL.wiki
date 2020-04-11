@@ -87,6 +87,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Once more: Portal rotation](../issues/668)
   - [x] [Requirements now work in the main config](../issues/679)
   - [x] [Fixed that "choose class" message was sent even if classes weren't needed](../issues/670)
+  - [x] [Fixed ProjectileSource -> Entity ClassCastException](../issues/735)
 
 # History
 ## Beta
