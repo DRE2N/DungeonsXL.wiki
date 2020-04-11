@@ -44,7 +44,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [All containers can now be dungeon chests](../issues/666)
   - [x] [Send an error message when a dungeon without a ready sign is played](../issues/707)
   - [x] [Send information which requirements aren't fulfilled](../issues/750)
-  - [x] Do an additional requirements check when the dungeon loads
+  - [x] Additional requirements check when the dungeon loads
   * New game rules:
     - [x] [gameGoal](../issues/518)
     - [x] [difficulty](../issues/621)
