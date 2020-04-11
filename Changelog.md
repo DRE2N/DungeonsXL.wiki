@@ -68,6 +68,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Message and similar signs are now initialized when the world loads instead of when the game starts
   - [x] Signs similar to the message sign now take their text from the same game rule as message signs
   - [x] Renamed "message" game rule to "messages"
+  - [x] Changed hologram sign line separator from "/" to "<br>"
 * Removed features:
   - [x] Everything related to chunk loading
   - [x] Game types and game type parameter on ready signs
