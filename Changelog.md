@@ -43,6 +43,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Place signs now take a numeric parameter that fires a sign trigger with it as the ID when the block is placed
   - [x] [All containers can now be dungeon chests](../issues/666)
   - [x] [Send an error message when a dungeon without a ready sign is played](../issues/707)
+  - [x] [Send information which requirements aren't fulfilled](../issues/750)
+  - [x] Do an additional requirements check when the dungeon loads
   * New game rules:
     - [x] [gameGoal](../issues/518)
     - [x] [difficulty](../issues/621)
@@ -83,6 +85,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Block signs now work even if they are not placed on ground](../issues/604)
   - [x] [Fixed that global signs couldn't load startIfElementsAtLeast from file](../issues/638), [also](../issues/683), [also](../issues/700)
   - [x] [Once more: Portal rotation](../issues/668)
+  - [x] [Requirements now work in the main config](../issues/679)
+  - [x] [Fixed that "choose class" message was sent even if classes weren't needed](../issues/670)
 
 # History
 ## Beta
