@@ -90,6 +90,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Fixed that "choose class" message was sent even if classes weren't needed](../issues/670)
   - [x] [Fixed ProjectileSource -> Entity ClassCastException](../issues/735)
   - [x] Fixed redstone trigger behavior
+  - [x] [Fixed script sign NPE](../issues/739)
+  - [x] One bugged sign now does not stop the game initialization process anymore
 
 # History
 ## Beta
