@@ -3,11 +3,11 @@ This article does not have anything to do with DungeonsXL, it explains some basi
 ***
 1. [YAML](#yaml)
 2. [Data types](#data-types)
-  1. [Primitive types](#primitive-types)
-  2. [String](#string)
-  3. [List](#list)
-  4. [Map](#map)
-  5. [Types represented by strings](#types-represented-by-strings)
+*  1. [Primitive types](#primitive-types)
+*  2. [String](#string)
+*  3. [List](#list)
+*  4. [Map](#map)
+*  5. [Types represented by strings](#types-represented-by-strings)
 ***
 
 ## YAML
