@@ -24,11 +24,8 @@
     * [PVP arena](pvp-arena)
     * [Mob arena](mob-arena)
     * [Tutorial](tutorial)
+* [Data structure guide](data-structure-guide)
 * [FAQ](faq)
-
-### [Data structure guide](data-structure-guide)
-* [Data types](data-types)
-* [YAML](yaml)
 
 ### Developer's guide
 * [License](https://github.com/DRE2N/DungeonsXL/blob/master/LICENSE)
