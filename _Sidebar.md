@@ -26,6 +26,10 @@
     * [Tutorial](tutorial)
 * [FAQ](faq)
 
+### [Data structure guide](data-structure-guide)
+* [Data types](data-types)
+* [YAML](yaml)
+
 ### Developer's guide
 * [License](https://github.com/DRE2N/DungeonsXL/blob/master/LICENSE)
 * [API tutorial](api-tutorial)
