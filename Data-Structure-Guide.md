@@ -158,4 +158,4 @@ Note: The Bukkit configuration API can only represent maps as sections of the co
 ### Types represented by strings
 Some data types are not actually strings, but simple enough to be represented by a single string. The plugin handles the conversion into the actual data type.
 
-Common examples are UUIDs and enumeration values (materials, inventory slot names, ...)
+Common examples are UUIDs and enumeration values (materials, inventory slot names, ...).
