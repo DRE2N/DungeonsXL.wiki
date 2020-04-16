@@ -53,7 +53,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     - [x] [deathScreen: Heals the player and copies him to the respawn location instead of actually killing him](../issues/734)
     - [x] [foodLevel](../issues/699)
     - [x] [escapeLocation and finishLocation: Sets the location where the player is teleported when he finishs or escapes from the dungeon](../issues/598)
-    - [ ] [interactBlacklist: A list of items you can't use to interact with blocks, e.g. buckets to take fluids](../issues/536)
+    - [x] [interactionBlacklist: A list of items you can't use to interact with blocks, e.g. buckets to take fluids](../issues/536)
   - [ ] [Global dungeon access time frame requirement](../issues/328)
 * Changes:
   - [x] DungeonsXL now depends on the Spigot API, not Bukkit
