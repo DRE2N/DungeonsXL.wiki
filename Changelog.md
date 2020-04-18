@@ -56,7 +56,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] [Global dungeon access time frame requirement](../issues/328)
 * Changes:
   - [x] DungeonsXL now depends on the Spigot API, not Bukkit
-  - [x] Updated to Commons 6.1.3
+  - [x] Updated to Commons 6.1.4
   - [x] New language file system
   - [ ] Updated to Caliburn 1.0 (improved item serialization system)
   - [x] Switched GUI library to Vignette
@@ -92,6 +92,9 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Fixed redstone trigger behavior
   - [x] [Fixed script sign NPE](../issues/632)
   - [x] [One bugged sign now does not stop the game initialization process anymore](../issues/542)
+Meta:
+  * Added Travis CI integration
+  * Improved compilation speed
 
 # History
 ## Beta
