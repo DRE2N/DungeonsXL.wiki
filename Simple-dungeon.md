@@ -46,4 +46,4 @@ default:
 These values will be used in all dungeons unless their respective floor config overrides them. Take care of the indentation. Values that are not indented into the default section cannot be read.
 
 ## Download
-_TODO_
+https://cdn.discordapp.com/attachments/627633469014409256/698629381547098153/Test_1.15.2.zip
