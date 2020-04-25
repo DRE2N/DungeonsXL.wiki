@@ -31,8 +31,8 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] World loading performance improvements
   - [x] Improved directions util (support for e.g. NNE for north-northeast)
   - [x] Support for BossShopPro
-  - [ ] API module
-    - [ ] Event system
+  - [x] API module
+    - [x] Event system
     - [x] Game rule API
     - [x] New sign system and API
     - [x] [Group adapter API](../issues/91)
