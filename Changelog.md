@@ -92,6 +92,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   - [x] Fixed redstone trigger behavior
   - [x] [Fixed script sign NPE](../issues/632)
   - [x] [One bugged sign now does not stop the game initialization process anymore](../issues/542)
+  - [x] Fixed world loading / unloading / saving issues
 * Meta:
   * Added Travis CI integration
   * Improved compilation speed
