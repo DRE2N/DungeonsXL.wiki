@@ -53,7 +53,7 @@ These values set for how many ticks the title is showed:
 ### Requirements
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
-| requirements | The requirements to start this dungeon. | List of requirements | Empty list | How exactly a requirement is represented in YAML is determined by its type or even by a custom reader. See [here](#requirements). |
+| requirements | The requirements to start this dungeon. | List of requirements | Empty list | How exactly a requirement is represented in YAML is determined by its type or even by a custom reader. See [here](requirements). |
 | timeToNextPlayAfterStart | The time in hours until a player can play this dungeon again after starting it. | Integer | 0 |  |
 | timeToNextPlayAfterFinish | The time in hours until a player can play this dungeon again after finishing it. | Integer | 0 |  |
 | mustFinishOne | The dungeons of which one must be finished to start this dungeon. | List of dungeons | null | null = none |
@@ -124,7 +124,8 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 |---|---|---|---|---|
 | escapeLocation | Where the player respawns if he leaves the dungeon without finishing the game. | Location* | null | null = where the player entered the instance. |
 | finishLocation | Where the player respawns after he finished the dungeon. | Location* | null | null = where the player entered the instance. |
-* Format is "world,x,y,z(,yaw,pitch)", e.g. "spawnworld,49.5,65.0,598.5" or "spawnworld,49.5,65.0,598.5,29.0,-84.4"
+
+*Format is "world,x,y,z(,yaw,pitch)", e.g. "spawnworld,49.5,65.0,598.5" or "spawnworld,49.5,65.0,598.5,29.0,-84.4"
 
 * Boolean: "true" or "false"
 * Integer: Numeric value; no decimals
