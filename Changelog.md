@@ -94,6 +94,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [One bugged sign now does not stop the game initialization process anymore](../issues/542)
   * Fixed world loading / unloading / saving issues
   * [Fixed DPlayerJoinDGroupEvent.getDPlayer() being null bug](../issues/661)
+  * [Fixed teleport sign rotation check in 1.13+](../issues/633)
 * Meta:
   * Added Travis CI integration
   * Improved compilation speed
