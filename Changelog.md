@@ -28,71 +28,70 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### [0.18](../milestone/13)
 * New features:
-  - [x] World loading performance improvements
-  - [x] Improved directions util (support for e.g. NNE for north-northeast)
-  - [x] Support for BossShopPro
-  - [x] API module
-    - [x] Event system
-    - [x] Game rule API
-    - [x] New sign system and API
-    - [x] [Group adapter API](../issues/91)
-  - [ ] Parties integration
-  - [x] Built-in command signs
-  - [x] Official support for French and German language
-  - [x] Place signs now take a numeric parameter that fires a sign trigger with it as the ID when the block is placed
-  - [x] [All containers can now be dungeon chests](../issues/666)
-  - [x] [Send an error message when a dungeon without a ready sign is played](../issues/707)
-  - [x] [Send information which requirements aren't fulfilled](../issues/750)
-  - [x] Additional requirements check when the dungeon loads
+  * World loading performance improvements
+  * Improved directions util (support for e.g. NNE for north-northeast)
+  * Support for BossShopPro
+  * API module
+    * Event system
+    * Game rule API
+    * New sign system and API
+    * [Group adapter API](../issues/91)
+  * Parties integration
+  * Built-in command signs
+  * Official support for French and German language
+  * Place signs now take a numeric parameter that fires a sign trigger with it as the ID when the block is placed
+  * [All containers can now be dungeon chests](../issues/666)
+  * [Send an error message when a dungeon without a ready sign is played](../issues/707)
+  * [Send information which requirements aren't fulfilled](../issues/750)
+  * Additional requirements check when the dungeon loads
   * New game rules:
-    - [x] [gameGoal](../issues/518)
-    - [x] [difficulty](../issues/621)
-    - [x] [fireTick](../issues/348)
-    - [x] [blockFadeDisabled: Feature to block e.g. melting of ice](../issues/348)
-    - [x] [deathScreen: Heals the player and copies him to the respawn location instead of actually killing him](../issues/734)
-    - [x] [foodLevel](../issues/699)
-    - [x] [escapeLocation and finishLocation: Sets the location where the player is teleported when he finishs or escapes from the dungeon](../issues/598)
-    - [x] [interactionBlacklist: A list of items you can't use to interact with blocks, e.g. buckets to take fluids](../issues/536)
-  - [x] [Global dungeon access time frame requirement](../issues/328)
+    * [gameGoal](../issues/518)
+    * [difficulty](../issues/621)
+    * [fireTick](../issues/348)
+    * [blockFadeDisabled: Feature to block e.g. melting of ice](../issues/348)
+    * [deathScreen: Heals the player and copies him to the respawn location instead of actually killing him](../issues/734)
+    * [foodLevel](../issues/699)
+    * [escapeLocation and finishLocation: Sets the location where the player is teleported when he finishs or escapes from the dungeon](../issues/598)
+    * [interactionBlacklist: A list of items you can't use to interact with blocks, e.g. buckets to take fluids](../issues/536)
+  * [Global dungeon access time frame requirement](../issues/328)
 * Changes:
-  - [x] DungeonsXL now depends on the Spigot API, not Bukkit
-  - [x] Updated to Commons 6.1.4
-  - [x] New language file system
-  - [ ] Updated to Caliburn 1.0 (improved item serialization system)
-  - [x] Switched GUI library to Vignette
-  - [x] New legacy support system
-  - [x] Code improvements and modernizations for 1.13-1.15
-  - [x] [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
-  - [x] Renamed "timeLastPlayed" to "timeLastPlayedRequiredDungeons"
-  - [x] Game rules are now "dungeon rules" which means they are known before the game is initialized
-  - [x] Message and similar signs are now initialized when the world loads instead of when the game starts
-  - [x] Signs similar to the message sign now take their text from the same game rule as message signs
-  - [x] Renamed "message" game rule to "messages"
-  - [x] Changed hologram sign line separator from `/` to `<br>`
+  * DungeonsXL now depends on the Spigot API, not Bukkit
+  * Updated to Commons 6.1.4
+  * New language file system
+  * Switched GUI library to Vignette
+  * New legacy support system
+  * Code improvements and modernizations for 1.13-1.15
+  * [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
+  * Renamed "timeLastPlayed" to "timeLastPlayedRequiredDungeons"
+  * Game rules are now "dungeon rules" which means they are known before the game is initialized
+  * Message and similar signs are now initialized when the world loads instead of when the game starts
+  * Signs similar to the message sign now take their text from the same game rule as message signs
+  * Renamed "message" game rule to "messages"
+  * Changed hologram sign line separator from `/` to `<br>`
 * Removed features:
-  - [x] Everything related to chunk loading
-  - [x] Game types and game type parameter on ready signs
-  - [x] Old CommandsXL command signs
+  * Everything related to chunk loading
+  * Game types and game type parameter on ready signs
+  * Old CommandsXL command signs
 * Bugfixes:
-  - [x] Fixed worlds being loaded twice at the same time (1.14)
-  - [x] Fixed resetting experience statistics instead of actual EXP after entering dungeon
-  - [x] [Fixed EXP loss after dying in a dungeon with keepInventoryOnDeath: true](../issues/579)
-  - [x] [Fixed that end signs didn't work when the player quit the server while being in a dungeon before](../issues/594)
-  - [x] [Fixed that use item triggers didn't work when a block was touched directly](../issues/593)
-  - [x] [Fixed bug where old game instances were kept in memory and only deleted on startup](../issues/506)
-  - [x] [Fixed keepInventoryOnDeath duplicating items in 1.14+](../issues/647)
-  - [x] Improved script sign compatibility
-  - [x] [Fixed possible memory leak](../issues/746)
-  - [x] [Block signs now work even if they are not placed on ground](../issues/604)
-  - [x] [Fixed that global signs couldn't load startIfElementsAtLeast from file](../issues/638), [also](../issues/683), [also](../issues/700)
-  - [x] [Once more: Portal rotation](../issues/668)
-  - [x] [Requirements now work in the main config](../issues/679)
-  - [x] [Fixed that "choose class" message was sent even if classes weren't needed](../issues/670)
-  - [x] [Fixed ProjectileSource -> Entity ClassCastException](../issues/735)
-  - [x] Fixed redstone trigger behavior
-  - [x] [Fixed script sign NPE](../issues/632)
-  - [x] [One bugged sign now does not stop the game initialization process anymore](../issues/542)
-  - [x] Fixed world loading / unloading / saving issues
+  * Fixed worlds being loaded twice at the same time (1.14)
+  * Fixed resetting experience statistics instead of actual EXP after entering dungeon
+  * [Fixed EXP loss after dying in a dungeon with keepInventoryOnDeath: true](../issues/579)
+  * [Fixed that end signs didn't work when the player quit the server while being in a dungeon before](../issues/594)
+  * [Fixed that use item triggers didn't work when a block was touched directly](../issues/593)
+  * [Fixed bug where old game instances were kept in memory and only deleted on startup](../issues/506)
+  * [Fixed keepInventoryOnDeath duplicating items in 1.14+](../issues/647)
+  * Improved script sign compatibility
+  * [Fixed possible memory leak](../issues/746)
+  * [Block signs now work even if they are not placed on ground](../issues/604)
+  * [Fixed that global signs couldn't load startIfElementsAtLeast from file](../issues/638), [also](../issues/683), [also](../issues/700)
+  * [Once more: Portal rotation](../issues/668)
+  * [Requirements now work in the main config](../issues/679)
+  * [Fixed that "choose class" message was sent even if classes weren't needed](../issues/670)
+  * [Fixed ProjectileSource -> Entity ClassCastException](../issues/735)
+  * Fixed redstone trigger behavior
+  * [Fixed script sign NPE](../issues/632)
+  * [One bugged sign now does not stop the game initialization process anymore](../issues/542)
+  * Fixed world loading / unloading / saving issues
 * Meta:
   * Added Travis CI integration
   * Improved compilation speed
