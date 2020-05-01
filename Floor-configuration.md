@@ -92,10 +92,21 @@ mustFinishAll:
 # Max time in hours after the last finish of one of the Dungeons above
 timeLastPlayed: 336
 
+# Where the player respawns when he leaves the dungeon without finishing the game.
+escapeLocation: "spawnworld,49.5,65.0,598.5,29.0,-84.4"
+# Where the player respawns when he finishs the game.
+finishLocation: "spawnworld,49.5,65.0,598.5"
+
 # A list of requirements
 # Note that requirements will be ignored if the player has the
 # dxl.ignorerequirements permission node.
 requirements:
+  # Dungeon can only be played on a friday and from sunday to tuesday respectively at 15-16 o'clock.
+  # Note that the week in the Java Calendar API begins with sunday, so SATURDAY-SUNDAY does not work.
+  timeframe:
+  - "FRIDAY"
+  - "SUNDAY-TUESDAY"
+  - "15-16"
   feeMoney: 7.5
   feeLevel: 2
   # If the group has too many or not enough members, the players will not be allowed to use the ready sign.
