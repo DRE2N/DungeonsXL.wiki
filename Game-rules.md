@@ -79,10 +79,13 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | breakBlocks | If blocks may be broken. | Boolean | false |   |
 | breakPlacedBlocks | If blocks that have been placed by players may be broken. | Boolean | false |   |
 | breakWhitelist | Blocks that may be broken with or without specific tools. | Map of materials to break and tools to use to do so | null | Keep the value list empty to allow any tool. _breakBlocks_ must be true. |
+| interactionBlacklist | Blocks that players may not interact with. | Map of materials to interact with and tools to use to do so | null | Keep the value list empty to allow any tool. |
 | damageProtectedEntities | Entities that may not be damaged. | Set of entities | [ARMOR_STAND, ITEM_FRAME, PAINTING] | If this is left out and if breakBlocks is true, nothing will be protected by default. |
 | interactionProtectedEntities | Entities that players may not interact with. | Set of entities | [ARMOR_STAND, ITEM_FRAME] | If this is left out and if breakBlocks is true, nothing will be protected by default. |
 | placeBlocks | If blocks may be placed. | Boolean | false |   |
 | placeWhitelist | Blocks that may be placed. | List of materials | null | placeBlocks is supposed to be set to "true" if this should be used. |
+| fireTick | = Vanilla doFireTick | Boolean | false |   |
+| blockFadeDisabled | Blocks that don't fade away. | Set of blocks | null | Add e.g. "ICE" to prevent ice from melting. |
 
 ### Inventory
 | Name | Explanation | Possible values | Default value | Annotation |
@@ -115,6 +118,13 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
 | isLobbyDisabled | If the Lobby is disabled. | Boolean | false | Works only with singleplayer dungeons without classes. |
+
+### Respawn options
+| Name | Explanation | Possible values | Default value | Annotation |
+|---|---|---|---|---|
+| escapeLocation | Where the player respawns if he leaves the dungeon without finishing the game. | Location* | null | null = where the player entered the instance. |
+| finishLocation | Where the player respawns after he finished the dungeon. | Location* | null | null = where the player entered the instance. |
+* Format is "world,x,y,z(,yaw,pitch)", e.g. "spawnworld,49.5,65.0,598.5" or "spawnworld,49.5,65.0,598.5,29.0,-84.4"
 
 * Boolean: "true" or "false"
 * Integer: Numeric value; no decimals
