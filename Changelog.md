@@ -69,6 +69,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Renamed "message" game rule to "messages"
   * Changed hologram sign line separator from `/` to `<br>`
   * Instances now aren't deleted with a repeating task but whenever the last player leaves them
+  * Instance IDs now use a static counter
 * Removed features:
   * Everything related to chunk loading
   * Game types and game type parameter on ready signs
