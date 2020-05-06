@@ -470,7 +470,7 @@ DungeonsXL provides support for [Holographic Displays](http://dev.bukkit.org/buk
   <tr>
     <td>2</td>
     <td>Message ID</td>
-    <td>"<br>" will create a wordwrap, "Item:[ID]" an item line. The ID may be any custom or vanilla item ID.</td>
+    <td>"&lt;br&gt;" will create a wordwrap, "Item:[ID]" an item line. The ID may be any custom or vanilla item ID.</td>
   </tr>
   <tr>
     <td>3</td>
