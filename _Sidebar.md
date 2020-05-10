@@ -14,10 +14,12 @@
   * [Legacy support](legacy-support)
 * Dungeon setup
   * [Signs](signs)
-  * [Dungeon items](dungeon-items)
   * [Game rules](game-rules)
   * [Dungeon configuration](dungeon-configuration)
   * [Floor configuration](floor-configuration)
+  * Details
+    * [Dungeon items](dungeon-items)
+    * [Requirements](requirements)
   * Examples (WIP)
     * [Simple dungeon](simple-dungeon)
     * [Bedwars](bedwars)
