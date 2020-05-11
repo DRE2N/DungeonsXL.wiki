@@ -94,7 +94,7 @@ everything else = Terminal
 | Passive | Interact     | {ID of fired I trigger} | _Line 3&4 contain the text that will be showed on line 2&3 of the clickable sign._ |
 | Passive | Lobby        | N/A                     | N/A                     |
 | Passive | Note         | N/A                     | N/A                     |
-| Passive | Place        | {Block ID}              | ({Rotation}*,{fired sign triggers}*) |
+| Passive | Place        | {Block ID}              | ({Rotation}\*,{fired sign triggers}\*) |
 | Passive | Protection   | N/A                     | N/A                     |
 | Passive | RewardChest  | ({Money reward, level reward}) | ({Loottable name}) |
 | Passive | Script       | {Script name}           | N/A                     |
