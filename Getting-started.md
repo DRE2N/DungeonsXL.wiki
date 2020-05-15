@@ -78,8 +78,3 @@ You can test a dungeon without rewards by using the test game type. A test game 
 
 ## Multi floor dungeons (MFDs)
 As mentioned above, dungeons can also consist of multiple instances that are linked together. Creating a multi floor dungeon is as simple as creating a [dungeon configuration](dungeon-configuration). You can then join an MFD with _/dxl play {script name}_.
-
-## Game types
-_TO DO_
-
-# API
