@@ -1,5 +1,7 @@
 One of the most important things you need to understand in order to work effectively with DungeonsXL is the _game rule priority system_. _Game rules_ define the frame conditions of your DXL games.
 
+![Where do I put my game rules?](https://erethon.de/resources/dxl/DXL-GameRules.png)
+
 ***
 
 1. [Inheritance system](#inheritance-system)
