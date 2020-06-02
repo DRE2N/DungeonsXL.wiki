@@ -70,6 +70,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Changed hologram sign line separator from `/` to `<br>`
   * Instances now aren't deleted with a repeating task but whenever the last player leaves them
   * Instance IDs now use a static counter
+  * Redstone signs now use themselves as the block to power if they are not wall signs
 * Removed features:
   * Everything related to chunk loading
   * Game types and game type parameter on ready signs
@@ -97,6 +98,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed DPlayerJoinDGroupEvent.getDPlayer() being null bug](../issues/661)
   * [Fixed teleport sign rotation check in 1.13+](../issues/633)
   * [Fixed some (potential) problems with Citizens](../issues/772)
+  * [Added lobbyContainersEnabled config value that forbids users to use containers before the game has started](../issues/808)
 * Meta:
   * Added Travis CI integration
   * Improved compilation speed
