@@ -86,7 +86,7 @@ everything else = Terminal
 | Button  | ResourcePack | {ResourcePack ID}/reset | N/A                     |
 | Button  | SoundMSG     | {Vanilla sound name}/{Sound enum value} | {Category},{volume},{pitch} |
 | Button  | Teleport     | {x coordinate},{y},{z}  | N/A                     |
-| Button  | Title        | {MSG ID for the title}  | {MSG ID for the subtitle} |
+| Button  | Title        | {MSG ID for the title}(,{subtitle})  | N/A|
 | Passive | Bed          | {Team ID}               | N/A                     |
 | Passive | DungeonChest | N/A                     | ({Loottable name})      |
 | Passive | Flag         | {Team ID}               | N/A                     |
