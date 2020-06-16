@@ -1,3 +1,4 @@
+Note that a new, more organized article about this feature is being made [here](New-sign-system-(v0.18)).
 
 ***
 
@@ -590,7 +591,7 @@ Action bar signs now use message IDs like [chat message signs](#message).
 
 ![Title sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Title.png)
 
-Title signs now use message IDs like [chat message signs](#message).
+Title signs now use message IDs like [chat message signs](#message). Syntax is: [Title] / {title ID},{subtitle ID} / N/A / {trigger}.
 
 ***
 
