@@ -9,6 +9,7 @@ The new sign systems aims to make the actions of signs more predictable and stan
   * 3. [Rocker](#rocker)
   * 4. [Windup](#windup)
 2. [List of signs by their group](#list-of-signs-by-their-group)
+3. [Triggers](#triggers)
 ***
 
 ## Groups
@@ -106,3 +107,16 @@ everything else = Terminal
 | Windup  | Drop         | {Item ID}               | {Stack size}(,{Drop rate})
 | Windup  | Mob          | {Mob ID = fired M trigger} | {Delay in sec.},{Amount}(,{external mob plugin tag}) |
 | Windup  | Redstone     | {Delay in decisec.}     | ({Repeats}/0)           |
+
+## Triggers
+
+| Symbol | Name     | Usage                 | Trigger condition                       | Annotation               |
+|--------|----------|-----------------------|-----------------------------------------|--------------------------|
+| D      | Distance | D{distance in blocks} | One time when one player is in distance | Use e.g. for mob signs   |
+| F      | Fortune  | F{chance}             | On initialization by chance             | ".75" = 75%              |
+| I      | Interact | I{ID}                 | The interaction block is clicked        |                          |
+| M      | Mob      | M{spawn ID}           | A mob with the spawn ID has been killed | Mob needs to be spawned through a mob sign. Spawn ID is whatever was used there. |
+| P      | Presence | P{distance in blocks} | Every time for each player in distance  | Use e.g. for checkpoints |
+| R      | Redstone | R                     | Block is powered                        | For wall signs, the block to power is the block the sign is attached to |
+| T      | Sign     | T{ID}                 | Generic ID trigger                      | See trigger sign         |
+| U      | Use item | U{item ID}            | Click with item in hand                 |                          |
