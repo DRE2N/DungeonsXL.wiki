@@ -116,11 +116,6 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | timeToFinish | The time to finish the dungeon in seconds. If the group has no time left, the players get kicked. | Integer | -1 | -1 = no time limit |
 | timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer | 10 |   |
 
-### Lobby options
-| Name | Explanation | Possible values | Default value | Annotation |
-|---|---|---|---|---|
-| isLobbyDisabled | If the Lobby is disabled. | Boolean | false | Works only with singleplayer dungeons without classes. |
-
 ### Respawn options
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
