@@ -178,6 +178,8 @@ Creates a class sign. The name entered in the second line must be the name of a 
 
 ### Command
 
+### WARNING: Do not use this feature to spawn mobs. Use mob signs and the custom mob provider registry in the main config instead.
+
 ![Command Sign](http://feuerstern.bplaced.net/ressourcen/DXLSigns/Command.png)
 
 This sign executes a [command script](scripts#commands) defined by the name specified in the second line, while line three contains the delay and mode: Commands can be executed by the console ("console"), as an operator ("op") or just with the players own permissions ("default").
