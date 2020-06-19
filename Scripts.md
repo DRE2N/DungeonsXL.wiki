@@ -249,6 +249,8 @@ In future versions, they will also be used for mob drops.
 ```
 
 ## Commands
+### WARNING: Do not use this feature to spawn mobs. Use mob signs and the custom mob provider registry in the main config instead.
+
 [Command signs](signs#command) use command scripts to link multiple commands together. The name of the file is the id used on the sign.
 ```
 commands:
