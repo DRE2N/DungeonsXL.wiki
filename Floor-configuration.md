@@ -31,9 +31,6 @@ invitedPlayers:
 ##############
 # GAME RULES #
 ##############
-# If the Lobby is disabled. This applies only to Dungeons that have to be solved
-# alone and where there are no classes to choose from.
-isLobbyDisabled: false
 
 # Time until a player is kicked from this dungeon after going offline (in seconds)
 # -1 = never / 0 = immediately
