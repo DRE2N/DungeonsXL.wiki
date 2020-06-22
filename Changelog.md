@@ -99,6 +99,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed teleport sign rotation check in 1.13+](../issues/633)
   * [Fixed some (potential) problems with Citizens](../issues/772)
   * [Added lobbyContainersEnabled config value that forbids users to use containers before the game has started](../issues/808)
+  * [Fixed MFD bug when floor does not exist](../issues/769)
 * Meta:
   * Added Travis CI integration
   * Improved compilation speed
