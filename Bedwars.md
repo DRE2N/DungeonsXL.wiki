@@ -1,3 +1,5 @@
+**WARNING: This page describes a feature the way it works in DungeonsXL v0.17.x. Game types have been removed in v0.18, and Bedwars setups have not been tested yet.**
+
 This tutorial explains the creation of a typical bedwars game. It is assumed that you have read and understood "[Getting started](getting-started)" and the "[simple dungeon](simple-dungeon)" tutorial.
 
 ***
