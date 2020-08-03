@@ -73,7 +73,7 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | friendlyFire | If players in the same group may hurt each other. | Boolean | false |   |
 | initialLives | Initial per player lives. | Integer | -1 | Do not use this together with group lives. -1 = unlimited |
 | initialGroupLives | Initial per group lives. | Integer | -1 | Do not use this together with player lives. -1 = unlimited |
-| deathScreens | If disabled, players who lose all of their health are healed, teleported to their respawn point and their inventory and experience is dropped as if they actually died. This saves some performance and time. | Boolean | false |
+| deathScreen | If disabled, players who lose all of their health are healed, teleported to their respawn point and their inventory and experience is dropped as if they actually died. This saves some performance and time. | Boolean | false |
 
 ### World and entity protection etc.
 | Name | Explanation | Possible values | Default value | Annotation |
