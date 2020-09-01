@@ -2,12 +2,12 @@ This article explains how NPCs can be spawned in dungeons.
 
 
 ***
-1. [Goals](goals)
-2. [Providers](providers)
-3. [Mob signs](mob-signs)
-4. [Citizens](citizens)
-5. [Triggers](triggers)
-6. [Waves](waves)
+1. [Goals](#goals)
+2. [Providers](#providers)
+3. [Mob signs](#mob-signs)
+4. [Citizens](#citizens)
+5. [Triggers](#triggers)
+6. [Waves](#waves)
 ***
 
 ## Goals
