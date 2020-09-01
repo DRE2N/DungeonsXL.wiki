@@ -18,6 +18,7 @@
   * [Dungeon configuration](dungeon-configuration)
   * [Floor configuration](floor-configuration)
   * Details
+    * [Dungeon NPCs](dungeon-npcs)
     * [Dungeon items](dungeon-items)
     * [Requirements](requirements)
   * Examples (WIP)
