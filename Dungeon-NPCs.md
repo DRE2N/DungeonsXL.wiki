@@ -82,4 +82,4 @@ The Citizens plugin is in many regards an exception. Unlike other plugins, it do
 ## Triggers
 
 ## Waves
-(Improved) mob triggers and waves are features that are scheduled for DungeonsXL Beta v0.19. Discussions and thoughts may be shared [here](../../issues/383).
+(Improved) mob triggers and waves are features that are scheduled for DungeonsXL Beta v0.19. Discussions and thoughts may be shared [here](../issues/383).
