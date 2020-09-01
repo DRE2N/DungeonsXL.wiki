@@ -6,6 +6,8 @@ This article explains how NPCs can be spawned in dungeons.
 2. [Providers](providers)
 3. [Mob signs](mob-signs)
 4. [Citizens](citizens)
+5. [Triggers](triggers)
+6. [Waves](waves)
 ***
 
 ## Goals
@@ -76,3 +78,8 @@ Mob signs spawn their mobs every time anew when they are triggered. That means y
 _Note that Citizens uses the plugin ID "CI" and the numeric IDs of its mobs (see /npc list)._
 
 The Citizens plugin is in many regards an exception. Unlike other plugins, it does not focus so much on templates for hostile mobs that may be spawned and killed infinitely, but on unique NPCs with one unique instance. This leads to a difficulty: Changes that are done to the unique NPC instance by players in the dungeon cannot easily be reverted, and the NPC can hardly be shared between multiple instances of the same dungeon that may exist at the same time. To fix this, DXL copies Citizens NPCs to a separate registry, which means they don't have an ID and may not be recognized by addons that do not save their data through the Citizens trait API. If you have issues with addons, consider using the **unsupported** `useNativeCitizensRegistry: true` game rule that copies the NPCs into Citizens' internal registry instead. Note that this increases your Citizens IDs and does not guarantee either that other plugins can handle copies correctly.
+
+## Triggers
+
+## Waves
+(Improved) mob triggers and waves are features that are scheduled for DungeonsXL Beta v0.19. Discussions and thoughts may be shared [here](../../issues/383).
