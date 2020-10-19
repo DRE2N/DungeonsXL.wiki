@@ -28,6 +28,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ### [0.18](../milestone/13)
 * New features:
+  * Unsupported useNativeCitizensRegistry game rule that allows to spawn Citizens into the plugin's own registry. This may be more compatible with addons but bumps ID numbers endlessly
   * World loading performance improvements
   * Improved directions util (support for e.g. NNE for north-northeast)
   * Support for BossShopPro
@@ -56,11 +57,12 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Global dungeon access time frame requirement](../issues/328)
 * Changes:
   * DungeonsXL now depends on the Spigot API, not Bukkit
-  * Updated to Commons 6.1.4
+  * Updated to Commons 6.2.1
+  * Updated to Caliburn 1.0 Release Candidate 2
   * New language file system
   * Switched GUI library to Vignette
   * New legacy support system
-  * Code improvements and modernizations for 1.13-1.15
+  * Code improvements and modernizations for 1.13-1.16
   * [breakWhitelist and breakPlacedBlocks now complement each other](../issues/616) (that means if a block is on the breakWhitelist, it will be breakable even if it is not placed; if it is placed, it will be breakable even if it is not on the whitelist)
   * Renamed "timeLastPlayed" to "timeLastPlayedRequiredDungeons"
   * Game rules are now "dungeon rules" which means they are known before the game is initialized
@@ -76,6 +78,18 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Game types and game type parameter on ready signs
   * Old CommandsXL command signs
 * Bugfixes:
+  * [Fixed edit permissions getting added to the wrong world](../issues/901)
+  * Made teleport signs more accurate
+  * [Fixed that players sometimes don't die](../issues/884), [also](../issues/871)
+  * [Fixed placeable block position check](../issues/870)
+  * Edit players now always respawn in their edit world if they die
+  * Invalid requirements are now ignored and don't cause exceptions
+  * [Fixed Citizens NPCs being treated as players in some cases](../issues/874)
+  * [Fixed import command NPE](../issues/863)
+  * Fixed bed sign initialization
+  * Fixed lives sign NPE
+  * [Fixed entity combustion](../issues/832)
+  * [Improved exception handling for dungeon signs](../issues/799)
   * Fixed worlds being loaded twice at the same time (1.14)
   * Fixed resetting experience statistics instead of actual EXP after entering dungeon
   * [Fixed EXP loss after dying in a dungeon with keepInventoryOnDeath: true](../issues/579)
