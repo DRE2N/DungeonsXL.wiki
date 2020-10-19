@@ -77,6 +77,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Everything related to chunk loading
   * Game types and game type parameter on ready signs
   * Old CommandsXL command signs
+  * Legacy custom mob system
 * Bugfixes:
   * [Fixed edit permissions getting added to the wrong world](../issues/901)
   * Made teleport signs more accurate
