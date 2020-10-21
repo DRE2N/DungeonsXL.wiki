@@ -97,6 +97,7 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | keepInventoryOnFinish | If the inventory shall be kept when the player finishs the dungeon. | Boolean | false |   |
 | keepInventoryOnEscape | If the inventory shall be kept when the player escapes through a sign, command, losing the last life or anything else without finishing the dungeon. | Boolean | false |   |
 | secureObjects | Items that are given to other group members if the player who has them leaves. | List of materials | Empty list |   |
+| resetClassInventoryOnRespawn | If the class inventory shall be reset when the player dies. | Boolean | false |   |
 
 ### Environment
 | Name | Explanation | Possible values | Default value | Annotation |
