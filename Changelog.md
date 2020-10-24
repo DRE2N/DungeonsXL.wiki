@@ -76,6 +76,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Instance IDs now use a static counter
   * Redstone signs now use themselves as the block to power if they are not wall signs
   * Announcers with interval <= 0 are now disabled
+  * Switched to Bukkit's permission system
 * Removed features:
   * Everything related to chunk loading
   * Game types and game type parameter on ready signs
