@@ -607,7 +607,7 @@ To trigger most of these signs, they need a Trigger. It is determined in the Bot
 
 ![Redstone Trigger](http://feuerstern.bplaced.net/ressourcen/DXLSigns/DistanceTrigger.png)
  
-Sign will be triggered when a player is within the defined radius of Blocks. In this case it would be 15 Blocks.
+Sign will be triggered when a player is within the defined radius of Blocks. In this case it would be 5 Blocks.
 
 ***
 
