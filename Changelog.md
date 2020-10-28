@@ -57,6 +57,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
     * useNativeCitizensRegistry (unsupported): Allows to spawn Citizens into the plugin's own registry. This may be more compatible with addons but bumps ID numbers endlessly
   * [Global dungeon access time frame requirement](../issues/328)
   * /dxl announce command
+  * DXL now saves & restores all attributes
 * Changes:
   * DungeonsXL now depends on the Spigot API, not Bukkit
   * Updated to Commons 6.2.1
@@ -120,6 +121,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Added lobbyContainersEnabled config value that forbids users to use containers before the game has started](../issues/808)
   * [Fixed MFD bug when floor does not exist](../issues/769)
   * [Fixed teleport signs not being accurate](../issues/852)
+  * Fixed NPE while disabling the plugin
 * Meta:
   * Added Travis CI integration
   * Improved compilation speed
