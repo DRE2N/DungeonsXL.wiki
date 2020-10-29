@@ -58,6 +58,10 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Global dungeon access time frame requirement](../issues/328)
   * /dxl announce command
   * DXL now saves & restores all attributes
+  * [/dxl delete now looks for MFDs that contain the map and removes it from them or deletes them if the map is a start or end floor](../issues/768)
+  * [Reworked group signs:](../issues/732)
+    * Touching while in a group now adds the whole group to the sign if the sign was empty
+    * If the sign was not empty and if the player is not the leader of his group, the player leaves his group and joins the group on the sign
 * Changes:
   * DungeonsXL now depends on the Spigot API, not Bukkit
   * Updated to Commons 6.2.1
@@ -122,6 +126,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed MFD bug when floor does not exist](../issues/769)
   * [Fixed teleport signs not being accurate](../issues/852)
   * Fixed NPE while disabling the plugin
+  * Fixed removeWhenPlayed and floorCount MFD settings
 * Meta:
   * Added Travis CI integration
   * Improved compilation speed
