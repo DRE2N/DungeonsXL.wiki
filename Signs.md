@@ -1,3 +1,5 @@
+**The old article about dungeon signs is available [here](signs-legacy). Note that this new article might not contain all information from the old one yet.**
+
 This article explains the **[dungeon sign](signs) system** that will be added to the 0.18 update of DungeonsXL.
 
 The new sign systems aims to make the actions of signs more predictable and standardized as well as to create a stable, supported API to easily create new ones through addons.
