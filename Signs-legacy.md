@@ -1,4 +1,4 @@
-Note that a new, more organized article about this feature is being made [here](New-sign-system-(v0.18)).
+Note that a new, more organized article about this feature is being made [here](signs).
 
 ***
 
