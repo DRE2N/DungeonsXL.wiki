@@ -73,40 +73,40 @@ public long getIntervalTicks() - Returns the interval time in ticks (20/s)
 
 everything else = Terminal
 
-| Group   | Name         | 2nd line syntax         | 3rd line syntax         |
-|---------|--------------|-------------------------|-------------------------|
-| Button  | ActionBar    | {MSG ID}                | N/A                     |
-| Button  | BossShop     | {Shop name}             | N/A                     |
-| Button  | MSG          | {MSG ID}                | N/A                     |
-| Button  | Checkpoint   | N/A                     | N/A                     |
-| Button  | Classes      | {Class name}            | N/A                     |
-| Button  | End          | {Floor in the dungeon}  | N/A                     |
-| Button  | Leave        | N/A                     | N/A                     |
-| Button  | Lives        | {Modifier}              | GAME/GROUP/PLAYER       |
-| Button  | Ready        | N/A                     | {Seconds to auto start} |
-| Button  | ResourcePack | {ResourcePack ID}/reset | N/A                     |
-| Button  | SoundMSG     | {Vanilla sound name}/{Sound enum value} | {Category},{volume},{pitch} |
-| Button  | Teleport     | {x coordinate},{y},{z}  | {compass direction[1]}  |
-| Button  | Title        | {MSG ID for the title}(,{subtitle})  | N/A        |
-| Passive | Bed          | {Team ID}               | N/A                     |
-| Passive | DungeonChest | N/A                     | ({Loottable name})      |
-| Passive | Flag         | {Team ID}               | N/A                     |
-| Passive | Hologram     | {MSG ID}                | {Height}                |
-| Passive | Interact     | {ID of fired I trigger} | _Line 3&4 contain the text that will be showed on line 2&3 of the clickable sign._ |
-| Passive | Lobby        | N/A                     | N/A                     |
-| Passive | Note         | N/A                     | N/A                     |
-| Passive | Place        | {Block ID}              | ({Rotation}\*,{fired sign triggers}\*) |
-| Passive | Protection   | N/A                     | N/A                     |
-| Passive | RewardChest  | ({Money reward, level reward}) | ({Loottable name}) |
-| Passive | Script       | {Script name}           | N/A                     |
-| Passive | Start        | ({Team ID})             | N/A                     |
-| Rocker  | Block        | {Block ID}              | {Block ID}              |
-| Rocker  | Door         | N/A                     | N/A                     |
-| Rocker  | Trigger      | {ID of fired T trigger} | N/A                     |
-| Windup  | Command      | {Command script ID}     | {Delay in sec.},OP/CONSOLE/DEFAULT |
-| Windup  | Drop         | {Item ID}               | {Stack size}(,{Drop rate})
-| Windup  | Mob          | {Mob ID = fired M trigger} | {Delay in sec.},{Amount}(,{external mob plugin tag}) |
-| Windup  | Redstone     | {Delay in decisec.}     | ({Repeats}/0)           |
+| Group   | Name                                     | 2nd line syntax         | 3rd line syntax         |
+|---------|------------------------------------------|-------------------------|-------------------------|
+| Button  | [ActionBar](DungeonSign:ActionBar)       | {MSG ID}                | N/A                     |
+| Button  | [BossShop](DungeonSign:BossShop)         | {Shop name}             | N/A                     |
+| Button  | [MSG](DungeonSign:ChatMessage)           | {MSG ID}                | N/A                     |
+| Button  | [Checkpoint](DungeonSign:Checkpoint)     | N/A                     | N/A                     |
+| Button  | [Classes](DungeonSign:Classes)           | {Class name}            | N/A                     |
+| Button  | [End](DungeonSign:End)                   | {Floor in the dungeon}  | N/A                     |
+| Button  | [Leave](DungeonSign:Leave)               | N/A                     | N/A                     |
+| Button  | [Lives](DungeonSign:Lives)               | {Modifier}              | GAME/GROUP/PLAYER       |
+| Button  | [Ready](DungeonSign:Ready)               | N/A                     | {Seconds to auto start} |
+| Button  | [ResourcePack](DungeonSign:ResourcePack) | {ResourcePack ID}/reset | N/A                     |
+| Button  | [SoundMSG](DungeonSign:SoundMessage)     | {Vanilla sound name}/{Sound enum value} | {Category},{volume},{pitch} |
+| Button  | [Teleport](DungeonSign:Teleport)         | {x coordinate},{y},{z}  | {compass direction[1]}  |
+| Button  | [Title](DungeonSign:Title)               | {MSG ID for the title}(,{subtitle})  | N/A        |
+| Passive | [Bed](DungeonSign:Bed)                   | {Team ID}               | N/A                     |
+| Passive | [DungeonChest](DungeonSign:DungeonChest) | N/A                     | ({Loottable name})      |
+| Passive | [Flag](DungeonSign:Flag)                 | {Team ID}               | N/A                     |
+| Passive | [Hologram](DungeonSign:Hologram)         | {MSG ID}                | {Height}                |
+| Passive | [Interact](DungeonSign:Interact)         | {ID of fired I trigger} | _Line 3&4 contain the text that will be showed on line 2&3 of the clickable sign._ |
+| Passive | [Lobby](DungeonSign:Lobby)               | N/A                     | N/A                     |
+| Passive | [Note](DungeonSign:Note)                 | N/A                     | N/A                     |
+| Passive | [Place](DungeonSign:Place)               | {Block ID}              | ({Rotation}\*,{fired sign triggers}\*) |
+| Passive | [Protection](DungeonSign:Protection)     | N/A                     | N/A                     |
+| Passive | [RewardChest](DungeonSign:RewardChest)   | ({Money reward, level reward}) | ({Loottable name}) |
+| Passive | [Script](DungeonSign:Script)             | {Script name}           | N/A                     |
+| Passive | [Start](DungeonSign:Start)               | ({Team ID})             | N/A                     |
+| Rocker  | [Block](DungeonSign:Block)               | {Block ID}              | {Block ID}              |
+| Rocker  | [Door](DungeonSign:Door)                 | N/A                     | N/A                     |
+| Rocker  | [Trigger](DungeonSign:Trigger)           | {ID of fired T trigger} | N/A                     |
+| Windup  | [Command](DungeonSign:Command)           | {Command script ID}     | {Delay in sec.},OP/CONSOLE/DEFAULT |
+| Windup  | [Drop](DungeonSign:Drop)                 | {Item ID}               | {Stack size}(,{Drop rate})
+| Windup  | [Mob](DungeonSign:Mob)                   | {Mob ID = fired M trigger} | {Delay in sec.},{Amount}(,{external mob plugin tag}) |
+| Windup  | [Redstone](DungeonSign:Redstone)         | {Delay in decisec.}     | ({Repeats}/0)           |
 
 [1]: E.g. "N", "NE", "NNE", "E", "ENE"
 
