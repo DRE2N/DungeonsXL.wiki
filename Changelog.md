@@ -82,6 +82,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Redstone signs now use themselves as the block to power if they are not wall signs
   * Announcers with interval <= 0 are now disabled
   * Switched to Bukkit's permission system
+  * Several features now depend on their game rule, including timeToFinish which now requires the gameGoal to be either TIME_SCORE or TIME_SURVIVAL
 * Removed features:
   * Everything related to chunk loading
   * Game types and game type parameter on ready signs
@@ -127,6 +128,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed teleport signs not being accurate](../issues/852)
   * Fixed NPE while disabling the plugin
   * Fixed removeWhenPlayed and floorCount MFD settings
+  * [Fixed portal checks ignoring world](../issues/919)
 * Meta:
   * Added Travis CI integration
   * Improved compilation speed
