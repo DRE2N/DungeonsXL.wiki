@@ -128,7 +128,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [Fixed teleport signs not being accurate](../issues/852)
   * Fixed NPE while disabling the plugin
   * Fixed removeWhenPlayed and floorCount MFD settings
-  * [Fixed portal checks ignoring world](../issues/919)
+  * [Fixed portal checks ignoring world](../issues/663), [also](../issues/919)
 * Meta:
   * Added Travis CI integration
   * Improved compilation speed
