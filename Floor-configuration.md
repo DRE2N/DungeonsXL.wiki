@@ -19,6 +19,11 @@ These values are map specific settings. They don't work as game rules, can't be 
 # Defines the map environment, as this is not saved in the map itself.
 # May be set to either THE_END, NETHER or NORMAL.
 # If this setting is left out (or if no floor config is used at all), NORMAL will be used.
+# NORMAL stores region files in {map}/regions,
+# NETHER in {map}/DIM-1/regions and
+# THE_END in {map}/DIM/regions.
+# CraftBukkit usually splits dimensions into separate world folders,
+# but keeps this folder structure.
 worldEnvironment: THE_END
 
 # Players who can edit the dungeon (/dxl invite)
