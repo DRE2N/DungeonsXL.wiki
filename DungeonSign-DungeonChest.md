@@ -1,4 +1,4 @@
-The **dungeon chest** sign generates a chest whose contents are the entries of the given [loot table](https://github.com/DRE2N/CaliburnAPI/wiki/loot-tables).
+The **dungeon chest** sign generates a chest whose contents are the entries of the given [loot table](https://github.com/DRE2N/CaliburnAPI/wiki/loot-tables). See _[reward chest sign](DungeonSign-RewardChest)_ for chests that add rewards that are given to the players when the game is finished.
 
 | Line | Input                     | Example        |
 |------|---------------------------|----------------|
