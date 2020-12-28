@@ -1,4 +1,4 @@
-The **bed** sign can be attached to a bed to mark it as a team bed
+The **bed** sign can be attached to a bed to mark it as a team bed.
 
 | Line | Input                     | Example     |
 |------|---------------------------|-------------|
