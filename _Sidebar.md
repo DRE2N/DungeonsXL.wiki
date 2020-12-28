@@ -8,7 +8,7 @@
   * [Main configuration](main-configuration)
   * [Administrator commands](administrator-commands)
   * [Permissions](permissions)
-  * [Global signs](global-signs)
+  * [Global structures](global-structures)
   * [Plugin integration](plugin-integration)
   * [Scripts](scripts)
   * [Translations](translations)
