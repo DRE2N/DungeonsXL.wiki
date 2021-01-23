@@ -21,6 +21,7 @@
   * Details
     * [Dungeon NPCs](dungeon-npcs)
     * [Dungeon items](dungeon-items)
+    * [Custom items](custom-items)
     * [Requirements](requirements)
     * [Multi group setups](multi-group-setups)
   * Examples (WIP)
