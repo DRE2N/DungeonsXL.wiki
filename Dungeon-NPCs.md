@@ -73,6 +73,31 @@ The second line is the Vanilla mob ID or whatever the external plugin accepts in
 
 Mob signs spawn their mobs every time anew when they are triggered. That means you'll most likely want to use the distance trigger (D) that fires _once_ when a player gets close to it instead of the presence trigger (P) that fires _every time_ a player gets close to it.
 
+Built-in custom mob plugin IDs:
+
+<table>
+  <tr>
+    <th>Plugin</th>
+    <th>External mob provider tag</th>
+  </tr>
+  <tr>
+    <td>Citizens</td>
+    <td>CI</td>
+  </tr>
+  <tr>
+    <td>CustomMobs</td>
+    <td>CM</td>
+  </tr>
+  <tr>
+    <td>InsaneMobs</td>
+    <td>IM</td>
+  </tr>
+  <tr>
+    <td>MythicMobs</td>
+    <td>MM</td>
+  </tr>
+</table>
+
 ## Citizens
 
 _Note that Citizens uses the plugin ID "CI" and the numeric IDs of its mobs (see /npc list)._
