@@ -147,10 +147,12 @@ key: ["element", "another element"]
 key:
   value_key: "Value String"
   another_value_key: 5.678
+otherKey: "This value is next to, but not inside the section of 'key'."
 ```
 equals
 ```
 key: {value_key: "Value String", another_value_key: 5.678}
+otherKey: "This value is next to, but not inside the section of 'key'."
 ```
 
 Note: The Bukkit configuration API can only represent maps as sections of the configuration. In this user-oriented wiki, the terms "configuration section" and "map" are mostly used as synonyms, even though developers must not confuse them with each other.
