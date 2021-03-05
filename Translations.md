@@ -27,7 +27,7 @@ An inoffical Brazilian Portuguese translation created by Edson-G for DungeonsXL 
 An inofficial Italian translation created by architetto14 is available [here](../tree/translations/languages/italian.yml). If you'd like to contribute, please comment on [this issue](../issues/416).
 
 ## Russian
-An inofficial Russian translation created by Trimitor is available [here](../tree/translations/languages/spanish.yml). If you'd like to contribute, please open a new issue.
+An inofficial Russian translation created by Trimitor is available [here](../tree/translations/languages/russian.yml). If you'd like to contribute, please open a new issue.
 
 ## Spanish
 An inofficial Spanish translation created by UltramarEdoras is available [here](../tree/translations/languages/spanish.yml). If you'd like to contribute, please comment on [this issue](../issues/988).
