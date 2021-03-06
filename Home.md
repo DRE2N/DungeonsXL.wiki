@@ -1,4 +1,4 @@
-![DungeonsXL](http://feuerstern.bplaced.net/ressourcen/logos/DungeonsXL.png)
+![DungeonsXL](https://erethon.de/resources/logos/DungeonsXL.png)
 
 ### Welcome to the wiki.
 
