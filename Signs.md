@@ -107,7 +107,7 @@ everything else = Terminal
 | Rocker  | [Trigger](DungeonSign-Trigger)           | {ID of fired T trigger} | N/A                     |
 | Windup  | [Command](DungeonSign-Command)           | {Command script ID}     | {Delay in sec.},OP/CONSOLE/DEFAULT |
 | Windup  | [Drop](DungeonSign-Drop)                 | {Item ID}               | {Stack size}(,{Drop rate})
-| Windup  | [Mob](DungeonSign-Mob)                   | {Mob ID = fired M trigger} | {Delay in sec.},{Amount}(,{external mob plugin tag}) |
+| Windup  | [Mob](dungeon-npcs#mob-signs)            | {Mob ID = fired M trigger} | {Delay in sec.},{Amount}(,{external mob plugin tag}) |
 | Windup  | [Redstone](DungeonSign-Redstone)         | {Delay in decisec.}     | ({Repeats}/0)           |
 
 [1]: E.g. "N", "NE", "NNE", "E", "ENE"
