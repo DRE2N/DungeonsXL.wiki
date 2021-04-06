@@ -27,4 +27,4 @@ Add a [start sign](signs#start) and a bed with an attached [bed sign](signs#bed)
 You can use [BossShop signs](signs#bossshop) for shops and [drop signs](signs#drop) for currency resources.
 
 ## Download
-An example map is available for download [here](http://erethon.de/resources/dxl/Bedwars.zip).
+An example map is available for download [here](https://erethon.de/resources/dxl/Bedwars.zip).
