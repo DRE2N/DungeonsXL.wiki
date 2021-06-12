@@ -60,7 +60,7 @@ These values set for how many ticks the title is showed:
 | timeToNextPlayAfterFinish | The time in hours until a player can play this dungeon again after finishing it. | Integer | 0 |  |
 | mustFinishOne | The dungeons of which one must be finished to start this dungeon. | List of dungeons | null | null = none |
 | mustFinishAll | The dungeons of which all must be finished to start this dungeon. | List of dungeons | null | null = none |
-| timeLastPlayedReqiredDungeons | Maximum time in hours since the dungeons specified by other rules were finished. | Integer | 0 | 0 = ignore |
+| timeLastPlayedRequiredDungeons | Maximum time in hours since the dungeons specified by other rules were finished. | Integer | 0 | 0 = ignore |
 | timeToNextLoot | The time in hours until a player can get loot from this dungeon again. | Integer | 0 | This does not prevent the player from playing the game. He may still join the game and help others getting rewards, but won't get any himself. |
 
 ### Rewards
