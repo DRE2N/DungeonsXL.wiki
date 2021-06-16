@@ -18,6 +18,8 @@ commands:
   - deop %player%
 ```
 
+The file name without the ".yml" extension is used in the second line.
+
 The third line determines the delay between commands from the list and the executor. "DEFAULT" makes the players run the command with their own permissions, "OP" makes them execute the command as operators and if "CONSOLE" is used, the console runs the command.
 
 If no player can be attributed to the trigger, placeholders involving a player will not work.
