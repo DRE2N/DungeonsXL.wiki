@@ -10,6 +10,7 @@ Players who obtain or lose these states in a dungeon / the main world will not g
 
 * Other containers can only be reward or dungeon chests in Minecraft 1.12.1 and higher.
 * The fireTick gamerule works only in Minecraft 1.13 and higher.
+* [Dungeon items](dungeon-items) require Minecraft 1.16.5 or higher
 
 DungeonsXL is programmed with older versions in mind, but only tested with the latest version of Spigot. If you encounter any issues running an older version, please report them.
 
