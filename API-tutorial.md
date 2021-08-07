@@ -13,7 +13,7 @@ The DungeonsXL API can be built from source or downloaded from the Maven reposit
     <dependencies>
         <dependency>
             <groupId>de.erethon.dungeonsxl</groupId>
-            <artifactId>dungeonsxl-api/artifactId>
+            <artifactId>dungeonsxl-api</artifactId>
             <version>0.18-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
