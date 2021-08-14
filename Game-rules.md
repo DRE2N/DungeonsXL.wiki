@@ -82,8 +82,8 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | breakPlacedBlocks | If blocks that have been placed by players may be broken. | Boolean | false |   |
 | breakWhitelist | Blocks that may be broken with or without specific tools. | Map of materials to break and tools to use to do so | null | Keep the value list empty to allow any tool. _breakBlocks_ must be true. |
 | interactionBlacklist | Blocks that players may not interact with. | Map of materials to interact with and tools to use to do so | null | Keep the value list empty to allow any tool. |
-| damageProtectedEntities | Entities that may not be damaged. | Set of entities | [ARMOR_STAND, ITEM_FRAME, PAINTING] | If this is left out and if breakBlocks is true, nothing will be protected by default. |
-| interactionProtectedEntities | Entities that players may not interact with. | Set of entities | [ARMOR_STAND, ITEM_FRAME] | If this is left out and if breakBlocks is true, nothing will be protected by default. |
+| damageProtectedEntities | Entities that may not be damaged. | Set of entities | [ARMOR_STAND, ITEM_FRAME, PAINTING] |   |
+| interactionProtectedEntities | Entities that players may not interact with. | Set of entities | [ARMOR_STAND, ITEM_FRAME] |   |
 | placeBlocks | If blocks may be placed. | Boolean | false |   |
 | placeWhitelist | Blocks that may be placed. | List of materials | null | placeBlocks is supposed to be set to "true" if this should be used. |
 | fireTick | = Vanilla doFireTick | Boolean | false |   |
