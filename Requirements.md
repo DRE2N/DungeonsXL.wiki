@@ -83,6 +83,7 @@ requirements:
 ### Finished dungeons
 The dungeons that must be finished before the dungeon may be played.
 ```
+requirements:
   # Players must have finished all of the following dungeons at least once:
   finishedDungeons:
     - Test1       # Test1
