@@ -234,4 +234,11 @@ requirements:
     - Test2/Test3 # AND EITHER Test2 and Test3
     - 7:Test4     # and Test4 within the last 7 hours
     - 0.05:Test5  # and Test5 within the last 3 minutes
+
+# Enables drops of all mobs.
+mobDrops: true
+# Or alternatively, a whitelist of mob types that may drop items can be used:
+mobDrops:
+  - COW
+  - SHEEP
 ```
