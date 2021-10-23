@@ -81,6 +81,8 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 | placeBlocks | If or which blocks may be placed. | Boolean or list of materials | false |   |
 | fireTick | = Vanilla doFireTick | Boolean | false |   |
 | blockFadeDisabled | Blocks that don't fade away. | Set of blocks | null | Add e.g. "ICE" to prevent ice from melting. |
+| mobExpDrops | If or which mobs drop experience points. | Boolean or list of entities | false |   |
+| mobItemDrops | If or which mobs drop items. | Boolean or list of entities | false |   |
 
 ### Inventory
 | Name | Explanation | Possible values | Default value | Annotation |
