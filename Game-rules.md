@@ -56,11 +56,6 @@ These values set for how many ticks the title is showed:
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
 | requirements | The requirements to start this dungeon. | List of requirements | Empty list | How exactly a requirement is represented in YAML is determined by its type or even by a custom reader. See [here](requirements). |
-| timeToNextPlayAfterStart | The time in hours until a player can play this dungeon again after starting it. | Integer | 0 |  |
-| timeToNextPlayAfterFinish | The time in hours until a player can play this dungeon again after finishing it. | Integer | 0 |  |
-| mustFinishOne | The dungeons of which one must be finished to start this dungeon. | List of dungeons | null | null = none |
-| mustFinishAll | The dungeons of which all must be finished to start this dungeon. | List of dungeons | null | null = none |
-| timeLastPlayedRequiredDungeons | Maximum time in hours since the dungeons specified by other rules were finished. | Integer | 0 | 0 = ignore |
 | timeToNextLoot | The time in hours until a player can get loot from this dungeon again. | Integer | 0 | This does not prevent the player from playing the game. He may still join the game and help others getting rewards, but won't get any himself. |
 
 ### Rewards
@@ -111,10 +106,7 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 |---|---|---|---|---|
 | gameMode | Vanilla game mode. | "ADVENTURE", "CREATIVE", "SPECTATOR" or "SURVIVAL" | SURVIVAL |   |
 | difficulty | Vanilla difficulty. | "PEACEFUL", "EASY", "NORMAL" or "HARD" | NORMAL |   |
-| gameGoal | Sets the goal of the game. | [Game goal](game-goal) | END |   |
-| initialScore | Score used for capture the flag and similar game types. | Integer | 3 |   |
-| scoreGoal | The amount of goals to score before the game ends. | Integer | -1 | -1 = not used |
-| timeToFinish | The time to finish the dungeon in seconds. If the group has no time left, the players get kicked. | Integer | -1 | -1 = no time limit |
+| gameGoal | Sets the goal of the game. | [Game goal](game-goal) | {type: "END", timeToFinish: -1} |   |
 | timeToNextWave | The time until a new mob waves begins when enough mobs are killed. | Integer | 10 |   |
 
 ### Respawn options
