@@ -235,10 +235,16 @@ requirements:
     - 7:Test4     # and Test4 within the last 7 hours
     - 0.05:Test5  # and Test5 within the last 3 minutes
 
-# Enables drops of all mobs.
-mobDrops: true
-# Or alternatively, a whitelist of mob types that may drop items can be used:
-mobDrops:
+# Enables EXP drops of all mobs.
+mobExpDrops: true
+# Or alternatively, a whitelist of mob types that may drop EXP can be used:
+mobExpDrops:
+  - COW
+  - SHEEP
+# The item drop rule works the same way:
+mobItemDrops: true
+# or:
+mobItemDrops:
   - COW
   - SHEEP
 ```
