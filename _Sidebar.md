@@ -23,6 +23,7 @@
     * [Dungeon items](dungeon-items)
     * [Custom items](custom-items)
     * [Requirements](requirements)
+    * [Game goal](game-goal)
     * [Multi group setups](multi-group-setups)
   * Examples (WIP)
     * [Simple dungeon](simple-dungeon)
