@@ -73,8 +73,7 @@ DungeonsXL currently does not use the rewards game rule internally. However, add
 ### World and entity protection etc.
 | Name | Explanation | Possible values | Default value | Annotation |
 |---|---|---|---|---|
-| breakBlocks | If or which blocks may be broken (with which tools). | Boolean or map of materials to break and tools to use to do so | false | Keep the value list empty to allow any tool. |
-| breakPlacedBlocks | If blocks that have been placed by players may be broken. | Boolean | false |   |
+| breakBlocks | If or which blocks may be broken (with which tools). | "true", "false", "placed", or map of materials to break and tools to use to do so | false | Keep the value list empty to allow any tool. "placed" means blocks that have been placed by a player may be broken. |
 | interactionBlacklist | Blocks that players may not interact with. | Map of materials to interact with and tools to use to do so | null | Keep the value list empty to allow any tool. |
 | damageProtectedEntities | Entities that may not be damaged. | Set of entities | [ARMOR_STAND, ITEM_FRAME, PAINTING] |   |
 | interactionProtectedEntities | Entities that players may not interact with. | Set of entities | [ARMOR_STAND, ITEM_FRAME] |   |
