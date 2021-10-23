@@ -29,7 +29,7 @@ worldEnvironment: THE_END
 # Players who can edit the dungeon (/dxl invite)
 # You my add both UUIDs and names.
 invitedPlayers:
-- sataniel
+  - sataniel
 ```
 ## Game rules
 ```
@@ -88,9 +88,9 @@ requirements:
   # Dungeon can only be played on a friday and from sunday to tuesday respectively at 15-16 o'clock.
   # Note that the week in the Java Calendar API begins with sunday, so SATURDAY-SUNDAY does not work.
   timeframe:
-  - "FRIDAY"
-  - "SUNDAY-TUESDAY"
-  - "15-16"
+    - "FRIDAY"
+    - "SUNDAY-TUESDAY"
+    - "15-16"
   # Time in hours until a player can play this dungeon again
   # This prevents players from playing the dungeon again if they started the dungeon,
   # no matter if they finished, left it or got kicked.
@@ -149,14 +149,14 @@ breakBlocks:
 # and item frames will be protected by default.
 # If this is left out and if breakBlocks is true, nothing will be protected by default.
 damageProtectedEntities:
-- SLIME
-- PAINTING
+  - SLIME
+  - PAINTING
 # A list of all entity types 
 # If this is left out AND if breakBlocks is false, armor stands
 # and item frames will be protected by default.
 # If this is left out and if breakBlocks is true, nothing will be protected by default.
 interactionProtectedEntities:
-- ARMOR_STAND
+  - ARMOR_STAND
 
 # If blocks may be placed.
 # (The following rule can be either a boolean or a whitelist of blocks to place.)
@@ -198,7 +198,7 @@ messages:
 
 # Items you cannot drop or destroy
 secureObjects:
-- 69
+  - 69
 
 # A list of permissions players get while they play the game.
 # The permissions get removed as soon as the player leaves the game.
