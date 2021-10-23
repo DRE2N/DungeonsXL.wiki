@@ -41,24 +41,18 @@ invitedPlayers:
 # -1 = never / 0 = immediately
 timeUntilKickOfflinePlayer: 10000
 
-# Time in hours until a player can play this dungeon again
-# This prevents players from playing the dungeon again if they started the dungeon,
-# no matter if they finished, left it or got kicked.
-timeToNextPlayAfterStart: 6
-
-# This only prevents players from playing the dungeon again if they finished it correctly.
-# If they leave it or get kicked, players can always retry a dungeon.
-timeToNextPlayAfterFinish: 12
-
 # Time until a player can get loot for another time
 timeToNextLoot: 12
 
 # Time until a new mob waves begins when enough mobs are killed.
 timeToNextWave: 10
 
-# Dungeons can be played with a timer.
-# If the group has no time left, the players get kicked.
-timeToFinish: 240
+# See https://github.com/DRE2N/DungeonsXL/wiki/game-goal for more information.
+gameGoal:
+  type: END
+  # Dungeons can be played with a timer.
+  # If the group has no time left, the players get kicked.
+  timeToFinish: 240
 
 # The game mode, SURVIVAL if nothing
 gameMode: ADVENTURE
@@ -79,18 +73,6 @@ gameCommandWhitelist:
   - f show
   - ch global
 
-# MAKE SURE YOU EDIT THIS PART!
-# One of these Dungeons must be finished ("any" for any dungeon).
-# If you do not want any, leave this empty.
-mustFinishOne:
-  - any
-
-# All of these Dungeons must be finished. If you do not want any, leave this empty.
-mustFinishAll:
-  - jumpinjackflash
-  - highwaytohell
-  - wontgetfooledagain
-
 # Max time in hours after the last finish of one of the Dungeons above
 timeLastPlayed: 336
 
@@ -109,6 +91,19 @@ requirements:
   - "FRIDAY"
   - "SUNDAY-TUESDAY"
   - "15-16"
+  # Time in hours until a player can play this dungeon again
+  # This prevents players from playing the dungeon again if they started the dungeon,
+  # no matter if they finished, left it or got kicked.
+  timeSinceStart: 0.05 # 3 minutes
+  # This only prevents players from playing the dungeon again if they finished it correctly.
+  # If they leave it or get kicked, players can always retry a dungeon.
+  timeSinceFinish: 24.0
+  # Players must have finished all of the following dungeons at least once:
+  finishedDungeons:
+    - Test1       # Test1
+    - Test2/Test3 # AND EITHER Test2 and Test3
+    - 7:Test4     # and Test4 within the last 7 hours
+    - 0.05:Test5  # and Test5 within the last 3 minutes
   feeMoney: 7.5
   feeLevel: 2
   # If the group has too many or not enough members, the players will not be allowed to use the ready sign.
@@ -137,13 +132,13 @@ keepInventoryOnFinish: false
 # Shall players keep their inventory when they leave the dungeon without succeeding?
 keepInventoryOnEscape: false
 
-# If players can build and destroy blocks in this world.
+# If players can destroy blocks in this world.
+# (The following rule can be either a boolean, "placed" or a whitelist of blocks to break.)
 breakBlocks: false
-# If players may destroy blocks they placed themselves.
-breakPlacedBlocks: true
-# A whitelist of breakable blocks.
-# breakBlocks is supposed to be set to "true" if this should be used.
-breakWhitelist:
+# OR: Players may break blocks they placed themselves, but no other blocks.
+breakBlocks: placed
+# OR: A whitelist of breakable blocks.
+breakBlocks:
   # A material value and a list of all tools that can destroy this block
   SPONGE: ["IRON_PICKAXE", "STICK"]
   # Dirt blocks can be destroyed with any tool
@@ -163,11 +158,33 @@ damageProtectedEntities:
 interactionProtectedEntities:
 - ARMOR_STAND
 
+# If blocks may be placed.
+# (The following rule can be either a boolean or a whitelist of blocks to place.)
 placeBlocks: true
-# A whitelist of placeable blocks.
-# placeBlocks is supposed to be set to "true" if this should be used.
-placeWhitelist:
+# OR: A whitelist of placeable blocks.
+placeBlocks:
   - SPONGE
+
+# = Vanilla doFireTick
+fireTick: false
+
+# Blocks that don't fade away.
+blockFadeDisabled:
+  - ICE
+  - OAK_LEAVES
+
+# Enables EXP drops of all mobs.
+mobExpDrops: true
+# Or alternatively, a whitelist of mob types that may drop EXP can be used:
+mobExpDrops:
+  - COW
+  - SHEEP
+# The item drop rule works the same way:
+mobItemDrops: true
+# or:
+mobItemDrops:
+  - COW
+  - SHEEP
 
 # Amount of lives a player initially has when he enters a dungeon
 initialLives: 3
@@ -216,35 +233,4 @@ thunder: true
 # The time ticks (to be used like in the vanilla /time command)
 time: 20000
 
-```
-
-New in an upcoming version:
-```
-requirements:
-  # Time in hours until a player can play this dungeon again
-  # This prevents players from playing the dungeon again if they started the dungeon,
-  # no matter if they finished, left it or got kicked.
-  timeSinceStart: 0.05 # 3 minutes
-  # This only prevents players from playing the dungeon again if they finished it correctly.
-  # If they leave it or get kicked, players can always retry a dungeon.
-  timeSinceFinish: 24.0
-  # Players must have finished all of the following dungeons at least once:
-  finishedDungeons:
-    - Test1       # Test1
-    - Test2/Test3 # AND EITHER Test2 and Test3
-    - 7:Test4     # and Test4 within the last 7 hours
-    - 0.05:Test5  # and Test5 within the last 3 minutes
-
-# Enables EXP drops of all mobs.
-mobExpDrops: true
-# Or alternatively, a whitelist of mob types that may drop EXP can be used:
-mobExpDrops:
-  - COW
-  - SHEEP
-# The item drop rule works the same way:
-mobItemDrops: true
-# or:
-mobItemDrops:
-  - COW
-  - SHEEP
 ```
