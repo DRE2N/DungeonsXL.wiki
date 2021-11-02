@@ -14,14 +14,14 @@ The DungeonsXL API can be built from source or downloaded from the Maven reposit
         <dependency>
             <groupId>de.erethon.dungeonsxl</groupId>
             <artifactId>dungeonsxl-api</artifactId>
-            <version>0.18-SNAPSHOT</version>
+            <version>0.18-PRE-02</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
     <repositories>
         <repository>
             <id>dre-repo</id>
-            <url>http://erethon.de/repo</url>
+            <url>https://erethon.de/repo</url>
         </repository>
     </repositories>
 ````
