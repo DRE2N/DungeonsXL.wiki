@@ -16,8 +16,8 @@
 * Dungeon setup
   * [Signs](signs)
   * [Game rules](game-rules)
-  * [Dungeon configuration](dungeon-configuration)
-  * [Floor configuration](floor-configuration)
+  * [Linked dungeon configuration](dungeon-configuration)
+  * [Dungeon world configuration](floor-configuration)
   * Details
     * [Dungeon NPCs](dungeon-npcs)
     * [Dungeon items](dungeon-items)
