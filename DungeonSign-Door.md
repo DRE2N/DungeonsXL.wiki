@@ -1,4 +1,4 @@
-The **door** sign locks the sign it is attached to and opens it when it is triggered.
+The **door** sign locks the door it is attached to and opens it when it is triggered.
 
 | Line | Input                     | Example |
 |------|---------------------------|---------|
