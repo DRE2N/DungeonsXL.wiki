@@ -112,6 +112,10 @@ everything else = Terminal
 
 [1]: E.g. "N", "NE", "NNE", "E", "ENE"
 
+## How to copy a sign
+
+You can copy a sign and its configuration by right-clicking it with a stick. To paste it, you just have to right click an empty sign with the stick.
+
 ## Triggers
 
 | Symbol | Name     | Usage                 | Trigger condition                       | Annotation               |
