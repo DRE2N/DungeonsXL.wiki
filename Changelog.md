@@ -6,9 +6,11 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [More pets](../issues/108)
 
 ## Release
-### Far future
+* 1.0
+  * Better, more dynamic way to enter dungeons
+
 ## Beta
-### [0.20](../milestone/11)
+### [Bugfix patches](../milestone/11)
 * Bugfixes:
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/542)
   - [ ] [Fixed finishing dungeons](../issues/216)
@@ -16,10 +18,18 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ### [0.19](../milestone/14)
 * New features:
   * New build system
-  - [ ] [New mob wave system](../issues/383)
-  - [ ] [Overhauled trigger system](../issues/452)
+  - [ ] [New mob set system](../issues/383)
+  - [x] [Overhauled trigger system](../issues/452)
+  - [x] Fixed and streamlined the build process, no more reliance on broken infrastructure
+  - [x] Added support for modern post-hard fork Paper
+* Changes:
+  - [x] Plugin now compiles against Spigot 26.2
+  - [x] Fixed many compatibility regresses for all Minecraft and Java versions, so it's now technically compatible with 1.8.8-26.2 and Java 8 and higher (again)
+  - [x] Consolidated a lot of old libraries (including ItemsXL) into "XLib"
+  - [x] We're now using the MiniMessage version bundled with Paper, so the <red>message</red> format isn't available on Spigot anymore but only on Paper and its forks (such as Purpur). You can still use classic &4color codes on Spigot.
 * Removed features:
-  - [ ] floor dungeons
+  - [x] multi floor dungeons
+  - [x] Legacy mob wave system and progress triggers
 
 * New features:
   * Integrations:
