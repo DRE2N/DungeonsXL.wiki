@@ -7,6 +7,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 
 ## Release
 ### Far future
+## Beta
 * New features:
   * Integrations:
     * [FactionsXL](../issues/129)
@@ -15,6 +16,7 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * [command reward](../issues/694)
 
 
+# History
 ## Beta
 ### 0.18.x / [0.19.x](../milestone/11)
 * Bugfixes:
@@ -136,8 +138,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Added Travis CI integration
   * Improved compilation speed
 
-# History
-## Beta
 ### 0.17.8
 * [Fixed script sign behavior](../issues/443), [also](../issues/563)
 * Improved group disbanding message
