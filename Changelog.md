@@ -8,6 +8,19 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 ## Release
 ### Far future
 ## Beta
+### [0.20](../milestone/11)
+* Bugfixes:
+  - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/542)
+  - [ ] [Fixed finishing dungeons](../issues/216)
+
+### [0.19](../milestone/14)
+* New features:
+  * New build system
+  - [ ] [New mob wave system](../issues/383)
+  - [ ] [Overhauled trigger system](../issues/452)
+* Removed features:
+  - [ ] floor dungeons
+
 * New features:
   * Integrations:
     * [FactionsXL](../issues/129)
