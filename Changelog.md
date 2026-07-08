@@ -10,6 +10,14 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
   * Better, more dynamic way to enter dungeons
 
 ## Beta
+### Future feature updates
+* New features:
+  * Integrations:
+    * [FactionsXL](../issues/129)
+  * [Global placeholder system](../issues/537)
+  * ["Spectator" implementation of DInstancePlayer](../issues/429) 
+  * [command reward](../issues/694)
+
 ### [Bugfix patches](../milestone/11)
 * Bugfixes:
   - [ ] [Fixed plugin breaking randomly (/dxl leave)](../issues/225), [also](../issues/312), [also](../issues/542)
@@ -30,14 +38,6 @@ This changelog covers changes as of DungeonsXL Beta 0.8.2. [Earlier versions](ht
 * Removed features:
   - [x] multi floor dungeons
   - [x] Legacy mob wave system and progress triggers
-
-* New features:
-  * Integrations:
-    * [FactionsXL](../issues/129)
-  * [Global placeholder system](../issues/537)
-  * ["Spectator" implementation of DInstancePlayer](../issues/429) 
-  * [command reward](../issues/694)
-
 
 # History
 ## Beta
