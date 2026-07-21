@@ -87,5 +87,3 @@ A global announcer repeatingly continually invites all players or all players wh
 ### Testing without reward
 You can test a dungeon without rewards by using the test game type. A test game can be started with _/dxl test_ while the command sender is in a dungeon lobby.
 
-## Multi floor dungeons (MFDs)
-As mentioned above, dungeons can also consist of multiple instances that are linked together. Creating a multi floor dungeon is as simple as creating a [dungeon configuration](dungeon-configuration). You can then join an MFD with _/dxl play {script name}_.
