@@ -1,4 +1,4 @@
-![DungeonsXL](https://erethon.de/resources/logos/DungeonsXL.png)
+![DungeonsXL](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/DungeonsXL.png)
 
 ### Welcome to the wiki.
 
