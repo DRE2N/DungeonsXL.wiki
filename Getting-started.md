@@ -1,35 +1,32 @@
 _DungeonsXL_ is, after all, a relatively complex plugin. In order to understand it, you should go on step by step, try out the features you're interested in and get a feeling for them.
 
-First of all, make sure [ItemsXL](https://www.spigotmc.org/resources/itemsxl.14472/) is installed on your server. You also might want to check out the [soft dependencies and incompatibilities](plugin-integration) of DXL. Even though DungeonsXL will work perfectly fine without anything else but IXL, specialized plugins may be useful additions.
+First of all, make sure [XLib](https://www.spigotmc.org/resources/xlib.14472/) is installed on your server. You also might want to check out the [soft dependencies and incompatibilities](plugin-integration) of DXL. Even though DungeonsXL will work perfectly fine without anything else but XLib, specialized plugins may be useful additions.
 
 Especially if you're using Minecraft 1.8.x, you should read the [legacy support page](legacy-support) to avoid confusion as some features might not work with old versions.
 
+# Principle
+DungeonsXL is fundamentally a world instantiation system. The basic principle is: You pre-build a world in an [editor mode](#editing-the-map). Players play an individual copy of what you build alone, in groups or (competitively with or without PvP) in multiple groups. Multiple playthroughs can happen simultaneously without players interacting with each other, because each loaded instance is its own world.
+
 # The first dungeon
-## Creation
-Let's start by creating a first dungeon map.
+## Creating worlds
+The command _/dxl create {dungeon name}_ will create a new flat world where you can build the structures you desire to be inside your dungeon. The player who created the new map will instantly be teleported to the map spawn.
 
-Every dungeon map is a fully functional dungeon by itself (single floor dungeon), but it can also be used in the context of another multi floor dungeon, where each floor is a separate map.
-
-The command _/dxl create {map name}_ will create a new flat world where you can build the structures you desire to be inside your dungeon. The player who created the new map will instantly be teleported to the map spawn.
-
-You can always leave a dungeon map (or, precisely: A dungeon player group) with _/dxl leave_. A player who leaves a dungeon gets his old inventory, potion effects, levels, game mode etc. back.
+You can always leave a dungeon instance, be it an edit or game world, with _/dxl leave_. A player who leaves an edit world gets his old inventory, potion effects, levels, game mode etc. back.
 
 ### Importing maps
 Of course, you can use an already built map as well. Just copy any map you want as a DXL map to _DungeonsXL/maps/_; DungeonsXL will find and recognize it.
 
-You can also easily import a map from the world container of the server (the world container of CraftBukkit is the main directory) with _/dxl import {map name}_.
+You can also easily import a map from the world container of the server (the world container of CraftBukkit is the main directory) with _/dxl import {world name}_.
 
 ### Editing the map
-If you want to work on an existing map, just type in _/dxl edit {map name}_. You can see a list of all existing maps with _/dxl list_. If a player edits a map, he gets creative mode, the inventory is saved and cleared and all commands are denied unless the player has the permission node _dxl.bypass_. Therefore, a player who is editing a dungeon map is **unable to interact with the main worlds of the server**. This is quite useful if you want to provide a possibility to build in creative mode without the need to grant dangerous permissions.
+If you want to work on an existing map, just type in _/dxl edit {dnugeon name}_. You can see a list of all existing dungeon maps with _/dxl list_. If a player edits a map, he gets creative mode, the inventory is saved and cleared and all commands are denied unless the player has the permission node _dxl.bypass_. Therefore, a player who is editing a dungeon map is **unable to interact with the main worlds of the server**. This is quite useful if you want to provide a possibility to build in creative mode without the need to grant dangerous permissions.
 
 A player is allowed to edit a map if he has the permission node _dxl.edit_ or if he is explicitely invited to work on a map. To invite a player, run the command _/dxl invite {player name} {map}_.
 
 ## Setting up the details of the game
 ### Signs
 
-(todo: fix img)
-
-![Sign concept](http://feuerstern.bplaced.net/ressourcen/DXLSigns/SignConcept.png)
+![Sign concept](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/sign_example.png)
 
 Block structures are not the only thing to prepare in the edit mode. You can also setup the details of the game experience, like where the players spawn, checkpoints, enemy spawn points and so on. This can be done with signs with special codes. Dungeon signs will disappear when players play the game, so you do not need to worry about hiding them. A list of all sign codes is available [here](signs).
 
