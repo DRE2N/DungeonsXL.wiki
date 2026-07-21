@@ -35,7 +35,7 @@
 * [FAQ](faq)
 
 ### Developer's guide
-* [License](https://github.com/DRE2N/DungeonsXL/blob/master/LICENSE)
+* [License](license)
 * [API tutorial](api-tutorial)
 * [JavaDoc](http://erethon.de/javadocs/dungeonsxl)
 * [Contributions](contributions)
