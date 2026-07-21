@@ -37,5 +37,5 @@
 ### Developer's guide
 * [License](license)
 * [API tutorial](api-tutorial)
-* [JavaDoc](http://erethon.de/javadocs/dungeonsxl)
+* [JavaDoc](http://erethon.de/javadocs/dungeonsxl) (currently defunct)
 * [Contributions](contributions)
