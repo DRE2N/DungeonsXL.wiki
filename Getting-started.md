@@ -63,24 +63,28 @@ The portal does not need any link to the dungeon as this is defined by the signs
 
 If you'd like to, you can specify other materials than the portal block through the command, for example through _/dxl portal WATER_. Portal blocks are recommended because they obviously are the block that is intended to be a portal. They are explicitly supported, while other materials are not handled specifically and might not work as intended or break upon new Minecraft versions if their physics change.
 
-A correct sign ~/ portal~ (todo: new img) setup should look similar to this:
+A correct sign / portal setup should look similar to this:
 
-[DXL]
+![Process](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/portal_process.png)
 
-Group
+_Process while doing /dxl portal_
 
-MyDungeon
+![Result](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/portal_result.png)
 
-4
+_Result_
+
+![Global group sign example](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/signs/global_group.png)
+
+_Sign code to setup group sign_
+
+![Global leave sign example](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/signs/global_leave.png)
+
+_Sign code to setup leave sign_
 
 **To remove a portal or global sign, use _/dxl break_.**
 
 ### Command
 A game can also be started with the _/dxl play_ command. This is the easiest way to test your dungeons. Groups can be set up with the _/dxl group_ command. Make sure to give players the correct permissions if you want to use this feature - by default, they are disabled.
 
-### Announcer
-A global announcer repeatingly continually invites all players or all players who are on a specific map to join a game. Read more [here](scripts#announcements) for details.
-
 ### Testing without reward
-You can test a dungeon without rewards by using the test game type. A test game can be started with _/dxl test_ while the command sender is in a dungeon lobby.
-
+You can test a dungeon without rewards by using _/dxl test_ instead of _/dxl play._ This is useful for builders who are not admins.
