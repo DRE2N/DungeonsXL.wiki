@@ -1,29 +1,4 @@
-One of the most important things you need to understand in order to work effectively with DungeonsXL is the _game rule priority system_. _Game rules_ define the frame conditions of your DXL games.
-
-![Where do I put my game rules?](https://erethon.de/resources/dxl/DXL-GameRules.png)
-
-***
-
-1. [Inheritance system](#inheritance-system)
-2. [Rules](#rules)
-
-***
-
-
-## Inheritance system
-Game rules follow a principle of subsidiarity and can be fetched from multiple sources. Thus, dungeon and floor configurations are by design not created automatically. In case of contradicting game rules, only one rule will finally affect the game. Which one is determinated by the inheritance system (first = overriding; last = subsidiary):
-
-### 1. [Dungeon config](dungeon-configuration) override values
-
-### 2. [Floor config](floor-configuration) values
-Note that not all floor configuration values are game rules, like for example the list of invited players.
-
-### 3. Dungeon config default values
-
-### 4. [Main config](main-configuration) default values
-
-### 5. Internal default values
-If no values are set, DXL will use its internal default values.
+**Game rules** manage the framework conditions of how a dungeon is played. They're set up in a [dungeon world config](floor-configuration). Values that aren't included in the dungeon's world config are taken from the global main configuration's default section.
 
 ## Players and permissions
 | Name | Explanation | Possible values | Default value | Annotation |
