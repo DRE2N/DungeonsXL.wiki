@@ -3,7 +3,9 @@
 The principle is easy: A dungeon builder enters an edit world, puts a sign somewhere and writes a specific code on it. Whenever a player enters an instance of the dungeon, the signs turn into air and _do things,_ such as summoning NPCs, sending messages to the player, serving as checkpoints or ending the game and sending the players back into the main world. When exactly that happens is determined by a trigger code. For example, a checkpoint may be triggered when a player is in range, a door is opened when a key item is used and so forth.
 
 ***
-1. [List of signs by their group](#list-of-signs-by-their-group)
+1. [Signs](#signs)
+  * 1. [By purpose](by-purpose)
+  * 2. [Syntax and groups](syntax-and-groups)
 2. [List of triggers](#triggers)
 3. [Groups](#groups)
   * 1. [Button](#button)
@@ -11,7 +13,46 @@ The principle is easy: A dungeon builder enters an edit world, puts a sign somew
   * 3. [Rocker](#rocker)
   * 4. [Windup](#windup)
 ***
-## List of signs by their group
+
+## Signs
+### By purpose
+
+| Name                                     | Purpose                 |
+|------------------------------------------|-------------------------|
+| [ActionBar](DungeonSign-ActionBar)       | Sends an action bar message to the player. |
+| [BossShop](DungeonSign-BossShop)         | Opens a [BossShop](https://www.spigotmc.org/resources/bossshoppro-the-most-powerful-chest-gui-shop-menu-plugin.222/) GUI |
+| [MSG](DungeonSign-MSG)                   | Sends a chat message to the player. |
+| [Checkpoint](DungeonSign-Checkpoint)     | Creates a checkpoint where players respawn on death. |
+| [Classes](DungeonSign-Classes)           | Allows the selection of an item kit (for dungeons that players don't play with their own items). |
+| [End](DungeonSign-End)                   | Ends the dungeon game. |
+| [Leave](DungeonSign-Leave)               | Allows a player to leave a dungeon without finishing it. They won't get rewards. |
+| [Lives](DungeonSign-Lives)               | Gives extra lives or takes them away. |
+| [Ready](DungeonSign-Ready)               | Dungeons aren't fully initialized until all players have triggered this sign. |
+| [ResourcePack](DungeonSign-ResourcePack) | Asks the player to download and use a specific resource pack. |
+| [SoundMSG](DungeonSign-SoundMessage)     | Plays a sound. |
+| [Teleport](DungeonSign-Teleport)         | Teleports a player within the dungeon. |
+| [Title](DungeonSign-Title)               | Sends a title to the player. |
+| [Bed](DungeonSign-Bed)                   | Like in bed wars, marks a bed that allows group members to respawn on death until it's destroyed by another group.|
+| [DungeonChest](DungeonSign-DungeonChest) | Marks a chest as one that players can open and take items from in the dungeon. This isn't necessary for signs to work, but it can also populate chests with loottables where items have specific spawn chances. |
+| [Flag](DungeonSign-Flag)                 | A group's flag for capture the flag type games. |
+| [Hologram](DungeonSign-Hologram)         | Spawns a hologram provided by [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays). |
+| [Interact](DungeonSign-Interact)         | Creates a sign that fires an interact trigger when it's touched. |
+| [Lobby](DungeonSign-Lobby)               | Marks the location where players initially spawn. |
+| [Note](DungeonSign-Note)                 | Does literally nothing. Editors can use it to remind themselves/each other of things. Like other signs, it won't be visible to players playing the dungeon. |
+| [Place](DungeonSign-Place)               | Allows specific blocks to be placed where the sign is even if the dungeon's game rules normally forbid block placement. |
+| [Protection](DungeonSign-Protection)     | Protects a block from being broken even if the dungeon's game rules normally allow block placement. |
+| [RewardChest](DungeonSign-RewardChest)   | Marks a chest as a reward chest. Players don't get items in the dungeon from such a chest, but when it's opened, the chest contents are given to players of the group once they successfully finish the dungeon. |
+| [Script](DungeonSign-Script)             | Loads its contents from a text file. Can be used when not enough symbols fit on the sign or when multiple signs should be at the same block location. |
+| [Start](DungeonSign-Start)               | Marks the location where players are teleported after everyone has triggered the ready sign. |
+| [Block](DungeonSign-Block)               | The sign turns into a block when triggered. |
+| [Door](DungeonSign-Door)                 | If attached to a door, the door can be opened through a DXL trigger. |
+| [Trigger](DungeonSign-Trigger)           | Creates a sign trigger. |
+| [Command](DungeonSign-Command)           | Executes commands. Basically a command block except it's triggered by a DXL trigger. |
+| [Drop](DungeonSign-Drop)                 | Spawns an item drop at the sign's location once or regularly. |
+| [Mob](dungeon-npcs#mob-signs)            | Spawns an entity. |
+| [Redstone](DungeonSign-Redstone)         | Turns into a redstone block. |
+
+### Syntax and groups
 
 / = or
 
