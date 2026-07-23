@@ -57,7 +57,7 @@ A dungeon can be entered through multiple different ways. The principle is alway
 5. The game starts.
 
 ### Sign and portal
-Players can setup their groups with a [group](global-structures#group) sign in one of the main worlds. Group leaders may use the [game](global-structures#game) sign to add their groups to a game with multiple groups. You should also add a [leave](global-structures#leave) sign, just in case that a player doesn't know the _dxl leave_ command or for reasons of comfort.
+Players can setup their groups with a [group](global-structures#group) sign in one of the main worlds. Group leaders may use the [game](global-structures#game) sign to add their groups to a game with multiple groups. No game sign is needed for dungeons where all players cooperate. You should also add a [leave](global-structures#leave) sign, just in case that a player doesn't know the _dxl leave_ command or for reasons of comfort.
 
 The portal does not need any link to the dungeon as this is defined by the signs; just create it with _/dxl portal_ and DungeonsXL will handle the rest.
 
@@ -75,7 +75,7 @@ _Result_
 
 ![Global group sign example](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/signs/global_group.png)
 
-_Sign code to setup group sign_
+_Sign code to setup group sign. This sign sets up a group for the dungeon "MyDungeon" with a maximum of four players._
 
 ![Global leave sign example](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/signs/global_leave.png)
 
