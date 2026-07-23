@@ -4,8 +4,8 @@ The principle is easy: A dungeon builder enters an edit world, puts a sign somew
 
 ***
 1. [Signs](#signs)
-  * 1. [By purpose](by-purpose)
-  * 2. [Syntax and groups](syntax-and-groups)
+  * 1. [By purpose](#by-purpose)
+  * 2. [Syntax and groups](#syntax-and-groups)
 2. [List of triggers](#triggers)
 3. [Groups](#groups)
   * 1. [Button](#button)
@@ -51,6 +51,8 @@ The principle is easy: A dungeon builder enters an edit world, puts a sign somew
 | [Drop](DungeonSign-Drop)                 | Spawns an item drop at the sign's location once or regularly. |
 | [Mob](dungeon-npcs#mob-signs)            | Spawns an entity. |
 | [Redstone](DungeonSign-Redstone)         | Turns into a redstone block. |
+
+Instead of turning into air if no trigger is specified, some signs like ready, end, BossShop signs auto-generate an interact trigger on their location.
 
 ### Syntax and groups
 
@@ -106,6 +108,8 @@ everything else = Terminal
 You can copy a sign and its configuration by right-clicking it with a stick. To paste it, you just have to right click an empty sign with the stick.
 
 ## Triggers
+
+Triggers are entered in the last line and determine when a sign's action is fired.
 
 | Symbol | Name     | Usage                 | Trigger condition                       | Annotation               |
 |--------|----------|-----------------------|-----------------------------------------|--------------------------|
