@@ -98,7 +98,7 @@ editPermissions:
   - worldedit.clipboard.*
   - worldedit.history.*
 
-# These colors will be used to identify groups for example in the announcement GUI.
+# These colors will be used to identify groups visually when more than one are in the same dungeon game.
 # Make sure to add enough values for your maximum group count!
 groupColorPriority:
 - DARK_BLUE
@@ -124,4 +124,5 @@ globalDeathMessagesDisabled: false
 # If a value in the config.yml of an individual floor or dungeon is missing, the value of this section is used.
 # Take care of indents! You'll have to add two spaces to comply with the YAML syntax.
 default:
+  Keys: andValuesGoHere
 ```
