@@ -24,7 +24,7 @@ If you want to work on an existing map, just type in _/dxl edit {dnugeon name}_.
 A player is allowed to edit a map if he has the permission node _dxl.edit_ or if he is explicitely invited to work on a map. To invite a player, run the command _/dxl invite {player name} {map}_.
 
 ## Setting up the details of the game
-### Signs
+### [Signs](signs)
 
 ![Sign concept](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/sign_example.png)
 
