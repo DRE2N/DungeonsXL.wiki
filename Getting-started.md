@@ -28,7 +28,7 @@ A player is allowed to edit a map if he has the permission node _dxl.edit_ or if
 
 ![Sign concept](https://raw.githubusercontent.com/DRE2N/DungeonsXL/refs/heads/master/docs/img/sign_example.png)
 
-Block structures are not the only thing to prepare in the edit mode. You can also setup the details of the game experience, like where the players spawn, checkpoints, enemy spawn points and so on. This can be done with signs with special codes. Dungeon signs will disappear when players play the game, so you do not need to worry about hiding them. A list of all sign codes is available [here](signs).
+Block structures are not the only thing to prepare in the edit mode. In short, dungeon signs are DungeonsXL's native method to do _make things happen_ inside dungeons. The principle is easy: A dungeon builder enters an edit world, puts a sign somewhere and writes a specific code on it. Whenever a player enters an instance of the dungeon, the signs turn into air and _do things,_ such as summoning NPCs, sending messages to the player, serving as checkpoints or ending the game and sending the players back into the main world. When exactly that happens is determined by a trigger code. For example, a checkpoint may be triggered when a player is in range, a door is opened when a key item is used and so forth.
 
 Dungeon signs define...
 
